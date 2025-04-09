@@ -15,7 +15,9 @@ extern "C" {
 // Flow global variables
 
 enum FlowGlobalVariables {
-    FLOW_GLOBAL_VARIABLE_MENU_WIDTH = 0
+    FLOW_GLOBAL_VARIABLE_CURRENT_MENU_WIDTH = 0,
+    FLOW_GLOBAL_VARIABLE_DEFAULT_MENU_WIDTH = 1,
+    FLOW_GLOBAL_VARIABLE_EXPENDED_MENU_WIDTH = 2
 };
 
 // Native global variables
