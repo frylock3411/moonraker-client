@@ -10,20 +10,21 @@ extern "C" {
 typedef struct _objects_t {
     lv_obj_t *main;
     lv_obj_t *printer_bar;
+    lv_obj_t *bar_header_down_btn;
     lv_obj_t *expand_menu;
     lv_obj_t *index_btn;
     lv_obj_t *settings_btn;
-    lv_obj_t *bar_header_down_btn;
     lv_obj_t *obj0;
     lv_obj_t *bar_header_up_btn;
     lv_obj_t *default_layout_container;
+    lv_obj_t *bar_header;
+    lv_obj_t *bar_header_down_label;
     lv_obj_t *menu;
     lv_obj_t *menu_expand_label;
     lv_obj_t *files_btn;
     lv_obj_t *control_btn;
     lv_obj_t *console_btn;
-    lv_obj_t *bar_header;
-    lv_obj_t *bar_header_down_label;
+    lv_obj_t *container_pages;
     lv_obj_t *index;
     lv_obj_t *tab_navigation;
     lv_obj_t *general;
@@ -31,6 +32,9 @@ typedef struct _objects_t {
     lv_obj_t *print_queue;
     lv_obj_t *print_queue_container;
     lv_obj_t *settings;
+    lv_obj_t *control;
+    lv_obj_t *console;
+    lv_obj_t *files;
     lv_obj_t *printer_name_print;
     lv_obj_t *container_image_printer_name;
     lv_obj_t *print_label;

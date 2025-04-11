@@ -30,6 +30,11 @@ lv_style_t *get_style_container_with_border_MAIN_DEFAULT();
 void add_style_container_with_border(lv_obj_t *obj);
 void remove_style_container_with_border(lv_obj_t *obj);
 
+// Style: pages_containers
+lv_style_t *get_style_pages_containers_MAIN_DEFAULT();
+void add_style_pages_containers(lv_obj_t *obj);
+void remove_style_pages_containers(lv_obj_t *obj);
+
 
 
 #ifdef __cplusplus
