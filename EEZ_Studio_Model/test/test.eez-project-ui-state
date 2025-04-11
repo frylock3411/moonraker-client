@@ -2,10 +2,10 @@
   "navigation": {
     "selectedUserPageObject": "[test.eez-project]:/userPages/0",
     "selectedUserWidgetObject": "[test.eez-project]:/userWidgets/0",
-    "selectedGlobalVariableObject": "[test.eez-project]:/variables/globalVariables/2",
-    "selectedStyleObject": "[test.eez-project]:/lvglStyles/styles/1/childStyles/0",
+    "selectedGlobalVariableObject": "[test.eez-project]:/variables/globalVariables/7",
+    "selectedStyleObject": "[test.eez-project]:/lvglStyles/styles/-1",
     "subnavigationSelectedItems": {
-      "variables-tab/sub-navigation/selected-item": "Actions"
+      "variables-tab/sub-navigation/selected-item": "Global"
     }
   },
   "layoutModel": {
@@ -27,7 +27,7 @@
           {
             "type": "border",
             "selected": 0,
-            "size": 91.5,
+            "size": 257.5,
             "location": "right",
             "children": [
               {
@@ -82,8 +82,8 @@
           },
           {
             "type": "border",
-            "selected": 0,
-            "size": 62.5,
+            "selected": 1,
+            "size": 137.5,
             "location": "bottom",
             "children": [
               {
@@ -201,7 +201,7 @@
             {
               "type": "tabset",
               "id": "EDITORS",
-              "weight": 45.85008618178899,
+              "weight": 60.07109691855446,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
@@ -216,13 +216,12 @@
                   },
                   "icon": "svg:page"
                 }
-              ],
-              "active": true
+              ]
             },
             {
               "type": "row",
               "id": "#ac38b0fd-2421-4088-b7b0-f995dfba7e8c",
-              "weight": 31.075491167151256,
+              "weight": 16.85448043038578,
               "children": [
                 {
                   "type": "tabset",
@@ -237,7 +236,8 @@
                       "enableClose": false,
                       "icon": "svg:properties"
                     }
-                  ]
+                  ],
+                  "active": true
                 },
                 {
                   "type": "tabset",
@@ -998,11 +998,7 @@
     "[test.eez-project]:/userPages/0[flow-state]": {
       "selection": {
         "0": {
-          "0": {
-            "1": {
-              "1": {}
-            }
-          }
+          "0": {}
         },
         "1": {},
         "2": {},
@@ -1014,10 +1010,10 @@
       },
       "transform": {
         "translate": {
-          "x": -119.59722222222217,
-          "y": 96.78311567164181
+          "x": -209.83333333333326,
+          "y": -215.81000000000043
         },
-        "scale": 0.5
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1156,11 +1152,13 @@
       }
     },
     "[test.eez-project]:/lvglStyles/styles[tree-state]": {
-      "0": {
-        "$selected": true
-      },
+      "0": {},
       "1": {},
-      "2": {}
+      "2": {},
+      "3": {},
+      "4": {
+        "$selected": true
+      }
     }
   },
   "activeOutputSection": 0,
@@ -1180,11 +1178,13 @@
   "lvglState": "DEFAULT",
   "lvglExpandedPropertiesGroup": [
     "MISCELLANEOUS",
-    "LAYOUT",
+    "TEXT",
+    "BORDER",
+    "BACKGROUND",
     "PADDING"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 0.5,
+  "flowZoom": 0.8,
   "implementationLanguage": "C"
 }
