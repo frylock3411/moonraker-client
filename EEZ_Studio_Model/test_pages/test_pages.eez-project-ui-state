@@ -1,8 +1,8 @@
 {
   "navigation": {
     "selectedUserPageObject": "[test_pages.eez-project]:/userPages/0",
-    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/1",
-    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/8",
+    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/3",
+    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/17",
     "subnavigationSelectedItems": {
       "variables-tab/sub-navigation/selected-item": "Global"
     }
@@ -81,7 +81,7 @@
           },
           {
             "type": "border",
-            "selected": 0,
+            "selected": 1,
             "size": 68.5,
             "location": "bottom",
             "children": [
@@ -129,13 +129,12 @@
             {
               "type": "row",
               "id": "#b3d44490-a524-4fda-8383-e300a1f518b5",
-              "weight": 23.074422651059788,
+              "weight": 21.541064259640443,
               "children": [
                 {
                   "type": "tabset",
                   "id": "#08de1cdf-8d07-4bcd-96c3-a30e8dea5329",
                   "weight": 1,
-                  "selected": 1,
                   "enableClose": false,
                   "children": [
                     {
@@ -201,32 +200,32 @@
             {
               "type": "tabset",
               "id": "EDITORS",
-              "weight": 41.8132058063926,
+              "weight": 51.870025381422764,
               "selected": 1,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
                 {
                   "type": "tab",
+                  "id": "#98c61e75-3c47-4c23-a7e9-a0aadcfcff76",
+                  "name": "DashboardPrinter",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[test_pages.eez-project]:/userWidgets/3",
+                    "permanent": false
+                  },
+                  "icon": "svg:user_widget"
+                },
+                {
+                  "type": "tab",
                   "id": "#01fd09f6-974b-4561-b89a-c5075e7c7350",
-                  "name": "Main",
+                  "name": "Index",
                   "component": "editor",
                   "config": {
                     "objectPath": "[test_pages.eez-project]:/userPages/0",
                     "permanent": false
                   },
                   "icon": "svg:page"
-                },
-                {
-                  "type": "tab",
-                  "id": "#13ed8847-379c-4b13-9340-2b26e93ef6e1",
-                  "name": "Menu",
-                  "component": "editor",
-                  "config": {
-                    "objectPath": "[test_pages.eez-project]:/userWidgets/1",
-                    "permanent": false
-                  },
-                  "icon": "svg:user_widget"
                 },
                 {
                   "type": "tab",
@@ -245,7 +244,7 @@
             {
               "type": "row",
               "id": "#ac38b0fd-2421-4088-b7b0-f995dfba7e8c",
-              "weight": 35.112371542547635,
+              "weight": 26.588910358936833,
               "children": [
                 {
                   "type": "tabset",
@@ -1203,20 +1202,44 @@
             "1": {
               "0": {},
               "1": {
-                "0": {}
+                "0": {
+                  "0": {
+                    "0": {
+                      "1": {}
+                    },
+                    "1": {}
+                  },
+                  "1": {},
+                  "2": {
+                    "0": {}
+                  }
+                }
               }
             }
           }
         },
+        "1": {},
         "2": {},
-        "3": {}
+        "3": {},
+        "4": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {}
       },
       "transform": {
         "translate": {
-          "x": -447.7681012846216,
-          "y": 214.99590548501266
+          "x": -422.15903080941916,
+          "y": -166.90581680222925
         },
-        "scale": 1.1
+        "scale": 1
       },
       "timeline": {
         "isEditorActive": false,
@@ -1232,23 +1255,44 @@
             "0": {},
             "1": {
               "1": {
-                "0": {}
+                "0": {
+                  "0": {
+                    "0": {
+                      "0": {
+                        "1": {}
+                      }
+                    }
+                  }
+                }
               }
             }
           }
         },
+        "1": {},
         "2": {},
         "3": {},
         "4": {},
         "5": {},
-        "6": {}
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {}
       },
       "transform": {
         "translate": {
-          "x": -483.0771701557147,
-          "y": 191.83182399689858
+          "x": -346.9087820895522,
+          "y": -58.063373880597055
         },
-        "scale": 1.1
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1269,7 +1313,7 @@
           "x": -356.63125,
           "y": -14.896875000000023
         },
-        "scale": 1.1
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1285,23 +1329,37 @@
             "0": {},
             "1": {
               "1": {
-                "0": {}
+                "0": {
+                  "2": {
+                    "$selected": true
+                  }
+                }
               }
             }
           }
         },
-        "1": {
-          "$selected": true
-        },
+        "1": {},
         "2": {},
-        "3": {}
+        "3": {},
+        "4": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {}
       },
       "transform": {
         "translate": {
-          "x": -318.8641333333334,
-          "y": 208.37746666666672
+          "x": -393.5741333333333,
+          "y": -199.68003333333326
         },
-        "scale": 1.1
+        "scale": 1
       },
       "timeline": {
         "isEditorActive": false,
@@ -1315,19 +1373,41 @@
         "0": {
           "0": {
             "1": {
-              "1": {}
+              "1": {
+                "0": {
+                  "1": {
+                    "0": {}
+                  },
+                  "2": {
+                    "0": {}
+                  }
+                }
+              }
             }
           }
         },
         "1": {},
-        "2": {}
+        "2": {},
+        "3": {},
+        "4": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {}
       },
       "transform": {
         "translate": {
-          "x": -355.20000000000005,
-          "y": 190.98250000000004
+          "x": -422,
+          "y": -337
         },
-        "scale": 1.1
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1348,17 +1428,14 @@
               }
             }
           }
-        },
-        "1": {},
-        "2": {},
-        "3": {}
+        }
       },
       "transform": {
         "translate": {
-          "x": -259.44328358208935,
-          "y": 187.98821641791042
+          "x": -312.56889491934146,
+          "y": -102.03558178802956
         },
-        "scale": 1.1
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1371,20 +1448,21 @@
       "selection": {
         "0": {
           "0": {
-            "0": {},
-            "1": {
+            "0": {
               "1": {}
             },
-            "$selected": true
+            "1": {
+              "1": {}
+            }
           }
         }
       },
       "transform": {
         "translate": {
-          "x": -125.92499999999995,
-          "y": -51.97444444444443
+          "x": -480.7770562770562,
+          "y": -245.21592592592594
         },
-        "scale": 0.8
+        "scale": 1
       },
       "timeline": {
         "isEditorActive": false,
@@ -1437,18 +1515,26 @@
           },
           "1": {}
         },
-        "1": {},
+        "1": {
+          "$selected": true
+        },
         "2": {},
         "3": {},
         "4": {},
-        "5": {}
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {}
       },
       "transform": {
         "translate": {
-          "x": -547.2214581605822,
-          "y": -221.61643561705364
+          "x": -609.6153239066975,
+          "y": -181.38510407115248
         },
-        "scale": 1.1
+        "scale": 1
       },
       "timeline": {
         "isEditorActive": false,
@@ -1464,7 +1550,7 @@
           "x": -370.66350067842575,
           "y": -107.30495251017709
         },
-        "scale": 0.75
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1488,13 +1574,19 @@
       }
     },
     "[test_pages.eez-project]:/userWidgets/3[flow-state]": {
-      "selection": {},
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "$selected": true
+        }
+      },
       "transform": {
         "translate": {
-          "x": -400,
-          "y": -222.5
+          "x": -479.82142857142856,
+          "y": -140.9375
         },
-        "scale": 0.75
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1526,7 +1618,7 @@
           "x": -400,
           "y": -40
         },
-        "scale": 1
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1543,6 +1635,26 @@
           "y": 8.25
         },
         "scale": 0.8
+      }
+    },
+    "[test_pages.eez-project]:/userWidgets/6[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -400,
+          "y": -240
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
       }
     }
   },
@@ -1562,15 +1674,14 @@
   "lvglPart": "MAIN",
   "lvglState": "DEFAULT",
   "lvglExpandedPropertiesGroup": [
-    "MISCELLANEOUS",
-    "TEXT",
-    "BORDER",
-    "BACKGROUND",
+    "MARGIN",
+    "LAYOUT",
     "PADDING",
-    "LAYOUT"
+    "BORDER",
+    "MISCELLANEOUS"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 1.1,
+  "flowZoom": 0.8,
   "implementationLanguage": "C"
 }

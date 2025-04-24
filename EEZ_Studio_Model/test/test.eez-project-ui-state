@@ -1,6 +1,6 @@
 {
   "navigation": {
-    "selectedUserPageObject": "[test.eez-project]:/userPages/0",
+    "selectedUserPageObject": "[test.eez-project]:/userPages/-1",
     "selectedUserWidgetObject": "[test.eez-project]:/userWidgets/0",
     "selectedGlobalVariableObject": "[test.eez-project]:/variables/globalVariables/2",
     "subnavigationSelectedItems": {
@@ -161,7 +161,8 @@
                       "enableClose": false,
                       "icon": "material:code"
                     }
-                  ]
+                  ],
+                  "active": true
                 },
                 {
                   "type": "tabset",
@@ -177,8 +178,7 @@
                       "enableClose": false,
                       "icon": "svg:hierarchy"
                     }
-                  ],
-                  "active": true
+                  ]
                 },
                 {
                   "type": "tabset",
@@ -205,17 +205,6 @@
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
-                {
-                  "type": "tab",
-                  "id": "#eba88736-d046-471e-9d26-60263dc6a05e",
-                  "name": "Main",
-                  "component": "editor",
-                  "config": {
-                    "objectPath": "[test.eez-project]:/userPages/0",
-                    "permanent": false
-                  },
-                  "icon": "svg:page"
-                },
                 {
                   "type": "tab",
                   "id": "#5fba4b5f-5102-4bf5-9139-fc91e46cfe2e",
@@ -1050,10 +1039,10 @@
       },
       "transform": {
         "translate": {
-          "x": -167.58457711442782,
-          "y": -128.62437810945278
+          "x": -258.6256218905472,
+          "y": -188.4371890547264
         },
-        "scale": 1.5
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1080,7 +1069,7 @@
           "x": -282.6939393939353,
           "y": -153.8000000000008
         },
-        "scale": 1.5
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1099,10 +1088,10 @@
       },
       "transform": {
         "translate": {
-          "x": -346.05,
+          "x": -346.04999999999995,
           "y": -59.5
         },
-        "scale": 0.8
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1199,7 +1188,7 @@
           "x": -332,
           "y": 187.05312500000002
         },
-        "scale": 1.5
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1238,10 +1227,11 @@
     "TEXT",
     "BORDER",
     "BACKGROUND",
-    "PADDING"
+    "PADDING",
+    "LAYOUT"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 1.5,
+  "flowZoom": 0.75,
   "implementationLanguage": "C"
 }
