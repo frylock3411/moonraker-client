@@ -2,7 +2,7 @@
   "navigation": {
     "selectedUserPageObject": "[test_pages.eez-project]:/userPages/0",
     "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/3",
-    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/17",
+    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/9",
     "subnavigationSelectedItems": {
       "variables-tab/sub-navigation/selected-item": "Global"
     }
@@ -81,7 +81,7 @@
           },
           {
             "type": "border",
-            "selected": 1,
+            "selected": 0,
             "size": 68.5,
             "location": "bottom",
             "children": [
@@ -129,7 +129,7 @@
             {
               "type": "row",
               "id": "#b3d44490-a524-4fda-8383-e300a1f518b5",
-              "weight": 21.541064259640443,
+              "weight": 29.09651217160388,
               "children": [
                 {
                   "type": "tabset",
@@ -177,7 +177,8 @@
                       "enableClose": false,
                       "icon": "svg:hierarchy"
                     }
-                  ]
+                  ],
+                  "active": true
                 },
                 {
                   "type": "tabset",
@@ -200,7 +201,7 @@
             {
               "type": "tabset",
               "id": "EDITORS",
-              "weight": 51.870025381422764,
+              "weight": 39.49801249397427,
               "selected": 1,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
@@ -238,13 +239,12 @@
                   },
                   "icon": "svg:user_widget"
                 }
-              ],
-              "active": true
+              ]
             },
             {
               "type": "row",
               "id": "#ac38b0fd-2421-4088-b7b0-f995dfba7e8c",
-              "weight": 26.588910358936833,
+              "weight": 31.40547533442188,
               "children": [
                 {
                   "type": "tabset",
@@ -1257,11 +1257,7 @@
               "1": {
                 "0": {
                   "0": {
-                    "0": {
-                      "0": {
-                        "1": {}
-                      }
-                    }
+                    "$selected": true
                   }
                 }
               }
@@ -1289,10 +1285,10 @@
       },
       "transform": {
         "translate": {
-          "x": -346.9087820895522,
-          "y": -58.063373880597055
+          "x": -402.67398507462667,
+          "y": -200.63614490049758
         },
-        "scale": 0.8
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1313,7 +1309,7 @@
           "x": -356.63125,
           "y": -14.896875000000023
         },
-        "scale": 0.8
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1576,17 +1572,23 @@
     "[test_pages.eez-project]:/userWidgets/3[flow-state]": {
       "selection": {
         "0": {
-          "0": {},
-          "1": {},
-          "$selected": true
+          "0": {
+            "1": {
+              "0": {
+                "$selected": true
+              },
+              "2": {}
+            }
+          },
+          "1": {}
         }
       },
       "transform": {
         "translate": {
-          "x": -479.82142857142856,
-          "y": -140.9375
+          "x": -386.02678571428567,
+          "y": -80.234375
         },
-        "scale": 0.8
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1640,15 +1642,17 @@
     "[test_pages.eez-project]:/userWidgets/6[flow-state]": {
       "selection": {
         "0": {
-          "$selected": true
+          "1": {
+            "$selected": true
+          }
         }
       },
       "transform": {
         "translate": {
-          "x": -400,
-          "y": -240
+          "x": -301.1529870129873,
+          "y": -76.09642857142853
         },
-        "scale": 1
+        "scale": 0.75
       },
       "timeline": {
         "isEditorActive": false,
@@ -1678,10 +1682,12 @@
     "LAYOUT",
     "PADDING",
     "BORDER",
-    "MISCELLANEOUS"
+    "MISCELLANEOUS",
+    "BACKGROUND",
+    "POSITION AND SIZE"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 0.8,
+  "flowZoom": 0.75,
   "implementationLanguage": "C"
 }
