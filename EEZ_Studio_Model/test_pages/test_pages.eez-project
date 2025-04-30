@@ -16619,8 +16619,8 @@
                                 {
                                   "objID": "ef99e5ea-1006-485c-f94a-0273c2fde09d",
                                   "type": "LVGLContainerWidget",
-                                  "left": 0,
-                                  "top": 0,
+                                  "left": 115,
+                                  "top": 158,
                                   "width": 60,
                                   "height": 60,
                                   "customInputs": [],
@@ -17299,14 +17299,14 @@
                   "identifier": "JogPanelStepsViewer",
                   "leftUnit": "px",
                   "topUnit": "px",
-                  "widthUnit": "content",
+                  "widthUnit": "px",
                   "heightUnit": "px",
                   "children": [
                     {
                       "objID": "b6e1a052-b8dd-45b3-f8c0-9dec3cf51eb5",
                       "type": "LVGLContainerWidget",
-                      "left": 0,
-                      "top": 0,
+                      "left": -16,
+                      "top": 1,
                       "width": 55,
                       "height": 100,
                       "customInputs": [],
@@ -17318,7 +17318,15 @@
                         "childStyles": []
                       },
                       "timeline": [],
-                      "eventHandlers": [],
+                      "eventHandlers": [
+                        {
+                          "objID": "742fadd6-3390-4c0f-e554-4b453992d4af",
+                          "eventName": "PRESSED",
+                          "handlerType": "flow",
+                          "userData": 0
+                        }
+                      ],
+                      "identifier": "JogPanelStep1",
                       "leftUnit": "px",
                       "topUnit": "px",
                       "widthUnit": "px",
@@ -17382,27 +17390,18 @@
                       "flagScrollDirection": "",
                       "scrollSnapX": "",
                       "scrollSnapY": "",
+                      "checkedState": false,
                       "checkedStateType": "literal",
                       "disabledStateType": "literal",
                       "states": "",
+                      "useStyle": "JogPanelStepsBtns",
                       "localStyles": {
                         "objID": "3ecba5d9-92c2-4009-b6e4-ce64ec0e1aed",
                         "definition": {
                           "MAIN": {
-                            "DEFAULT": {
-                              "layout": "FLEX",
-                              "flex_flow": "ROW",
-                              "flex_main_place": "CENTER",
-                              "flex_cross_place": "CENTER",
-                              "flex_track_place": "CENTER"
-                            },
-                            "CHECKED|PRESSED": {
-                              "bg_color": "#1474e4",
-                              "bg_opa": 255,
-                              "text_color": "#ffffff",
-                              "text_opa": 255
-                            },
                             "CHECKED": {
+                              "text_color": "#ffffff",
+                              "text_opa": 255,
                               "bg_color": "#1474e4",
                               "bg_opa": 255
                             }
@@ -17428,7 +17427,15 @@
                         "childStyles": []
                       },
                       "timeline": [],
-                      "eventHandlers": [],
+                      "eventHandlers": [
+                        {
+                          "objID": "6dd1b07c-ff39-4189-c2be-a7006cbf0a75",
+                          "eventName": "PRESSED",
+                          "handlerType": "flow",
+                          "userData": 0
+                        }
+                      ],
+                      "identifier": "JogPanelStep10",
                       "leftUnit": "px",
                       "topUnit": "px",
                       "widthUnit": "px",
@@ -17495,6 +17502,7 @@
                       "checkedStateType": "literal",
                       "disabledStateType": "literal",
                       "states": "",
+                      "useStyle": "JogPanelStepsBtns",
                       "localStyles": {
                         "objID": "a3d8d967-fe17-4042-8321-c8988aa54700",
                         "definition": {
@@ -17534,7 +17542,15 @@
                         "childStyles": []
                       },
                       "timeline": [],
-                      "eventHandlers": [],
+                      "eventHandlers": [
+                        {
+                          "objID": "7ce47b40-6b14-4a76-cc71-d147ab7efeea",
+                          "eventName": "PRESSED",
+                          "handlerType": "flow",
+                          "userData": 0
+                        }
+                      ],
+                      "identifier": "JogPanelStep25",
                       "leftUnit": "px",
                       "topUnit": "px",
                       "widthUnit": "px",
@@ -17601,6 +17617,7 @@
                       "checkedStateType": "literal",
                       "disabledStateType": "literal",
                       "states": "",
+                      "useStyle": "JogPanelStepsBtns",
                       "localStyles": {
                         "objID": "20e0d03e-26a0-40d7-df34-4c2465b2c07b",
                         "definition": {
@@ -17640,7 +17657,15 @@
                         "childStyles": []
                       },
                       "timeline": [],
-                      "eventHandlers": [],
+                      "eventHandlers": [
+                        {
+                          "objID": "8446bdfc-e1ab-458b-82d2-12ffa306c94e",
+                          "eventName": "PRESSED",
+                          "handlerType": "flow",
+                          "userData": 0
+                        }
+                      ],
+                      "identifier": "JogPanelStep100",
                       "leftUnit": "px",
                       "topUnit": "px",
                       "widthUnit": "px",
@@ -17707,6 +17732,7 @@
                       "checkedStateType": "literal",
                       "disabledStateType": "literal",
                       "states": "",
+                      "useStyle": "JogPanelStepsBtns",
                       "localStyles": {
                         "objID": "bf47fe75-48b3-475d-d275-146363f1b646",
                         "definition": {
@@ -17731,7 +17757,7 @@
                       "groupIndex": 0
                     }
                   ],
-                  "widgetFlags": "CLICK_FOCUSABLE|GESTURE_BUBBLE|PRESS_LOCK|SCROLLABLE|SCROLL_CHAIN_HOR|SCROLL_CHAIN_VER|SCROLL_ELASTIC|SCROLL_MOMENTUM|SCROLL_WITH_ARROW|SNAPPABLE",
+                  "widgetFlags": "CLICK_FOCUSABLE|GESTURE_BUBBLE|PRESS_LOCK|SCROLLABLE|SCROLL_CHAIN_HOR|SCROLL_CHAIN_VER|SCROLL_ELASTIC|SCROLL_MOMENTUM|SCROLL_WITH_ARROW|SNAPPABLE|OVERFLOW_VISIBLE",
                   "hiddenFlagType": "literal",
                   "clickableFlag": true,
                   "clickableFlagType": "literal",
@@ -17739,6 +17765,7 @@
                   "flagScrollDirection": "",
                   "scrollSnapX": "",
                   "scrollSnapY": "",
+                  "checkedState": false,
                   "checkedStateType": "literal",
                   "disabledStateType": "literal",
                   "states": "",
@@ -17757,7 +17784,8 @@
                           "flex_track_place": "CENTER",
                           "pad_row": 0,
                           "pad_column": 0,
-                          "border_width": 1
+                          "border_width": 1,
+                          "clip_corner": true
                         }
                       }
                     }
@@ -18256,9 +18284,214 @@
           },
           "group": "",
           "groupIndex": 0
+        },
+        {
+          "objID": "a2481fbb-45bb-4f8c-bc78-6ab87c70d883",
+          "type": "LVGLActionComponent",
+          "left": 534,
+          "top": -487,
+          "width": 299,
+          "height": 111,
+          "customInputs": [],
+          "customOutputs": [],
+          "actions": [
+            {
+              "objID": "487a5728-1b6b-47bf-a6ba-16c489de6219",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step1",
+              "objectType": "literal",
+              "checked": true,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "635a9af7-4775-4bcb-97e0-9a728aeadbcc",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step10",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "d5fc3a1f-103c-4cab-c9b9-5e8e36f68942",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step25",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "41e48cbd-5402-4452-b5b3-e448b8aa12c8",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step100",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            }
+          ]
+        },
+        {
+          "objID": "1f3e0c74-16e6-4e1e-c3ca-c21e179795a1",
+          "type": "LVGLActionComponent",
+          "left": 534,
+          "top": -376,
+          "width": 299,
+          "height": 111,
+          "customInputs": [],
+          "customOutputs": [],
+          "actions": [
+            {
+              "objID": "a0a53e6a-f378-4800-835c-8d256a52fc18",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step1",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "9f5dae9b-8bc0-4ad2-be77-80b9e4cea8da",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step10",
+              "objectType": "literal",
+              "checked": true,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "e578eb04-45e5-4797-836c-8d142cf40487",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step25",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "e0f25893-eb61-4362-cd2c-e16fd385aa80",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step100",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            }
+          ]
+        },
+        {
+          "objID": "acb0a7e5-9292-4a74-f9f1-7319e3091b9e",
+          "type": "LVGLActionComponent",
+          "left": 534,
+          "top": -265,
+          "width": 299,
+          "height": 111,
+          "customInputs": [],
+          "customOutputs": [],
+          "actions": [
+            {
+              "objID": "fd3baaf4-ac22-49ed-f53b-44de2343fe4f",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step1",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "08359563-a2b6-4504-ffff-3c9a980911a3",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step10",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "f05841c4-fd7d-42af-e3fe-cbc46407a9b7",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step25",
+              "objectType": "literal",
+              "checked": true,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "c1a3ea3b-d5a0-4894-db48-6994ff78f1c5",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step100",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            }
+          ]
+        },
+        {
+          "objID": "8d7a3928-ca64-4c54-e201-84d3f224b79b",
+          "type": "LVGLActionComponent",
+          "left": 534,
+          "top": -154,
+          "width": 293,
+          "height": 111,
+          "customInputs": [],
+          "customOutputs": [],
+          "actions": [
+            {
+              "objID": "db4c28cc-94f2-4eb0-cf22-4d4c38cabab4",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step1",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "1e668d1d-004d-4bb0-e741-c6cd691762a2",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step10",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "5e407afe-a8df-47a7-8a1a-fdef898a3823",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step25",
+              "objectType": "literal",
+              "checked": false,
+              "checkedType": "literal"
+            },
+            {
+              "objID": "203401c7-50a7-4396-9261-98f2ed0e7f49",
+              "action": "objSetStateChecked",
+              "object": "jog_panel_step100",
+              "objectType": "literal",
+              "checked": true,
+              "checkedType": "literal"
+            }
+          ]
         }
       ],
-      "connectionLines": [],
+      "connectionLines": [
+        {
+          "objID": "820acfca-022b-4829-c28b-990d6a852634",
+          "source": "b6e1a052-b8dd-45b3-f8c0-9dec3cf51eb5",
+          "output": "PRESSED",
+          "target": "a2481fbb-45bb-4f8c-bc78-6ab87c70d883",
+          "input": "@seqin"
+        },
+        {
+          "objID": "20b5089e-ce64-454a-99d8-2a3fca4dc1e9",
+          "source": "e813969f-70a7-40fb-f56d-fb6e62f4d90d",
+          "output": "PRESSED",
+          "target": "1f3e0c74-16e6-4e1e-c3ca-c21e179795a1",
+          "input": "@seqin"
+        },
+        {
+          "objID": "b59c2486-8b24-4be7-e5c4-c85d91f8bcec",
+          "source": "30dfc96d-d12a-46ac-edae-f36b7ddfd5e9",
+          "output": "PRESSED",
+          "target": "acb0a7e5-9292-4a74-f9f1-7319e3091b9e",
+          "input": "@seqin"
+        },
+        {
+          "objID": "c00d4243-27a5-4882-b996-28ecd8af57b1",
+          "source": "6cdc12d3-2a2f-439e-ee9c-1fd3e56a2eb8",
+          "output": "PRESSED",
+          "target": "8d7a3928-ca64-4c54-e201-84d3f224b79b",
+          "input": "@seqin"
+        }
+      ],
       "localVariables": [],
       "userProperties": [],
       "name": "JogPanel",
@@ -20183,6 +20416,42 @@
                 "border_width": 1,
                 "border_color": "#1474e4",
                 "radius": 50
+              }
+            }
+          }
+        }
+      },
+      {
+        "objID": "c232217e-7011-4814-f7b1-c32e2103154b",
+        "name": "JogPanelStepsBtns",
+        "forWidgetType": "LVGLContainerWidget",
+        "childStyles": [],
+        "definition": {
+          "objID": "e3824ccc-f12e-429a-8e05-203263e3de2d",
+          "definition": {
+            "MAIN": {
+              "DEFAULT": {
+                "layout": "FLEX",
+                "flex_flow": "ROW",
+                "flex_main_place": "CENTER",
+                "flex_cross_place": "CENTER",
+                "flex_track_place": "CENTER"
+              },
+              "CHECKED|PRESSED": {
+                "bg_color": "#1474e4",
+                "bg_opa": 255,
+                "text_color": "#ffffff",
+                "text_opa": 255
+              },
+              "CHECKED": {
+                "bg_color": "#1474e4",
+                "bg_opa": 255,
+                "text_color": "#ffffff",
+                "text_opa": 255
+              },
+              "PRESSED": {
+                "bg_opa": 255,
+                "bg_color": "#1474e4"
               }
             }
           }
