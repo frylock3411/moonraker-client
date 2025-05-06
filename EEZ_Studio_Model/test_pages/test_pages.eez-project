@@ -18460,6 +18460,23 @@
               "checkedType": "literal"
             }
           ]
+        },
+        {
+          "objID": "f337d107-8e1d-4c5c-aaa6-32a4d337d6b1",
+          "type": "LVGLActionComponent",
+          "left": 385,
+          "top": 542,
+          "width": 120,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "actions": [
+            {
+              "objID": "61568515-faa8-44a0-d7fa-f71c02955cb6",
+              "action": "groupFocusNext",
+              "groupType": "literal"
+            }
+          ]
         }
       ],
       "connectionLines": [
