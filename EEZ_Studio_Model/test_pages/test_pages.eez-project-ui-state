@@ -1,10 +1,11 @@
 {
   "navigation": {
-    "selectedUserPageObject": "[test_pages.eez-project]:/userPages/2",
-    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/-1",
-    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/29",
+    "selectedUserPageObject": "[test_pages.eez-project]:/userPages/4",
+    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/6",
+    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/32",
+    "selectedStyleObject": "[test_pages.eez-project]:/lvglStyles/styles/10",
     "subnavigationSelectedItems": {
-      "variables-tab/sub-navigation/selected-item": "Global"
+      "variables-tab/sub-navigation/selected-item": "Local"
     }
   },
   "layoutModel": {
@@ -25,7 +26,7 @@
           },
           {
             "type": "border",
-            "selected": 4,
+            "selected": 0,
             "size": 0,
             "location": "right",
             "children": [
@@ -135,7 +136,6 @@
                   "type": "tabset",
                   "id": "#08de1cdf-8d07-4bcd-96c3-a30e8dea5329",
                   "weight": 1,
-                  "selected": 1,
                   "enableClose": false,
                   "children": [
                     {
@@ -201,17 +201,29 @@
             {
               "type": "tabset",
               "id": "EDITORS",
-              "weight": 42.090975626777194,
+              "weight": 45.35695470299306,
+              "selected": 1,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
                 {
                   "type": "tab",
-                  "id": "#774afdf8-9dda-4518-b849-3f7fa48cd97d",
-                  "name": "Control",
+                  "id": "#df8d9712-6579-403f-8bc5-ec0a3bb5a5ae",
+                  "name": "AddSteps",
                   "component": "editor",
                   "config": {
-                    "objectPath": "[test_pages.eez-project]:/userPages/2",
+                    "objectPath": "[test_pages.eez-project]:/userWidgets/6",
+                    "permanent": false
+                  },
+                  "icon": "svg:user_widget"
+                },
+                {
+                  "type": "tab",
+                  "id": "#774afdf8-9dda-4518-b849-3f7fa48cd97d",
+                  "name": "Settings",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[test_pages.eez-project]:/userPages/4",
                     "permanent": false
                   },
                   "icon": "svg:page"
@@ -222,7 +234,7 @@
             {
               "type": "row",
               "id": "#ac38b0fd-2421-4088-b7b0-f995dfba7e8c",
-              "weight": 36.17090025205183,
+              "weight": 32.90492117583596,
               "children": [
                 {
                   "type": "tabset",
@@ -457,17 +469,16 @@
               "type": "tabset",
               "id": "RUNTIME-EDITORS",
               "weight": 0.346815680777776,
-              "selected": 1,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
                 {
                   "type": "tab",
                   "id": "#0c704d7b-7be6-4425-a7c0-b1042a53375b",
-                  "name": "Menu",
+                  "name": "AddSteps",
                   "component": "editor",
                   "config": {
-                    "objectPath": "[test_pages.eez-project]:/userWidgets/1",
+                    "objectPath": "[test_pages.eez-project]:/userWidgets/6",
                     "permanent": false
                   },
                   "icon": "svg:user_widget"
@@ -475,7 +486,7 @@
                 {
                   "type": "tab",
                   "id": "#45480405-0b6c-495c-9e70-81e260f0fc67",
-                  "name": "Main",
+                  "name": "Index",
                   "component": "editor",
                   "config": {
                     "objectPath": "[test_pages.eez-project]:/userPages/0",
@@ -1267,8 +1278,8 @@
       },
       "transform": {
         "translate": {
-          "x": -370.7503499816928,
-          "y": -237.75395910060064
+          "x": -70.7503499816928,
+          "y": 62.24604089939936
         },
         "scale": 0.9
       },
@@ -1309,8 +1320,9 @@
               "1": {
                 "0": {
                   "2": {
-                    "0": {},
-                    "$selected": true
+                    "0": {
+                      "$selected": true
+                    }
                   }
                 }
               }
@@ -1336,7 +1348,7 @@
       "transform": {
         "translate": {
           "x": -384,
-          "y": -388
+          "y": -288
         },
         "scale": 0.9
       },
@@ -1403,18 +1415,25 @@
             "1": {
               "0": {},
               "1": {
-                "0": {}
+                "0": {
+                  "9": {
+                    "0": {}
+                  }
+                }
               }
             }
           }
+        },
+        "16": {
+          "$selected": true
         }
       },
       "transform": {
         "translate": {
-          "x": -312.56889491934146,
-          "y": -102.03558178802956
+          "x": -270.2727272727272,
+          "y": -84.27272727272725
         },
-        "scale": 0.67
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1592,18 +1611,21 @@
               "1": {},
               "2": {}
             },
-            "2": {},
-            "3": {},
-            "$selected": true
+            "2": {
+              "1": {
+                "$selected": true
+              }
+            },
+            "3": {}
           }
         }
       },
       "transform": {
         "translate": {
-          "x": -441.7835820895523,
-          "y": -161.700895522388
+          "x": -340.31671943313756,
+          "y": -211.81140208050658
         },
-        "scale": 0.9
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1619,7 +1641,7 @@
           "x": -400,
           "y": -40
         },
-        "scale": 0.67
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
@@ -1640,21 +1662,34 @@
     },
     "[test_pages.eez-project]:/userWidgets/6[flow-state]": {
       "selection": {
-        "0": {},
-        "3": {}
+        "0": {
+          "0": {
+            "1": {
+              "2": {
+                "0": {}
+              }
+            },
+            "$selected": true
+          }
+        }
       },
       "transform": {
         "translate": {
-          "x": -531,
-          "y": -188
+          "x": -354.64024811009915,
+          "y": -271.4883472249142
         },
-        "scale": 0.9
+        "scale": 0.8
       },
       "timeline": {
         "isEditorActive": false,
         "position": 0,
         "secondToPx": 200,
         "scrollLeft": 0
+      }
+    },
+    "[test_pages.eez-project]:/lvglStyles/styles[tree-state]": {
+      "10": {
+        "$selected": true
       }
     }
   },
@@ -1672,18 +1707,19 @@
   "logsPanelFilter": "all",
   "selectedStylePropertyName": "",
   "lvglPart": "MAIN",
-  "lvglState": "CHECKED",
+  "lvglState": "DEFAULT",
   "lvglExpandedPropertiesGroup": [
-    "PADDING",
     "MISCELLANEOUS",
     "TEXT",
     "BORDER",
-    "BACKGROUND",
     "LAYOUT",
-    "MARGIN"
+    "SHADOW",
+    "PADDING",
+    "MARGIN",
+    "BACKGROUND"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 0.9,
+  "flowZoom": 0.8,
   "implementationLanguage": "C"
 }
