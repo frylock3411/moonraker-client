@@ -13635,13 +13635,6 @@
           "input": "@seqin"
         },
         {
-          "objID": "6e875c0a-58f7-46ba-98d5-9b845e5ab40e",
-          "source": "51ece5ec-34a1-48a3-f01d-e07703853050",
-          "output": "PRESSED",
-          "target": "9893f182-b145-4b16-dbbd-0098e5d4e909",
-          "input": "@seqin"
-        },
-        {
           "objID": "5b71d64f-8018-47e3-e1b9-460912da8d5f",
           "source": "51ece5ec-34a1-48a3-f01d-e07703853050",
           "output": "PRESSED",
@@ -13682,6 +13675,13 @@
           "output": "VALUE_CHANGED",
           "target": "51c94963-9b5a-44ee-d0a5-5aa25a7c34ca",
           "input": "e"
+        },
+        {
+          "objID": "d372e9a9-5cf4-4219-ccca-8b6eddb11309",
+          "source": "51ece5ec-34a1-48a3-f01d-e07703853050",
+          "output": "PRESSED",
+          "target": "d9d1824f-4658-4b30-9a57-b2593a7151e0",
+          "input": "@seqin"
         }
       ],
       "localVariables": [],
@@ -22012,8 +22012,8 @@
                   "type": "LVGLLabelWidget",
                   "left": 0,
                   "top": 0,
-                  "width": 1,
-                  "height": 0,
+                  "width": 85,
+                  "height": 16,
                   "customInputs": [],
                   "customOutputs": [],
                   "style": {
@@ -22054,8 +22054,8 @@
                   "type": "LVGLContainerWidget",
                   "left": 0,
                   "top": -1742,
-                  "width": 12849,
-                  "height": 57,
+                  "width": 238,
+                  "height": 26,
                   "customInputs": [],
                   "customOutputs": [],
                   "style": {
@@ -22077,8 +22077,8 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 2,
-                      "height": 12800,
+                      "width": 41,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -22100,8 +22100,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 5,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -22174,8 +22174,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -22323,8 +22323,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 14,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -22404,8 +22404,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -22536,8 +22536,8 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 31,
-                      "height": 2,
+                      "width": 53,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -22559,8 +22559,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 16,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -22640,8 +22640,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -22772,7 +22772,7 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 7970,
+                      "width": 60,
                       "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
@@ -22795,8 +22795,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 23,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -22876,8 +22876,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -23031,8 +23031,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -23112,8 +23112,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -23246,7 +23246,7 @@
                       "left": 0,
                       "top": 56,
                       "width": 37,
-                      "height": 3,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -23268,8 +23268,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -23349,8 +23349,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -23482,8 +23482,8 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 8377,
-                      "height": 27830,
+                      "width": 37,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -23505,8 +23505,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -23586,8 +23586,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -23719,8 +23719,8 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 1,
-                      "height": 1,
+                      "width": 37,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -23742,8 +23742,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -23823,8 +23823,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -23956,8 +23956,8 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 6785,
-                      "height": 35,
+                      "width": 37,
+                      "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
                       "style": {
@@ -23979,8 +23979,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -24060,8 +24060,8 @@
                               "type": "LVGLLabelWidget",
                               "left": 0,
                               "top": 0,
-                              "width": 1,
-                              "height": 0,
+                              "width": 9,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -24193,7 +24193,7 @@
                       "type": "LVGLContainerWidget",
                       "left": 0,
                       "top": 56,
-                      "width": 236,
+                      "width": 37,
                       "height": 26,
                       "customInputs": [],
                       "customOutputs": [],
@@ -24216,8 +24216,8 @@
                           "type": "LVGLLabelWidget",
                           "left": 0,
                           "top": 0,
-                          "width": 1,
-                          "height": 0,
+                          "width": 0,
+                          "height": 16,
                           "customInputs": [],
                           "customOutputs": [],
                           "style": {
@@ -24298,7 +24298,7 @@
                               "left": 0,
                               "top": 0,
                               "width": 9,
-                              "height": 251,
+                              "height": 16,
                               "customInputs": [],
                               "customOutputs": [],
                               "style": {
@@ -24528,8 +24528,8 @@
                   "type": "LVGLLabelWidget",
                   "left": 0,
                   "top": 0,
-                  "width": 244,
-                  "height": 30841,
+                  "width": 66,
+                  "height": 16,
                   "customInputs": [],
                   "customOutputs": [],
                   "style": {
@@ -24705,10 +24705,10 @@
         {
           "objID": "f4e49e85-b891-4caa-9321-479e1c0189e8",
           "type": "LogActionComponent",
-          "left": 3788,
+          "left": 3609,
           "top": -1164,
-          "width": 87,
-          "height": 52,
+          "width": 315,
+          "height": 54,
           "customInputs": [
             {
               "objID": "3decd001-5661-40eb-cc44-15af3cca9bcd",
@@ -24717,18 +24717,7 @@
             }
           ],
           "customOutputs": [],
-          "value": "value"
-        },
-        {
-          "objID": "29230806-8c02-4e33-aec4-e367ab6180a6",
-          "type": "LogActionComponent",
-          "left": 3633,
-          "top": -1164,
-          "width": 127,
-          "height": 54,
-          "customInputs": [],
-          "customOutputs": [],
-          "value": "\"All btns enabled\""
+          "value": "\"taken_to_add_btn_id init check: \" + value"
         },
         {
           "objID": "b2f57c75-ed19-4bd4-fc96-0d2e0029ee44",
@@ -25145,8 +25134,8 @@
         {
           "objID": "0ef66840-6070-428d-dfd3-8a063a1c0e14",
           "type": "SetVariableActionComponent",
-          "left": 4096,
-          "top": 548,
+          "left": 4136,
+          "top": 470,
           "width": 177,
           "height": 57,
           "customInputs": [],
@@ -25218,21 +25207,10 @@
           "expandedWidth": 435
         },
         {
-          "objID": "ca02a81a-7e4a-4d8a-98d4-0c5b6d505046",
-          "type": "IsTrueActionComponent",
-          "left": 3222,
-          "top": 245,
-          "width": 147,
-          "height": 70,
-          "customInputs": [],
-          "customOutputs": [],
-          "value": "add_btn == false"
-        },
-        {
           "objID": "a6d44fa1-c694-4681-9b53-b2114341a2e1",
           "type": "SetVariableActionComponent",
-          "left": 3428,
-          "top": 271,
+          "left": 4136,
+          "top": 563,
           "width": 183,
           "height": 57,
           "customInputs": [],
@@ -25504,6 +25482,40 @@
           ],
           "customOutputs": [],
           "value": "e == null"
+        },
+        {
+          "objID": "55a72445-4dc6-467c-9d66-4e6ea19e7b0b",
+          "type": "SetVariableActionComponent",
+          "left": 4545,
+          "top": 299,
+          "width": 239,
+          "height": 57,
+          "customInputs": [],
+          "customOutputs": [],
+          "entries": [
+            {
+              "objID": "d677fea7-34d1-4605-e42b-d7f4aa7e66ac",
+              "variable": "index_btns_dict_var",
+              "value": "end_value"
+            }
+          ]
+        },
+        {
+          "objID": "ecacaefb-a1ac-4988-fb0d-dcc04377b1f4",
+          "type": "SetVariableActionComponent",
+          "left": 3222,
+          "top": 99,
+          "width": 189,
+          "height": 57,
+          "customInputs": [],
+          "customOutputs": [],
+          "entries": [
+            {
+              "objID": "5f8c2c10-46a3-467f-f4c1-d60ad4dfbc23",
+              "variable": "index_btns_dict_var",
+              "value": "0"
+            }
+          ]
         }
       ],
       "connectionLines": [
@@ -25534,13 +25546,6 @@
           "output": "@error",
           "target": "f4e49e85-b891-4caa-9321-479e1c0189e8",
           "input": "value"
-        },
-        {
-          "objID": "b047868b-2460-4174-b5d6-9030263419d6",
-          "source": "42754137-c81b-49fa-b30b-7cbea75d003a",
-          "output": "done",
-          "target": "29230806-8c02-4e33-aec4-e367ab6180a6",
-          "input": "@seqin"
         },
         {
           "objID": "23cab405-3e9f-4745-c2c1-545b72f41d54",
@@ -25676,13 +25681,6 @@
           "input": "@seqin"
         },
         {
-          "objID": "fb71882d-79ba-4568-f3f9-33099cc15da5",
-          "source": "18ccee55-f7e5-488e-d10f-4a1b057c1a90",
-          "output": "False",
-          "target": "42754137-c81b-49fa-b30b-7cbea75d003a",
-          "input": "next"
-        },
-        {
           "objID": "e8b00370-6155-4be7-cfad-0448fc13d922",
           "source": "d9bf08ae-c43a-48d4-d88e-01624409704b",
           "output": "result",
@@ -25701,7 +25699,8 @@
           "source": "18ccee55-f7e5-488e-d10f-4a1b057c1a90",
           "output": "True",
           "target": "ef140cf1-3e84-4af0-939a-af69d140fc57",
-          "input": "@seqin"
+          "input": "@seqin",
+          "disabled": false
         },
         {
           "objID": "c9f0082d-6454-49de-d896-0032fa68bc2a",
@@ -25723,20 +25722,6 @@
           "output": "result",
           "target": "18ccee55-f7e5-488e-d10f-4a1b057c1a90",
           "input": "btn_val"
-        },
-        {
-          "objID": "116b2558-238f-4dfb-8e2e-c32bb5000aba",
-          "source": "42754137-c81b-49fa-b30b-7cbea75d003a",
-          "output": "done",
-          "target": "ca02a81a-7e4a-4d8a-98d4-0c5b6d505046",
-          "input": "@seqin"
-        },
-        {
-          "objID": "d73a2c27-2486-468c-ae26-97fd3226ed89",
-          "source": "ca02a81a-7e4a-4d8a-98d4-0c5b6d505046",
-          "output": "True",
-          "target": "a6d44fa1-c694-4681-9b53-b2114341a2e1",
-          "input": "@seqin"
         },
         {
           "objID": "4171e5c0-7c8c-41f9-d90f-9a0072846b08",
@@ -25982,6 +25967,48 @@
           "output": "@seqout",
           "target": "e055cb39-0707-452f-ef8c-e27e325e7359",
           "input": "@seqin"
+        },
+        {
+          "objID": "24f1fa73-ee22-4139-f98d-1a160adde440",
+          "source": "5f4d833a-fecc-4a9f-cd95-0e955767d21c",
+          "output": "@seqout",
+          "target": "55a72445-4dc6-467c-9d66-4e6ea19e7b0b",
+          "input": "@seqin"
+        },
+        {
+          "objID": "59b83c5b-e972-4e8b-abb6-c79983e1f057",
+          "source": "0ef66840-6070-428d-dfd3-8a063a1c0e14",
+          "output": "@seqout",
+          "target": "55a72445-4dc6-467c-9d66-4e6ea19e7b0b",
+          "input": "@seqin"
+        },
+        {
+          "objID": "1d135235-90e7-46f5-95e8-0dfbe87c3ec1",
+          "source": "55a72445-4dc6-467c-9d66-4e6ea19e7b0b",
+          "output": "@seqout",
+          "target": "42754137-c81b-49fa-b30b-7cbea75d003a",
+          "input": "next"
+        },
+        {
+          "objID": "2369e73d-abc2-4315-f162-6fc367db751a",
+          "source": "42754137-c81b-49fa-b30b-7cbea75d003a",
+          "output": "done",
+          "target": "ecacaefb-a1ac-4988-fb0d-dcc04377b1f4",
+          "input": "@seqin"
+        },
+        {
+          "objID": "4fb7d47c-1784-4346-e540-9b2fd114285a",
+          "source": "18ccee55-f7e5-488e-d10f-4a1b057c1a90",
+          "output": "False",
+          "target": "a6d44fa1-c694-4681-9b53-b2114341a2e1",
+          "input": "@seqin"
+        },
+        {
+          "objID": "3b168b92-77d2-472b-a3cb-2213ce03ff44",
+          "source": "a6d44fa1-c694-4681-9b53-b2114341a2e1",
+          "output": "@seqout",
+          "target": "42754137-c81b-49fa-b30b-7cbea75d003a",
+          "input": "next"
         }
       ],
       "localVariables": [
