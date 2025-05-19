@@ -22,9 +22,10 @@ enum FlowArrayOfStructures {
 };
 
 enum btn_infoFlowStructureFields {
-    FLOW_STRUCTURE_BTN_INFO_FIELD_NAME = 0,
-    FLOW_STRUCTURE_BTN_INFO_FIELD_VALUE = 1,
-    FLOW_STRUCTURE_BTN_INFO_FIELD_STATE = 2,
+    FLOW_STRUCTURE_BTN_INFO_FIELD_VIEW_NAME = 0,
+    FLOW_STRUCTURE_BTN_INFO_FIELD_BTN_NAME = 1,
+    FLOW_STRUCTURE_BTN_INFO_FIELD_VALUE = 2,
+    FLOW_STRUCTURE_BTN_INFO_FIELD_STATE = 3,
     FLOW_STRUCTURE_BTN_INFO_NUM_FIELDS
 };
 
@@ -41,11 +42,18 @@ struct btn_infoValue {
     
     operator bool() const { return value.isArray(); }
     
-    const char *name() {
-        return value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_NAME].getString();
+    const char *view_name() {
+        return value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_VIEW_NAME].getString();
     }
-    void name(const char *name) {
-        value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_NAME] = StringValue(name);
+    void view_name(const char *view_name) {
+        value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_VIEW_NAME] = StringValue(view_name);
+    }
+    
+    const char *btn_name() {
+        return value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_BTN_NAME].getString();
+    }
+    void btn_name(const char *btn_name) {
+        value.getArray()->values[FLOW_STRUCTURE_BTN_INFO_FIELD_BTN_NAME] = StringValue(btn_name);
     }
     
     int value() {
