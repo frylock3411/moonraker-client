@@ -1,8 +1,8 @@
 {
   "navigation": {
     "selectedUserPageObject": "[test_pages.eez-project]:/userPages/2",
-    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/6",
-    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/39",
+    "selectedUserWidgetObject": "[test_pages.eez-project]:/userWidgets/4",
+    "selectedGlobalVariableObject": "[test_pages.eez-project]:/variables/globalVariables/-1",
     "selectedStructureObject": "[test_pages.eez-project]:/variables/structures/0",
     "selectedStyleObject": "[test_pages.eez-project]:/lvglStyles/styles/10",
     "subnavigationSelectedItems": {
@@ -83,7 +83,7 @@
           },
           {
             "type": "border",
-            "selected": 0,
+            "selected": 1,
             "size": 197.5,
             "location": "bottom",
             "children": [
@@ -137,7 +137,6 @@
                   "type": "tabset",
                   "id": "#08de1cdf-8d07-4bcd-96c3-a30e8dea5329",
                   "weight": 1,
-                  "selected": 1,
                   "enableClose": false,
                   "children": [
                     {
@@ -180,7 +179,8 @@
                       "enableClose": false,
                       "icon": "svg:hierarchy"
                     }
-                  ]
+                  ],
+                  "active": true
                 },
                 {
                   "type": "tabset",
@@ -203,10 +203,34 @@
             {
               "type": "tabset",
               "id": "EDITORS",
-              "weight": 36.28126907666701,
+              "weight": 49.973319227479664,
+              "selected": 3,
               "enableDeleteWhenEmpty": false,
               "enableClose": false,
               "children": [
+                {
+                  "type": "tab",
+                  "id": "#8518d067-79ea-43a7-a737-47466e7dff1a",
+                  "name": "Settings",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[test_pages.eez-project]:/settings",
+                    "subObjectPath": "[test_pages.eez-project]:/settings",
+                    "permanent": false
+                  },
+                  "icon": "material:settings"
+                },
+                {
+                  "type": "tab",
+                  "id": "#62d6fd42-40a0-4a9f-8a59-b95280d15025",
+                  "name": "JogPanel",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[test_pages.eez-project]:/userWidgets/4",
+                    "permanent": false
+                  },
+                  "icon": "svg:user_widget"
+                },
                 {
                   "type": "tab",
                   "id": "#df8d9712-6579-403f-8bc5-ec0a3bb5a5ae",
@@ -229,13 +253,12 @@
                   },
                   "icon": "svg:page"
                 }
-              ],
-              "active": true
+              ]
             },
             {
               "type": "row",
               "id": "#ac38b0fd-2421-4088-b7b0-f995dfba7e8c",
-              "weight": 45.97758474767053,
+              "weight": 32.28553459685787,
               "children": [
                 {
                   "type": "tabset",
@@ -489,10 +512,10 @@
                 {
                   "type": "tab",
                   "id": "#45480405-0b6c-495c-9e70-81e260f0fc67",
-                  "name": "Control",
+                  "name": "Index",
                   "component": "editor",
                   "config": {
-                    "objectPath": "[test_pages.eez-project]:/userPages/2",
+                    "objectPath": "[test_pages.eez-project]:/userPages/0",
                     "permanent": false
                   },
                   "icon": "svg:page"
@@ -1248,18 +1271,8 @@
             "1": {
               "0": {},
               "1": {
-                "0": {
-                  "0": {},
-                  "1": {
-                    "0": {
-                      "1": {
-                        "0": {}
-                      }
-                    }
-                  }
-                }
-              },
-              "$selected": true
+                "$selected": true
+              }
             }
           }
         },
@@ -1285,9 +1298,9 @@
       "transform": {
         "translate": {
           "x": -270.7503499816928,
-          "y": -37.753959100600696
+          "y": -137.7539591006007
         },
-        "scale": 1.1
+        "scale": 0.67
       },
       "timeline": {
         "isEditorActive": false,
@@ -1326,11 +1339,15 @@
             "1": {
               "1": {
                 "0": {
+                  "0": {
+                    "0": {
+                      "$selected": true
+                    }
+                  },
                   "2": {
                     "0": {}
                   }
-                },
-                "$selected": true
+                }
               }
             }
           }
@@ -1353,7 +1370,7 @@
       },
       "transform": {
         "translate": {
-          "x": -822.4090909090909,
+          "x": -422.4090909090909,
           "y": -260.79545454545456
         },
         "scale": 0.67
@@ -1404,7 +1421,7 @@
           "x": -422,
           "y": -337
         },
-        "scale": 1
+        "scale": 0.67
       },
       "timeline": {
         "isEditorActive": false,
@@ -1619,7 +1636,9 @@
               "0": {}
             },
             "2": {
-              "1": {}
+              "1": {
+                "$selected": true
+              }
             },
             "3": {}
           }
@@ -1628,10 +1647,10 @@
       },
       "transform": {
         "translate": {
-          "x": -1108.9817454833014,
-          "y": 170.4413758168115
+          "x": -308.98174548330144,
+          "y": -129.5586241831885
         },
-        "scale": 1
+        "scale": 0.67
       },
       "timeline": {
         "isEditorActive": false,
@@ -1715,13 +1734,11 @@
     "MISCELLANEOUS",
     "TEXT",
     "BORDER",
-    "LAYOUT",
     "SHADOW",
-    "PADDING",
-    "MARGIN",
     "BACKGROUND",
     "OUTLINE",
-    "POSITION AND SIZE"
+    "PADDING",
+    "MARGIN"
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
