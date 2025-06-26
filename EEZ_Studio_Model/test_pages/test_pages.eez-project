@@ -395,7 +395,7 @@
         "objID": "72829f99-bee3-442c-d4c0-55a56495b7c3",
         "name": "extruders_list",
         "type": "array:struct:extruder_info",
-        "defaultValue": "[\n{id: 0, name: \"Extruder\", availability: false, current_temperature: 0, target_temperature: 0},\n{id: 1, name: \"Extruder 1\", availability: false, current_temperature: 0, target_temperature: 0},\n{id: 2, name: \"Extruder 2\", availability: false, current_temperature: 0, target_temperature: 0},\n]",
+        "defaultValue": "[\n{id: 0, name: \"Extruder\", availability: false, current_temperature: 0, target_temperature: 0, active_feed_amount: \"step_1\", active_speed_amount: \"step_1\"},\n{id: 1, name: \"Extruder 1\", availability: false, current_temperature: 0, target_temperature: 0, active_feed_amount: \"step_1\", active_speed_amount: \"step_1\"},\n{id: 2, name: \"Extruder 2\", availability: false, current_temperature: 0, target_temperature: 0, active_feed_amount: \"step_1\", active_speed_amount: \"step_1\"},\n]",
         "persistent": false,
         "native": false
       },
@@ -409,14 +409,14 @@
       },
       {
         "objID": "8d1552c4-931f-4db0-dc7b-57f794114fd9",
-        "name": "active_step_feed_btn",
+        "name": "last_step_feed_btn",
         "type": "string",
         "defaultValue": "\"step_1\"",
         "persistent": false
       },
       {
         "objID": "290983f2-d6d6-49d2-a594-1ccde1accc57",
-        "name": "active_step_speed_btn",
+        "name": "last_step_speed_btn",
         "type": "string",
         "defaultValue": "\"step_1\"",
         "persistent": false
@@ -459,6 +459,13 @@
         "defaultValue": "null",
         "persistent": false,
         "native": false
+      },
+      {
+        "objID": "2b0e9caa-e6f4-425f-baca-3430790d8bdc",
+        "name": "selected_extruder",
+        "type": "integer",
+        "defaultValue": "0",
+        "persistent": false
       }
     ],
     "structures": [
@@ -516,6 +523,16 @@
             "objID": "8571e422-cd56-4162-ace3-5aa3ce61b088",
             "name": "target_temperature",
             "type": "float"
+          },
+          {
+            "objID": "e0ccf7f4-e05e-46c9-c3ef-9502512d65d0",
+            "name": "active_feed_amount",
+            "type": "string"
+          },
+          {
+            "objID": "2c8de938-c6df-4348-aced-a0526405ecb1",
+            "name": "active_speed_amount",
+            "type": "string"
           }
         ]
       }
@@ -38328,7 +38345,7 @@
           "left": 0,
           "top": 0,
           "width": 100,
-          "height": 0,
+          "height": 330,
           "customInputs": [],
           "customOutputs": [],
           "style": {
@@ -38361,14 +38378,7 @@
                 "childStyles": []
               },
               "timeline": [],
-              "eventHandlers": [
-                {
-                  "objID": "7acc1cb4-59f2-4e01-921c-9e9b46108221",
-                  "eventName": "VALUE_CHANGED",
-                  "handlerType": "flow",
-                  "userData": 0
-                }
-              ],
+              "eventHandlers": [],
               "identifier": "ExtrudersSelectPanel",
               "leftUnit": "px",
               "topUnit": "px",
@@ -38433,7 +38443,14 @@
                     "childStyles": []
                   },
                   "timeline": [],
-                  "eventHandlers": [],
+                  "eventHandlers": [
+                    {
+                      "objID": "5ad40c0d-e33e-42fc-eb51-ae7f805b5491",
+                      "eventName": "VALUE_CHANGED",
+                      "handlerType": "flow",
+                      "userData": 0
+                    }
+                  ],
                   "identifier": "ExtrudersDropdown",
                   "leftUnit": "px",
                   "topUnit": "px",
@@ -38473,8 +38490,8 @@
                   "groupIndex": 0,
                   "options": "extruders_preview",
                   "optionsType": "expression",
-                  "selected": 0,
-                  "selectedType": "literal",
+                  "selected": "selected_extruder",
+                  "selectedType": "expression",
                   "direction": "bottom"
                 }
               ],
@@ -38690,7 +38707,7 @@
                   "type": "LVGLLabelWidget",
                   "left": 0,
                   "top": 0,
-                  "width": 139,
+                  "width": 143,
                   "height": 16,
                   "customInputs": [],
                   "customOutputs": [],
@@ -38722,7 +38739,7 @@
                   },
                   "group": "",
                   "groupIndex": 0,
-                  "text": "feed amount [mm]",
+                  "text": "Feed amount [mm]",
                   "textType": "literal",
                   "longMode": "WRAP",
                   "recolor": false
@@ -38963,19 +38980,19 @@
         {
           "objID": "4a419bfe-69b2-490b-b16c-9ee5a06efae6",
           "type": "EvalExprActionComponent",
-          "left": 1515,
-          "top": 170,
-          "width": 182,
+          "left": 1711,
+          "top": 179,
+          "width": 378,
           "height": 54,
           "customInputs": [],
           "customOutputs": [],
-          "expression": "active_step_feed_btn"
+          "expression": "extruders_list[selected_extruder].active_feed_amount"
         },
         {
           "objID": "a2606980-d861-4781-e26a-d8c826344a0e",
           "type": "OutputActionComponent",
-          "left": 1738,
-          "top": 134,
+          "left": 1711,
+          "top": 113,
           "width": 121,
           "height": 24,
           "customInputs": [],
@@ -38986,8 +39003,8 @@
         {
           "objID": "ffac06e6-1cc0-4a38-a5ca-32e006401731",
           "type": "OutputActionComponent",
-          "left": 1738,
-          "top": 158,
+          "left": 1711,
+          "top": 137,
           "width": 123,
           "height": 24,
           "customInputs": [],
@@ -38998,10 +39015,10 @@
         {
           "objID": "6affc506-5cce-49db-e650-d702f9e780f7",
           "type": "SetVariableActionComponent",
-          "left": 1515,
+          "left": 1711,
           "top": 248,
-          "width": 349,
-          "height": 57,
+          "width": 546,
+          "height": 79,
           "customInputs": [
             {
               "objID": "c7b2f79a-7f12-4ef3-936e-d181a907004a",
@@ -39013,7 +39030,12 @@
           "entries": [
             {
               "objID": "d0bf79fd-77ba-45ed-b26b-6a9e9f0a71ed",
-              "variable": "active_step_feed_btn",
+              "variable": "last_step_feed_btn",
+              "value": "cur_btn_name"
+            },
+            {
+              "objID": "61f5f444-fcbc-42e0-de1f-2562b4429e43",
+              "variable": "extruders_list[selected_extruder].active_feed_amount",
               "value": "cur_btn_name"
             }
           ]
@@ -39022,7 +39044,7 @@
           "objID": "7928baf4-3fcf-4d85-f8fd-ac8560882dbf",
           "type": "EvalExprActionComponent",
           "left": 894,
-          "top": 406,
+          "top": 526,
           "width": 202,
           "height": 54,
           "customInputs": [
@@ -39039,7 +39061,7 @@
           "objID": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
           "type": "EvalExprActionComponent",
           "left": 1154,
-          "top": 406,
+          "top": 526,
           "width": 331,
           "height": 54,
           "customInputs": [
@@ -39053,21 +39075,10 @@
           "expression": "speed_btns_and_views[btn_id].btn_name"
         },
         {
-          "objID": "8d848855-aa38-472a-c42b-553f52c381a7",
-          "type": "EvalExprActionComponent",
-          "left": 1515,
-          "top": 469,
-          "width": 188,
-          "height": 54,
-          "customInputs": [],
-          "customOutputs": [],
-          "expression": "active_step_speed_btn"
-        },
-        {
           "objID": "d0ce524e-99b5-4011-8e95-46fead0ba049",
           "type": "OutputActionComponent",
-          "left": 1738,
-          "top": 433,
+          "left": 1707,
+          "top": 526,
           "width": 131,
           "height": 24,
           "customInputs": [],
@@ -39078,8 +39089,8 @@
         {
           "objID": "7b3499e7-1718-4382-e33b-2066b9d77aac",
           "type": "OutputActionComponent",
-          "left": 1738,
-          "top": 457,
+          "left": 1707,
+          "top": 550,
           "width": 132,
           "height": 24,
           "customInputs": [],
@@ -39088,15 +39099,126 @@
           "outputType": "string"
         },
         {
-          "objID": "a636faa3-654a-4766-fe01-5284460319d6",
-          "type": "SetVariableActionComponent",
-          "left": 1515,
-          "top": 547,
-          "width": 349,
-          "height": 57,
+          "objID": "5de08c18-f4ca-44ea-a13a-86bdfd1889ab",
+          "type": "LogActionComponent",
+          "left": 945,
+          "top": 18,
+          "width": 3080,
+          "height": 54,
           "customInputs": [
             {
-              "objID": "c6ed3444-d836-4a01-a2e3-45b7b45cf9c5",
+              "objID": "24b22881-a84d-473d-b77d-8e888956270f",
+              "name": "value",
+              "type": "event"
+            }
+          ],
+          "customOutputs": [],
+          "value": "\"Change extruder: \" + \"getCode \" + Event.getCode(value) + \" \" + \"Change extruder: \" + \"getCurrentTarget \" + Event.getCurrentTarget(value) + \" \" + \"Change extruder: \" + \"getTarget \" + Event.getTarget(value) + \" \" + \"Change extruder: \" + \"getUserData \" + Event.getUserData(value) + \" \" + \"Change extruder: \" + \"getKey \" + Event.getKey(value) + \" \" + \"Change extruder: \" + \"getGetsureDire \" + Event.getGestureDir(value) + \" \" + \"Change extruder: \" + \"getRotaryDiff \" + Event.getRotaryDiff(value)"
+        },
+        {
+          "objID": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "type": "WatchVariableActionComponent",
+          "left": 864,
+          "top": 248,
+          "width": 179,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "variable": "selected_extruder"
+        },
+        {
+          "objID": "577d0565-a910-43fe-e0be-6df5daf91820",
+          "type": "EvalExprActionComponent",
+          "left": 1131,
+          "top": 188,
+          "width": 378,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "expression": "extruders_list[selected_extruder].active_feed_amount"
+        },
+        {
+          "objID": "60fb3de5-72bb-4996-ff61-9723c9d60cbb",
+          "type": "EvalExprActionComponent",
+          "left": 1131,
+          "top": 242,
+          "width": 384,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "expression": "extruders_list[selected_extruder].active_speed_amount"
+        },
+        {
+          "objID": "c106e4b5-f1d5-4c9f-a99c-e13b359dbee5",
+          "type": "EvalExprActionComponent",
+          "left": 1132,
+          "top": 296,
+          "width": 169,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "expression": "last_step_feed_btn"
+        },
+        {
+          "objID": "0c2094f6-9909-41c1-cacc-72b8b9ca3bd6",
+          "type": "EvalExprActionComponent",
+          "left": 1132,
+          "top": 350,
+          "width": 176,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "expression": "last_step_speed_btn"
+        },
+        {
+          "objID": "4a26e723-31d8-4810-9e46-5672ee920b83",
+          "type": "SetVariableActionComponent",
+          "left": 938,
+          "top": 404,
+          "width": 565,
+          "height": 79,
+          "customInputs": [
+            {
+              "objID": "56c31952-b59a-45ad-f38d-01e1eaf47b59",
+              "name": "extruder",
+              "type": "integer"
+            }
+          ],
+          "customOutputs": [],
+          "entries": [
+            {
+              "objID": "75f9e0f2-f7ee-47b9-fd80-8b5263f76678",
+              "variable": "last_step_feed_btn",
+              "value": "extruders_list[selected_extruder].active_feed_amount"
+            },
+            {
+              "objID": "0f503c4e-5db9-4bf4-d0f2-a42b9467b896",
+              "variable": "last_step_speed_btn",
+              "value": "extruders_list[selected_extruder].active_speed_amount"
+            }
+          ]
+        },
+        {
+          "objID": "1ca7f315-52cf-49b0-b22c-cf6672d49745",
+          "type": "EvalExprActionComponent",
+          "left": 1711,
+          "top": 596,
+          "width": 384,
+          "height": 54,
+          "customInputs": [],
+          "customOutputs": [],
+          "expression": "extruders_list[selected_extruder].active_speed_amount"
+        },
+        {
+          "objID": "75bcbeac-6688-44cb-97aa-e3fe3b02bac3",
+          "type": "SetVariableActionComponent",
+          "left": 1711,
+          "top": 666,
+          "width": 552,
+          "height": 79,
+          "customInputs": [
+            {
+              "objID": "fc0b778b-bc64-4bf0-ed85-d6e514917682",
               "name": "cur_btn_name",
               "type": "string"
             }
@@ -39104,8 +39226,13 @@
           "customOutputs": [],
           "entries": [
             {
-              "objID": "4e240749-8966-44b1-fd98-fba0ea3835cc",
-              "variable": "active_step_feed_btn",
+              "objID": "8a3d6859-b88a-410f-f002-47740d4f8e29",
+              "variable": "last_step_speed_btn",
+              "value": "cur_btn_name"
+            },
+            {
+              "objID": "ae087b3e-592f-4c5d-cbc7-058902105a33",
+              "variable": "extruders_list[selected_extruder].active_speed_amount",
               "value": "cur_btn_name"
             }
           ]
@@ -39162,39 +39289,11 @@
           "input": "btn_id"
         },
         {
-          "objID": "f2c2859c-140d-4936-a36d-491f351178b4",
-          "source": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
-          "output": "result",
-          "target": "8d848855-aa38-472a-c42b-553f52c381a7",
-          "input": "@seqin"
-        },
-        {
           "objID": "dc8011eb-b63c-45ca-ad3c-d30729c293e1",
           "source": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
           "output": "result",
           "target": "d0ce524e-99b5-4011-8e95-46fead0ba049",
           "input": "@seqin"
-        },
-        {
-          "objID": "d9baffab-ad1b-4e69-c85b-06ec4b5fe16a",
-          "source": "8d848855-aa38-472a-c42b-553f52c381a7",
-          "output": "result",
-          "target": "7b3499e7-1718-4382-e33b-2066b9d77aac",
-          "input": "@seqin"
-        },
-        {
-          "objID": "492e03e2-3bd2-4d38-dd09-ad981c3e0925",
-          "source": "8d848855-aa38-472a-c42b-553f52c381a7",
-          "output": "result",
-          "target": "a636faa3-654a-4766-fe01-5284460319d6",
-          "input": "@seqin"
-        },
-        {
-          "objID": "60e8e107-ae92-475d-934b-7dc48d2ca28a",
-          "source": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
-          "output": "result",
-          "target": "a636faa3-654a-4766-fe01-5284460319d6",
-          "input": "cur_btn_name"
         },
         {
           "objID": "8244d08d-916c-4530-f07d-61e7a9d779eb",
@@ -39335,6 +39434,104 @@
           "output": "365e12e7-d78d-4571-95a0-d6520e0a0633",
           "target": "7928baf4-3fcf-4d85-f8fd-ac8560882dbf",
           "input": "e"
+        },
+        {
+          "objID": "726a6c8f-22d7-4dce-8d82-0b32de4cbe58",
+          "source": "1b633946-ba7a-4e79-8315-96aa6a6561cc",
+          "output": "VALUE_CHANGED",
+          "target": "5de08c18-f4ca-44ea-a13a-86bdfd1889ab",
+          "input": "value"
+        },
+        {
+          "objID": "c3b05ada-c603-45da-fa68-141fa306691c",
+          "source": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "output": "variable",
+          "target": "577d0565-a910-43fe-e0be-6df5daf91820",
+          "input": "@seqin"
+        },
+        {
+          "objID": "7de36842-d469-41c9-9d77-cb8602b5dd2b",
+          "source": "577d0565-a910-43fe-e0be-6df5daf91820",
+          "output": "result",
+          "target": "a2606980-d861-4781-e26a-d8c826344a0e",
+          "input": "@seqin"
+        },
+        {
+          "objID": "fe0e46ba-d279-4d08-a65f-bbbc6b142ac6",
+          "source": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "output": "variable",
+          "target": "60fb3de5-72bb-4996-ff61-9723c9d60cbb",
+          "input": "@seqin"
+        },
+        {
+          "objID": "ad0a984d-fe80-4ac6-ed77-0427affa7870",
+          "source": "60fb3de5-72bb-4996-ff61-9723c9d60cbb",
+          "output": "result",
+          "target": "d0ce524e-99b5-4011-8e95-46fead0ba049",
+          "input": "@seqin"
+        },
+        {
+          "objID": "b15ade7c-460f-402c-99f7-478bc33c9f49",
+          "source": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "output": "variable",
+          "target": "c106e4b5-f1d5-4c9f-a99c-e13b359dbee5",
+          "input": "@seqin"
+        },
+        {
+          "objID": "99e7f52c-5768-4717-a998-4516d3449505",
+          "source": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "output": "variable",
+          "target": "0c2094f6-9909-41c1-cacc-72b8b9ca3bd6",
+          "input": "@seqin"
+        },
+        {
+          "objID": "6740b8fa-c25e-41d0-e9dc-1891e76f8c1e",
+          "source": "c106e4b5-f1d5-4c9f-a99c-e13b359dbee5",
+          "output": "result",
+          "target": "ffac06e6-1cc0-4a38-a5ca-32e006401731",
+          "input": "@seqin"
+        },
+        {
+          "objID": "dc25d930-6fb5-44ed-a181-c578357fe359",
+          "source": "0c2094f6-9909-41c1-cacc-72b8b9ca3bd6",
+          "output": "result",
+          "target": "7b3499e7-1718-4382-e33b-2066b9d77aac",
+          "input": "@seqin"
+        },
+        {
+          "objID": "6b3c6adc-e7ce-4c08-c4da-aa4bf23b047d",
+          "source": "516721d8-a45a-4011-c7aa-ec79a7414f86",
+          "output": "variable",
+          "target": "4a26e723-31d8-4810-9e46-5672ee920b83",
+          "input": "extruder"
+        },
+        {
+          "objID": "b5180630-d0db-455d-fe53-1e775e0eb017",
+          "source": "1ca7f315-52cf-49b0-b22c-cf6672d49745",
+          "output": "result",
+          "target": "75bcbeac-6688-44cb-97aa-e3fe3b02bac3",
+          "input": "@seqin"
+        },
+        {
+          "objID": "8d98a850-13af-4b32-fd6b-76c628377123",
+          "source": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
+          "output": "result",
+          "target": "1ca7f315-52cf-49b0-b22c-cf6672d49745",
+          "input": "@seqin"
+        },
+        {
+          "objID": "3e38e1e2-b7a5-485e-cae8-8b5afc940525",
+          "source": "9263ff2a-0c10-4c01-ce7d-fa430848b433",
+          "output": "result",
+          "target": "75bcbeac-6688-44cb-97aa-e3fe3b02bac3",
+          "input": "cur_btn_name"
+        },
+        {
+          "objID": "cfdd9ef9-31fd-480e-b4d0-ca9d2e503c4e",
+          "source": "1ca7f315-52cf-49b0-b22c-cf6672d49745",
+          "output": "result",
+          "target": "7b3499e7-1718-4382-e33b-2066b9d77aac",
+          "input": "@seqin"
         }
       ],
       "localVariables": [],

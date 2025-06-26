@@ -37,6 +37,8 @@ enum extruder_infoFlowStructureFields {
     FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_AVAILABILITY = 2,
     FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_CURRENT_TEMPERATURE = 3,
     FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_TARGET_TEMPERATURE = 4,
+    FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_FEED_AMOUNT = 5,
+    FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_SPEED_AMOUNT = 6,
     FLOW_STRUCTURE_EXTRUDER_INFO_NUM_FIELDS
 };
 
@@ -129,6 +131,20 @@ struct extruder_infoValue {
     }
     void target_temperature(float target_temperature) {
         value.getArray()->values[FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_TARGET_TEMPERATURE] = FloatValue(target_temperature);
+    }
+    
+    const char *active_feed_amount() {
+        return value.getArray()->values[FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_FEED_AMOUNT].getString();
+    }
+    void active_feed_amount(const char *active_feed_amount) {
+        value.getArray()->values[FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_FEED_AMOUNT] = StringValue(active_feed_amount);
+    }
+    
+    const char *active_speed_amount() {
+        return value.getArray()->values[FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_SPEED_AMOUNT].getString();
+    }
+    void active_speed_amount(const char *active_speed_amount) {
+        value.getArray()->values[FLOW_STRUCTURE_EXTRUDER_INFO_FIELD_ACTIVE_SPEED_AMOUNT] = StringValue(active_speed_amount);
     }
 };
 
