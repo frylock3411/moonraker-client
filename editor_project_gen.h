@@ -1,0 +1,135 @@
+/**
+ * @file editor_project_gen.h
+ */
+
+#ifndef EDITOR_PROJECT_GEN_H
+#define EDITOR_PROJECT_GEN_H
+
+#ifndef UI_SUBJECT_STRING_LENGTH
+#define UI_SUBJECT_STRING_LENGTH 256
+#endif
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/*********************
+ *      INCLUDES
+ *********************/
+
+#ifdef LV_LVGL_H_INCLUDE_SIMPLE
+    #include "lvgl.h"
+#else
+    #include "lvgl/lvgl.h"
+#endif
+
+/*********************
+ *      DEFINES
+ *********************/
+
+#define PRIMARY lv_color_hex(0x0277bd)
+
+#define GREY lv_color_hex(0xe0e0e0)
+
+#define ACCENT lv_color_hex(0x191b38)
+
+#define INFO lv_color_hex(0x9c27b0)
+
+#define WARNING lv_color_hex(0xffc107)
+
+#define POSITIVE lv_color_hex(0x4caf50)
+
+#define NEGATIVE lv_color_hex(0xff5252)
+
+/**********************
+ *      TYPEDEFS
+ **********************/
+
+/**********************
+ * GLOBAL VARIABLES
+ **********************/
+
+/*-------------------
+ * Permanent screens
+ *------------------*/
+
+/*----------------
+ * Global styles
+ *----------------*/
+
+/*----------------
+ * Fonts
+ *----------------*/
+
+extern lv_font_t * noto_sans_12;
+
+extern lv_font_t * noto_sans_18;
+
+extern lv_font_t * noto_sans_24;
+
+extern lv_font_t * mdi;
+
+extern lv_font_t * mdi_18;
+
+extern lv_font_t * mdi_12;
+
+/*----------------
+ * Images
+ *----------------*/
+
+extern const void * icon_32;
+extern const void * icon_16;
+
+/*----------------
+ * Subjects
+ *----------------*/
+
+/**********************
+ * GLOBAL PROTOTYPES
+ **********************/
+
+/*----------------
+ * Event Callbacks
+ *----------------*/
+
+/**
+ * Initialize the component library
+ */
+
+void editor_project_init_gen(const char * asset_path);
+
+/**********************
+ *      MACROS
+ **********************/
+
+/**********************
+ *   POST INCLUDES
+ **********************/
+
+/*Include all the widget and components of this library*/
+#include "components/buttons/border_button_gen.h"
+#include "components/buttons/button_gen.h"
+#include "components/buttons/dropdown_button_gen.h"
+#include "components/buttons/flat_button_gen.h"
+#include "components/buttons/icon_border_button_gen.h"
+#include "components/buttons/icon_flat_button_gen.h"
+#include "components/common/banner_gen.h"
+#include "components/common/bar_header_gen.h"
+#include "components/common/bottomnav_gen.h"
+#include "components/common/column_gen.h"
+#include "components/common/panel_gen.h"
+#include "components/common/row_gen.h"
+#include "components/common/sidenav_gen.h"
+#include "components/pages/settings/settings_index_gen.h"
+#include "components/top/topnav_gen.h"
+#include "components/top/top_notifications_gen.h"
+#include "components/top/top_switches_gen.h"
+#include "screens/index_gen.h"
+#include "screens/top_gen.h"
+#include "screens/wizard_gen.h"
+
+#ifdef __cplusplus
+} /*extern "C"*/
+#endif
+
+#endif /*EDITOR_PROJECT_GEN_H*/

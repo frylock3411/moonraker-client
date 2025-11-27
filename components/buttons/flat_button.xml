@@ -1,0 +1,21 @@
+<component>
+	<styles>
+		<style name="pressed" text_opa="75%" />
+	</styles>
+	<api>
+		<prop name="color" type="color" default="#primary" />
+		<prop name="label" type="string" default="BUTTON" />
+	</api>
+	<view
+		extends="lv_button"
+		style_text_color="$color"
+		style_radius="3"
+		style_shadow_width="0"
+		style_bg_opa="0"
+		style_text_font="noto_sans_24"
+	>
+		<remove_style selector="pressed" />
+		<style name="pressed" selector="pressed" />
+		<lv_label text="$label" />
+	</view>
+</component>

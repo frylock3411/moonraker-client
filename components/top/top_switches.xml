@@ -1,0 +1,70 @@
+<component>
+	<view extends="row" style_pad_row="4" style_pad_column="4" width="100%" style_flex_main_place="space_evenly">
+		<icon_border_button
+			label="5D MODULE"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰐫"
+			icon_font="mdi"
+		/>
+		<icon_border_button
+			label="3D MODULE"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰐫"
+			icon_font="mdi"
+		/>
+		<icon_border_button
+			label="-- MODULE"
+			style_text_font="noto_sans_18"
+			color="#negative"
+			icon_color="#negative"
+			icon="󰐫"
+			icon_font="mdi"
+		/>
+		<icon_border_button
+			label="EXTRUDER"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#positive"
+			icon="󰄯"
+			icon_font="mdi"
+		/>
+		<icon_border_button
+			label="LIGHT"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰌶"
+			icon_font="mdi"
+		/>
+
+		<icon_border_button
+			label="NETWORK"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰖩"
+			icon_font="mdi"
+		/>
+		<icon_border_button
+			label="LOCK"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰌾"
+			icon_font="mdi"
+		/>
+		<dropdown_button
+			label="POWER OFF"
+			style_text_font="noto_sans_18"
+			color="#accent"
+			icon_color="#accent"
+			icon="󰤆"
+			icon_font="mdi"
+			options="Restart&#10;Reboot&#10;Power off"
+		/>
+	</view>
+</component>

@@ -1,0 +1,40 @@
+<globals>
+	<api>
+		<!-- Add <enumdefs> here -->
+	</api>
+
+	<consts>
+		<!-- Add <px>, <int>, <color> etc here -->
+		<color name="primary" value="0x0277bd" />
+		<color name="grey" value="0xe0e0e0" />
+		<color name="accent" value="0x191b38" />
+		<color name="info" value="0x9c27b0" />
+		<color name="warning" value="0xffc107" />
+		<color name="positive" value="0x4caf50" />
+		<color name="negative" value="0xff5252" />
+	</consts>
+
+	<styles>
+		<!-- Add <style> tags here -->
+	</styles>
+
+	<subjects>
+		<!-- Add <int>, <string>, or <float> subjects here -->
+	</subjects>
+
+	<images>
+		<!-- Add <file> or <data> tags here -->
+		<file name="icon_32" src_path="images/icon_32.png" file_format="png" />
+		<file name="icon_16" src_path="images/icon_16.png" file_format="png" />
+	</images>
+
+	<fonts>
+		<!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
+		<bin as_file="true" name="noto_sans_12" size="12" src_path="fonts/noto_sans.ttf" bpp="4" />
+		<bin as_file="true" name="noto_sans_18" size="18" src_path="fonts/noto_sans.ttf" bpp="4" />
+		<bin as_file="true" name="noto_sans_24" size="24" src_path="fonts/noto_sans.ttf" bpp="4" />
+		<tiny_ttf as_file="true" name="mdi" size="24" src_path="fonts/mdi.ttf" />
+		<tiny_ttf as_file="true" name="mdi_18" size="18" src_path="fonts/mdi.ttf" />
+		<tiny_ttf as_file="true" name="mdi_12" size="12" src_path="fonts/mdi.ttf" />
+	</fonts>
+</globals>

@@ -1,0 +1,60 @@
+<component>
+	<previews>
+		<preview width="800" height="480" />
+	</previews>
+	<styles>
+		<style name="checked_style" bg_color="#primary" text_color="#primary" border_width="0" radius="3" />
+	</styles>
+	<api>
+		<prop name="active" type="int" default="0" />
+	</api>
+	<view>
+		<remove_style_all />
+		<lv_tabview width="100%" height="100%" tab_bar_position="bottom" style_bg_color="0xffffff">
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2">
+				<control_index width="100%" height="100%" />
+			</lv_tabview-tab>
+			<lv_tabview-tab text="" style_pad_all="2">
+				<settings_index width="100%" height="100%" />
+			</lv_tabview-tab>
+			<lv_tabview-tab_bar
+				style_text_font="mdi"
+				style_border_side="top"
+				style_border_width="1"
+				style_border_color="#grey"
+				scrollable="true"
+			/>
+
+			<lv_tabview-tab_button index="0">
+				<style name="checked_style" selector="checked" />
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+					<lv_label text="󰕮" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="PRINT" style_text_font="noto_sans_18" event_bubble="true" />
+				</column>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="1">
+				<style name="checked_style" selector="checked" />
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+					<lv_label text="󱀲" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="FILES" style_text_font="noto_sans_18" event_bubble="true" />
+				</column>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="2">
+				<style name="checked_style" selector="checked" />
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+					<lv_label text="󰭩" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="CONTROL" style_text_font="noto_sans_18" event_bubble="true" />
+				</column>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="3">
+				<style name="checked_style" selector="checked" />
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+					<lv_label text="󰒓" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="SETTINGS" style_text_font="noto_sans_18" event_bubble="true" />
+				</column>
+			</lv_tabview-tab_button>
+		</lv_tabview>
+	</view>
+</component>
