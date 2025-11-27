@@ -4,6 +4,8 @@
 	</previews>
 	<styles>
 		<style name="checked_style" bg_color="#primary" text_color="#primary" border_width="0" radius="3" />
+		<style name="nav_column" width="100%" />
+
 	</styles>
 	<api>
 		<prop name="active" type="int" default="0" />
@@ -18,12 +20,7 @@
 			<lv_tabview-tab text="" style_pad_all="2">
 				<top_notifications />
 			</lv_tabview-tab>
-			<lv_tabview-tab_bar
-				style_text_font="mdi"
-				style_border_side="bottom"
-				style_border_width="1"
-				style_border_color="#grey"
-			/>
+			<lv_tabview-tab_bar style_text_font="mdi" style_border_side="bottom" style_border_width="1" style_border_color="#grey" />
 			<!--<lv_tabview-tab_button index="0">
 				<style name="checked_style" selector="checked" />
 				<column align="center" style_flex_cross_place="center" event_bubble="true">
@@ -33,16 +30,18 @@
 			</lv_tabview-tab_button>-->
 			<lv_tabview-tab_button index="0">
 				<style name="checked_style" selector="checked" />
-				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2" style_pad_hor="2">
+					<style name="nav_column" />
 					<lv_label text="󱕂" style_text_font="mdi" event_bubble="true" />
-					<lv_label text="SWITCH" style_text_font="noto_sans_18" event_bubble="true" />
+					<lv_label text="SWITCH" style_text_font="noto_sans_18" event_bubble="true" style_text_align="center" width="100%" long_mode="scroll_circular"/>
 				</column>
 			</lv_tabview-tab_button>
 			<lv_tabview-tab_button index="1">
 				<style name="checked_style" selector="checked" />
-				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2">
+				<column align="center" style_flex_cross_place="center" event_bubble="true" style_pad_row="2" style_pad_hor="2">
+					<style name="nav_column" />
 					<lv_label text="󰅸" style_text_font="mdi" event_bubble="true" />
-					<lv_label text="NOTIFICATIONS" style_text_font="noto_sans_18" event_bubble="true" />
+					<lv_label text="NOTIFICATIONS" style_text_font="noto_sans_18" event_bubble="true" style_text_align="center" width="100%" long_mode="scroll_circular"/>
 				</column>
 			</lv_tabview-tab_button>
 		</lv_tabview>

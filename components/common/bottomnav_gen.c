@@ -126,6 +126,7 @@ lv_obj_t * bottomnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_4, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_5 = lv_label_create(column_2);
+    lv_label_set_long_mode(lv_label_5, LV_LABEL_LONG_MODE_SCROLL_CIRCULAR);
     lv_label_set_text(lv_label_5, "CONTROL");
     lv_obj_set_style_text_font(lv_label_5, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_5, LV_OBJ_FLAG_EVENT_BUBBLE, true);

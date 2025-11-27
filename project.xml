@@ -9,5 +9,8 @@
 		<target name="nebula">
 			<display height="480" width="272" />
 		</target>
+		<target name="nebula_hor">
+			<display height="272" width="480" />
+		</target>
 	</targets>
 </project>
