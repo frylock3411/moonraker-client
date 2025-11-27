@@ -6,6 +6,6 @@
 		<style name="style_main" />
 		<bar_header />
 		<sidenav width="100%" height="100%" style_margin_top="32" align="bottom_mid" />
-		<bottomnav width="100%" height="100%" style_margin_top="32" align="bottom_mid" />
+		<!--<bottomnav width="100%" height="100%" style_margin_top="32" align="bottom_mid" />-->
 	</view>
 </screen>
