@@ -8,7 +8,7 @@
  *********************/
 
 #include "bottomnav_gen.h"
-#include "editor_project.h"
+#include "ste_app_client_light.h"
 
 /*********************
  *      DEFINES
@@ -63,28 +63,36 @@ lv_obj_t * bottomnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_2 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * control_index_0 = control_index_create(lv_tabview_tab_2, 0);
+    lv_obj_set_width(control_index_0, lv_pct(100));
+    lv_obj_set_height(control_index_0, lv_pct(100));
+    
     lv_obj_t * lv_tabview_tab_3 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * settings_index_0 = settings_index_create(lv_tabview_tab_3, 0);
+    lv_obj_set_width(settings_index_0, lv_pct(100));
+    lv_obj_set_height(settings_index_0, lv_pct(100));
     
     lv_obj_t * lv_tabview_tab_bar_0 = lv_tabview_get_tab_bar(lv_tabview_0);
     lv_obj_set_style_text_font(lv_tabview_0, mdi, 0);
     lv_obj_set_style_border_side(lv_tabview_0, LV_BORDER_SIDE_TOP, 0);
     lv_obj_set_style_border_width(lv_tabview_0, 1, 0);
     lv_obj_set_style_border_color(lv_tabview_0, GREY, 0);
+    lv_obj_set_flag(lv_tabview_0, LV_OBJ_FLAG_SCROLLABLE, true);
     lv_obj_t * lv_tabview_tab_button_0 = lv_tabview_get_tab_button(lv_tabview_0, 0);
     lv_obj_add_style(lv_tabview_tab_button_0, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * column_0 = column_create(lv_tabview_tab_button_0);
     lv_obj_set_align(column_0, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_0, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_0, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_0, 2, 0);
     lv_obj_t * lv_label_0 = lv_label_create(column_0);
     lv_label_set_text(lv_label_0, "󰕮");
     lv_obj_set_style_text_font(lv_label_0, mdi, 0);
     lv_obj_set_flag(lv_label_0, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_1 = lv_label_create(column_0);
-    lv_label_set_text(lv_label_1, "Print");
+    lv_label_set_text(lv_label_1, "PRINT");
     lv_obj_set_style_text_font(lv_label_1, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -94,13 +102,14 @@ lv_obj_t * bottomnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_align(column_1, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_1, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_1, 2, 0);
     lv_obj_t * lv_label_2 = lv_label_create(column_1);
     lv_label_set_text(lv_label_2, "󱀲");
     lv_obj_set_style_text_font(lv_label_2, mdi, 0);
     lv_obj_set_flag(lv_label_2, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_3 = lv_label_create(column_1);
-    lv_label_set_text(lv_label_3, "Files");
+    lv_label_set_text(lv_label_3, "FILES");
     lv_obj_set_style_text_font(lv_label_3, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -110,13 +119,14 @@ lv_obj_t * bottomnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_align(column_2, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_2, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_2, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_2, 2, 0);
     lv_obj_t * lv_label_4 = lv_label_create(column_2);
     lv_label_set_text(lv_label_4, "󰭩");
     lv_obj_set_style_text_font(lv_label_4, mdi, 0);
     lv_obj_set_flag(lv_label_4, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_5 = lv_label_create(column_2);
-    lv_label_set_text(lv_label_5, "Control");
+    lv_label_set_text(lv_label_5, "CONTROL");
     lv_obj_set_style_text_font(lv_label_5, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_5, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -126,13 +136,14 @@ lv_obj_t * bottomnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_align(column_3, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_3, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_3, 2, 0);
     lv_obj_t * lv_label_6 = lv_label_create(column_3);
     lv_label_set_text(lv_label_6, "󰒓");
     lv_obj_set_style_text_font(lv_label_6, mdi, 0);
     lv_obj_set_flag(lv_label_6, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_7 = lv_label_create(column_3);
-    lv_label_set_text(lv_label_7, "Settings");
+    lv_label_set_text(lv_label_7, "SETTINGS");
     lv_obj_set_style_text_font(lv_label_7, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_7, LV_OBJ_FLAG_EVENT_BUBBLE, true);
 

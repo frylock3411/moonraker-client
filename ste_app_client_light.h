@@ -1,9 +1,9 @@
 /**
- * @file editor_project.h
+ * @file ste_app_client_light.h
  */
 
-#ifndef EDITOR_PROJECT_H
-#define EDITOR_PROJECT_H
+#ifndef STE_APP_CLIENT_LIGHT_H
+#define STE_APP_CLIENT_LIGHT_H
 
 #ifdef __cplusplus
 extern "C" {
@@ -13,7 +13,7 @@ extern "C" {
  *      INCLUDES
  *********************/
 
-#include "editor_project_gen.h"
+#include "ste_app_client_light_gen.h"
 
 /*********************
  *      DEFINES
@@ -34,7 +34,7 @@ extern "C" {
 /**
  * Initialize the component library
  */
-void editor_project_init(const char * asset_path);
+void ste_app_client_light_init(const char * asset_path);
 
 /**********************
  *      MACROS
@@ -44,4 +44,4 @@ void editor_project_init(const char * asset_path);
 } /*extern "C"*/
 #endif
 
-#endif /*EDITOR_PROJECT_H*/
+#endif /*STE_APP_CLIENT_LIGHT_H*/

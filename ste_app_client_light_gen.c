@@ -1,12 +1,12 @@
 /**
- * @file editor_project_gen.c
+ * @file ste_app_client_light_gen.c
  */
 
 /*********************
  *      INCLUDES
  *********************/
 
-#include "editor_project_gen.h"
+#include "ste_app_client_light_gen.h"
 
 #if LV_USE_XML
 #endif /* LV_USE_XML */
@@ -73,7 +73,7 @@ const void * icon_16;
  *   GLOBAL FUNCTIONS
  **********************/
 
-void editor_project_init_gen(const char * asset_path)
+void ste_app_client_light_init_gen(const char * asset_path)
 {
     char buf[256];
 

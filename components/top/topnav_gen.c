@@ -8,7 +8,7 @@
  *********************/
 
 #include "topnav_gen.h"
-#include "editor_project.h"
+#include "ste_app_client_light.h"
 
 /*********************
  *      DEFINES
@@ -76,13 +76,14 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_align(column_0, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_0, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_0, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_0, 2, 0);
     lv_obj_t * lv_label_0 = lv_label_create(column_0);
     lv_label_set_text(lv_label_0, "󱕂");
     lv_obj_set_style_text_font(lv_label_0, mdi, 0);
     lv_obj_set_flag(lv_label_0, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_1 = lv_label_create(column_0);
-    lv_label_set_text(lv_label_1, "Switch");
+    lv_label_set_text(lv_label_1, "SWITCH");
     lv_obj_set_style_text_font(lv_label_1, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -92,13 +93,14 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_align(column_1, LV_ALIGN_CENTER);
     lv_obj_set_style_flex_cross_place(column_1, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_pad_row(column_1, 2, 0);
     lv_obj_t * lv_label_2 = lv_label_create(column_1);
     lv_label_set_text(lv_label_2, "󰅸");
     lv_obj_set_style_text_font(lv_label_2, mdi, 0);
     lv_obj_set_flag(lv_label_2, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_3 = lv_label_create(column_1);
-    lv_label_set_text(lv_label_3, "Notifications");
+    lv_label_set_text(lv_label_3, "NOTIFICATIONS");
     lv_obj_set_style_text_font(lv_label_3, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
 

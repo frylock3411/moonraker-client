@@ -8,7 +8,7 @@
  *********************/
 
 #include "panel_gen.h"
-#include "editor_project.h"
+#include "ste_app_client_light.h"
 
 /*********************
  *      DEFINES

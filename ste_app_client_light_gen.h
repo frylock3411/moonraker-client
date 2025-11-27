@@ -1,9 +1,9 @@
 /**
- * @file editor_project_gen.h
+ * @file ste_app_client_light_gen.h
  */
 
-#ifndef EDITOR_PROJECT_GEN_H
-#define EDITOR_PROJECT_GEN_H
+#ifndef STE_APP_CLIENT_LIGHT_GEN_H
+#define STE_APP_CLIENT_LIGHT_GEN_H
 
 #ifndef UI_SUBJECT_STRING_LENGTH
 #define UI_SUBJECT_STRING_LENGTH 256
@@ -96,7 +96,7 @@ extern const void * icon_16;
  * Initialize the component library
  */
 
-void editor_project_init_gen(const char * asset_path);
+void ste_app_client_light_init_gen(const char * asset_path);
 
 /**********************
  *      MACROS
@@ -120,6 +120,7 @@ void editor_project_init_gen(const char * asset_path);
 #include "components/common/panel_gen.h"
 #include "components/common/row_gen.h"
 #include "components/common/sidenav_gen.h"
+#include "components/pages/control/control_index_gen.h"
 #include "components/pages/settings/settings_index_gen.h"
 #include "components/top/topnav_gen.h"
 #include "components/top/top_notifications_gen.h"
@@ -132,4 +133,4 @@ void editor_project_init_gen(const char * asset_path);
 } /*extern "C"*/
 #endif
 
-#endif /*EDITOR_PROJECT_GEN_H*/
+#endif /*STE_APP_CLIENT_LIGHT_GEN_H*/

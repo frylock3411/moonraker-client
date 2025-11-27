@@ -1,12 +1,12 @@
 /**
- * @file editor_project.c
+ * @file ste_app_client_light.c
  */
 
 /*********************
  *      INCLUDES
  *********************/
 
-#include "editor_project.h"
+#include "ste_app_client_light.h"
 
 /*********************
  *      DEFINES
@@ -32,9 +32,9 @@
  *   GLOBAL FUNCTIONS
  **********************/
 
-void editor_project_init(const char * asset_path)
+void ste_app_client_light_init(const char * asset_path)
 {
-    editor_project_init_gen(asset_path);
+    ste_app_client_light_init_gen(asset_path);
 
     /* Add your own custom code here if needed */
 }
