@@ -1,0 +1,136 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="1">
+			<panel width="100%" height="content">
+				<column width="100%">
+					<row width="100%">
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="X0.00 (0) | Y0.00 (0)"
+							width="75%"
+						/>
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="Z0.00 (0)"
+							width="25%"
+						/>
+					</row>
+					<row width="100%">
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="WCS 1 | X-117.33 | Y-184.01"
+							width="75%"
+						/>
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="WCS 1 Z-151.72"
+							width="25%"
+						/>
+					</row>
+					<row width="100%" style_pad_all="2">
+						<row width="75%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅃" />
+						</row>
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅃" />
+						</row>
+					</row>
+					<row width="100%" style_pad_all="2">
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅁" />
+						</row>
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰋜" />
+						</row>
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅂" />
+						</row>
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰋜" />
+						</row>
+					</row>
+					<row width="100%" style_pad_all="2">
+						<row width="75%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅀" />
+						</row>
+						<row width="25%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅀" />
+						</row>
+					</row>
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%">
+					<row width="100%">
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="A0.00"
+							width="100%"
+						/>
+					</row>
+					<row width="100%" style_pad_all="2">
+						<row width="33%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅃" />
+						</row>
+						<row width="34%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰋜" />
+						</row>
+						<row width="33%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰅀" />
+						</row>
+					</row>
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%">
+					<row width="100%">
+						<lv_label
+							style_text_align="center"
+							style_text_font="noto_sans_18"
+							style_text_color="#primary"
+							text="C0.00"
+							width="100%"
+						/>
+					</row>
+					<row width="100%" style_pad_all="2">
+						<row width="33%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰑎" />
+						</row>
+						<row width="34%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰋜" />
+						</row>
+						<row width="33%" style_flex_main_place="center">
+							<round_border_button icon_font="mdi_48" icon="󰕌" />
+						</row>
+					</row>
+				</column>
+			</panel>
+			<lv_label
+				style_pad_ver="8"
+				width="100%"
+				style_text_align="center"
+				text="Steps [mm]"
+				style_text_font="noto_sans_12"
+			/>
+			<border_button_matrix buttons="'0.1' '1' '10' '25' '50'" />
+			<lv_label
+				style_pad_ver="8"
+				width="100%"
+				style_text_align="center"
+				text="Steps [mm]"
+				style_text_font="noto_sans_12"
+			/>
+			<slider />
+		</column>
+	</view>
+</component>

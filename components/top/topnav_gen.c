@@ -35,6 +35,7 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     LV_TRACE_OBJ_CREATE("begin");
 
     static lv_style_t checked_style;
+    static lv_style_t nav_column;
 
     static bool style_inited = false;
 
@@ -44,6 +45,9 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
         lv_style_set_text_color(&checked_style, PRIMARY);
         lv_style_set_border_width(&checked_style, 0);
         lv_style_set_radius(&checked_style, 3);
+
+        lv_style_init(&nav_column);
+        lv_style_set_width(&nav_column, lv_pct(100));
 
         style_inited = true;
     }
@@ -77,6 +81,8 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_flex_cross_place(column_0, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_0, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_row(column_0, 2, 0);
+    lv_obj_set_style_pad_hor(column_0, 2, 0);
+    lv_obj_add_style(column_0, &nav_column, 0);
     lv_obj_t * lv_label_0 = lv_label_create(column_0);
     lv_label_set_text(lv_label_0, "󱕂");
     lv_obj_set_style_text_font(lv_label_0, mdi, 0);
@@ -86,6 +92,9 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_label_set_text(lv_label_1, "SWITCH");
     lv_obj_set_style_text_font(lv_label_1, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_text_align(lv_label_1, LV_TEXT_ALIGN_CENTER, 0);
+    lv_obj_set_width(lv_label_1, lv_pct(100));
+    lv_label_set_long_mode(lv_label_1, LV_LABEL_LONG_MODE_SCROLL_CIRCULAR);
     
     lv_obj_t * lv_tabview_tab_button_1 = lv_tabview_get_tab_button(lv_tabview_0, 1);
     lv_obj_add_style(lv_tabview_tab_button_1, &checked_style, LV_STATE_CHECKED);
@@ -94,6 +103,8 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_flex_cross_place(column_1, LV_FLEX_ALIGN_CENTER, 0);
     lv_obj_set_flag(column_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_row(column_1, 2, 0);
+    lv_obj_set_style_pad_hor(column_1, 2, 0);
+    lv_obj_add_style(column_1, &nav_column, 0);
     lv_obj_t * lv_label_2 = lv_label_create(column_1);
     lv_label_set_text(lv_label_2, "󰅸");
     lv_obj_set_style_text_font(lv_label_2, mdi, 0);
@@ -103,6 +114,9 @@ lv_obj_t * topnav_create(lv_obj_t * parent, int32_t active)
     lv_label_set_text(lv_label_3, "NOTIFICATIONS");
     lv_obj_set_style_text_font(lv_label_3, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
+    lv_obj_set_style_text_align(lv_label_3, LV_TEXT_ALIGN_CENTER, 0);
+    lv_obj_set_width(lv_label_3, lv_pct(100));
+    lv_label_set_long_mode(lv_label_3, LV_LABEL_LONG_MODE_SCROLL_CIRCULAR);
 
     LV_TRACE_OBJ_CREATE("finished");
 

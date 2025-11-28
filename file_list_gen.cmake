@@ -2,11 +2,13 @@ list(
   APPEND
   PROJECT_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/border_button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/buttons/border_button_matrix_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/dropdown_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/flat_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_flat_button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/buttons/round_border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/banner_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/bar_header_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/bottomnav_gen.c
@@ -15,10 +17,13 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/jog_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/settings_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/topnav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/top_notifications_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/top_switches_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/wizards/wizard_card_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/top_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/wizard_gen.c

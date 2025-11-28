@@ -1,0 +1,19 @@
+<component>
+	<styles>
+		<style name="slider_knob" bg_color="#primary" />
+		<style name="slider_indicator" bg_color="#primary" />
+		<style name="slider_base" bg_color="#primary" height="4" bg_opa="10%" />
+	</styles>
+	<view extends="row" style_flex_cross_place="center" width="100%" style_flex_main_place="space_between">
+		<round_border_button icon="󰍴" />
+		<lv_slider style_max_width="45%" value="50">
+			<style name="slider_base" />
+			<style name="slider_knob" selector="knob" />
+			<style name="slider_indicator" selector="indicator" />
+		</lv_slider>
+		<lv_obj style_border_width="1" width="content" height="content" style_border_color="#primary" style_pad_all="2">
+			<lv_label text="100" style_text_color="#primary" style_bg_opa="1" style_text_font="noto_sans_18" />
+		</lv_obj>
+		<round_border_button icon="󰐕" />
+	</view>
+</component>

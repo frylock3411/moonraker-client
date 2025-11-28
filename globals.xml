@@ -24,8 +24,9 @@
 
 	<images>
 		<!-- Add <file> or <data> tags here -->
-		<file name="icon_32" src_path="images/icon_32.png" file_format="png" />
-		<file name="icon_16" src_path="images/icon_16.png" file_format="png" />
+		<file name="icon_32" src_path="images/icon_32.png" />
+		<file name="icon_16" src_path="images/icon_16.png" />
+		<file name="wizard" src_path="images/wizard.png" />
 	</images>
 
 	<fonts>
@@ -36,5 +37,7 @@
 		<tiny_ttf as_file="true" name="mdi" size="24" src_path="fonts/mdi.ttf" />
 		<tiny_ttf as_file="true" name="mdi_18" size="18" src_path="fonts/mdi.ttf" />
 		<tiny_ttf as_file="true" name="mdi_12" size="12" src_path="fonts/mdi.ttf" />
+		<tiny_ttf as_file="true" name="mdi_30" size="30" src_path="fonts/mdi.ttf" />
+		<tiny_ttf as_file="true" name="mdi_48" size="48" src_path="fonts/mdi.ttf" />
 	</fonts>
 </globals>

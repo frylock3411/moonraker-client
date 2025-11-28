@@ -56,12 +56,6 @@ lv_obj_t * index_create(void)
     lv_obj_set_height(sidenav_0, lv_pct(100));
     lv_obj_set_style_margin_top(sidenav_0, 32, 0);
     lv_obj_set_align(sidenav_0, LV_ALIGN_BOTTOM_MID);
-    
-    lv_obj_t * bottomnav_0 = bottomnav_create(lv_obj_0, 0);
-    lv_obj_set_width(bottomnav_0, lv_pct(100));
-    lv_obj_set_height(bottomnav_0, lv_pct(100));
-    lv_obj_set_style_margin_top(bottomnav_0, 32, 0);
-    lv_obj_set_align(bottomnav_0, LV_ALIGN_BOTTOM_MID);
 
     LV_TRACE_OBJ_CREATE("finished");
 

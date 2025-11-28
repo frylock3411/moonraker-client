@@ -93,8 +93,9 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_border_side(lv_tabview_0, LV_BORDER_SIDE_RIGHT, 0);
     lv_obj_set_style_border_width(lv_tabview_0, 1, 0);
     lv_obj_set_style_border_color(lv_tabview_0, GREY, 0);
+    lv_obj_set_scrollbar_mode(lv_tabview_0, LV_SCROLLBAR_MODE_AUTO);
     lv_obj_t * lv_tabview_tab_button_0 = lv_tabview_get_tab_button(lv_tabview_0, 0);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_0, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_0 = row_create(lv_tabview_tab_button_0);
     lv_obj_set_align(row_0, LV_ALIGN_LEFT_MID);
@@ -112,7 +113,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_1, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_1 = lv_tabview_get_tab_button(lv_tabview_0, 1);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_1, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_1 = row_create(lv_tabview_tab_button_1);
     lv_obj_set_align(row_1, LV_ALIGN_LEFT_MID);
@@ -130,7 +131,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_2 = lv_tabview_get_tab_button(lv_tabview_0, 2);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_2, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_2 = row_create(lv_tabview_tab_button_2);
     lv_obj_set_align(row_2, LV_ALIGN_LEFT_MID);
@@ -148,7 +149,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_5, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_3 = lv_tabview_get_tab_button(lv_tabview_0, 3);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_3, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_3 = row_create(lv_tabview_tab_button_3);
     lv_obj_set_align(row_3, LV_ALIGN_LEFT_MID);
@@ -166,7 +167,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_7, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_4 = lv_tabview_get_tab_button(lv_tabview_0, 4);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_4, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_4 = row_create(lv_tabview_tab_button_4);
     lv_obj_set_align(row_4, LV_ALIGN_LEFT_MID);
@@ -184,7 +185,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_9, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_5 = lv_tabview_get_tab_button(lv_tabview_0, 5);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_5, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_5 = row_create(lv_tabview_tab_button_5);
     lv_obj_set_align(row_5, LV_ALIGN_LEFT_MID);
@@ -202,7 +203,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_11, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_6 = lv_tabview_get_tab_button(lv_tabview_0, 6);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_6, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_6 = row_create(lv_tabview_tab_button_6);
     lv_obj_set_align(row_6, LV_ALIGN_LEFT_MID);
@@ -220,7 +221,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_13, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_7 = lv_tabview_get_tab_button(lv_tabview_0, 7);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_7, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_7 = row_create(lv_tabview_tab_button_7);
     lv_obj_set_align(row_7, LV_ALIGN_LEFT_MID);
@@ -238,7 +239,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_15, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_8 = lv_tabview_get_tab_button(lv_tabview_0, 8);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_8, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_8 = row_create(lv_tabview_tab_button_8);
     lv_obj_set_align(row_8, LV_ALIGN_LEFT_MID);
@@ -256,7 +257,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_17, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_9 = lv_tabview_get_tab_button(lv_tabview_0, 9);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_9, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_9 = row_create(lv_tabview_tab_button_9);
     lv_obj_set_align(row_9, LV_ALIGN_LEFT_MID);
@@ -274,7 +275,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_19, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_10 = lv_tabview_get_tab_button(lv_tabview_0, 10);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_10, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_10 = row_create(lv_tabview_tab_button_10);
     lv_obj_set_align(row_10, LV_ALIGN_LEFT_MID);
@@ -292,7 +293,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_21, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_11 = lv_tabview_get_tab_button(lv_tabview_0, 11);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_11, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_11 = row_create(lv_tabview_tab_button_11);
     lv_obj_set_align(row_11, LV_ALIGN_LEFT_MID);
@@ -310,7 +311,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_23, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_12 = lv_tabview_get_tab_button(lv_tabview_0, 12);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_12, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_12 = row_create(lv_tabview_tab_button_12);
     lv_obj_set_align(row_12, LV_ALIGN_LEFT_MID);
@@ -328,7 +329,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_25, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_13 = lv_tabview_get_tab_button(lv_tabview_0, 13);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_13, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_13 = row_create(lv_tabview_tab_button_13);
     lv_obj_set_align(row_13, LV_ALIGN_LEFT_MID);
@@ -346,7 +347,7 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(lv_label_27, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_tabview_tab_button_14 = lv_tabview_get_tab_button(lv_tabview_0, 14);
-    lv_obj_set_style_min_height(lv_tabview_0, 24, 0);
+    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
     lv_obj_add_style(lv_tabview_tab_button_14, &checked_style, LV_STATE_CHECKED);
     lv_obj_t * row_14 = row_create(lv_tabview_tab_button_14);
     lv_obj_set_align(row_14, LV_ALIGN_LEFT_MID);

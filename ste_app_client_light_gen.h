@@ -73,12 +73,17 @@ extern lv_font_t * mdi_18;
 
 extern lv_font_t * mdi_12;
 
+extern lv_font_t * mdi_30;
+
+extern lv_font_t * mdi_48;
+
 /*----------------
  * Images
  *----------------*/
 
 extern const void * icon_32;
 extern const void * icon_16;
+extern const void * wizard;
 
 /*----------------
  * Subjects
@@ -91,6 +96,8 @@ extern const void * icon_16;
 /*----------------
  * Event Callbacks
  *----------------*/
+
+void click(lv_event_t * e);
 
 /**
  * Initialize the component library
@@ -108,11 +115,13 @@ void ste_app_client_light_init_gen(const char * asset_path);
 
 /*Include all the widget and components of this library*/
 #include "components/buttons/border_button_gen.h"
+#include "components/buttons/border_button_matrix_gen.h"
 #include "components/buttons/button_gen.h"
 #include "components/buttons/dropdown_button_gen.h"
 #include "components/buttons/flat_button_gen.h"
 #include "components/buttons/icon_border_button_gen.h"
 #include "components/buttons/icon_flat_button_gen.h"
+#include "components/buttons/round_border_button_gen.h"
 #include "components/common/banner_gen.h"
 #include "components/common/bar_header_gen.h"
 #include "components/common/bottomnav_gen.h"
@@ -121,10 +130,13 @@ void ste_app_client_light_init_gen(const char * asset_path);
 #include "components/common/row_gen.h"
 #include "components/common/sidenav_gen.h"
 #include "components/pages/control/control_index_gen.h"
+#include "components/pages/control/jog_gen.h"
+#include "components/pages/control/wizards_gen.h"
 #include "components/pages/settings/settings_index_gen.h"
 #include "components/top/topnav_gen.h"
 #include "components/top/top_notifications_gen.h"
 #include "components/top/top_switches_gen.h"
+#include "components/wizards/wizard_card_gen.h"
 #include "screens/index_gen.h"
 #include "screens/top_gen.h"
 #include "screens/wizard_gen.h"
