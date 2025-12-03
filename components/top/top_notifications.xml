@@ -1,0 +1,17 @@
+<component>
+	<view extends="row" style_pad_row="4" style_pad_column="4" width="100%" style_flex_main_place="space_between">
+		<icon_flat_button icon="󰎟" icon_font="mdi_18" style_text_font="noto_sans_18" label="READ ALL" />
+		<flat_button style_text_font="noto_sans_18" label="READ" />
+		<column width="100%" style_pad_all="0" style_pad_row="4">
+			<banner width="100%" />
+			<banner
+				width="100%"
+				text="Multiline notification&#10;Multiline notification&#10;Multiline notification&#10;Multiline notification&#10;Multiline notification&#10;Multiline notification&#10;Multiline notification"
+			/>
+			<banner width="100%" />
+			<banner width="100%" />
+			<banner width="100%" color="#positive" />
+			<banner width="100%" color="#info" />
+		</column>
+	</view>
+</component>

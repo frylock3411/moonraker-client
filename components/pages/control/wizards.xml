@@ -1,0 +1,10 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<row width="100%" style_pad_column="4" style_pad_row="4" style_flex_main_place="space_around">
+			<wizard_card label="Change material" badge_label="" />
+			<wizard_card label="Bed mesh" />
+			<wizard_card label="Bed mesh" badge_color="#accent" badge_label="5D" />
+			<wizard_card />
+		</row>
+	</view>
+</component>

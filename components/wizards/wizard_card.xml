@@ -1,0 +1,42 @@
+<component>
+	<previews>
+		<preview height="500" width="500" />
+	</previews>
+
+	<api>
+		<prop name="label" type="string" default="Wizard name" />
+		<prop name="badge_label" type="string" default="3D" />
+		<prop name="badge_color" type="color" default="#info" />
+	</api>
+	<styles>
+		<style name="base" max_width="260" max_height="320" width="130" height="160" />
+		<style name="badge" align="top_left" radius="3" width="content" height="content" border_width="0" pad_all="4" />
+	</styles>
+	<view clickable="true">
+		<remove_style_all />
+		<style name="base" />
+		<lv_image
+			src="wizard"
+			width="100%"
+			height="100%"
+			style_recolor_opa="55%"
+			style_recolor="#primary"
+			scale_x="128"
+			scale_y="128"
+		/>
+		<lv_obj align="top_left" style_bg_color="$badge_color">
+			<style name="badge" />
+			<lv_label text="$badge_label" style_text_color="0xffffff" style_bg_opa="1" style_text_font="noto_sans_18" />
+		</lv_obj>
+		<lv_label
+			text="$label"
+			width="100%"
+			style_text_color="0xffffff"
+			style_bg_opa="1"
+			style_text_font="noto_sans_24"
+			align="left_mid"
+			style_pad_hor="10"
+			long_mode="scroll_circular"
+		/>
+	</view>
+</component>

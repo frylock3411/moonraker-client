@@ -1,0 +1,141 @@
+<component>
+	<styles>
+		<style name="checked_style" bg_color="#primary" text_color="#primary" border_width="0" radius="3" />
+	</styles>
+	<api>
+		<prop name="active" type="int" default="0" />
+	</api>
+	<view>
+		<remove_style_all />
+		<lv_tabview width="100%" height="100%" tab_bar_position="left" style_bg_color="0xffffff">
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab_bar
+				style_text_font="mdi"
+				width="35%"
+				style_border_side="right"
+				style_border_width="1"
+				style_border_color="#grey"
+				scrollbar_mode="auto"
+			/>
+			<lv_tabview-tab_button index="0" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰖩" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Wi-Fi" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="1" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰗊" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Language" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="2" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰔎" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Appearance" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="3" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰌶" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Lightning" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="4" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰹛" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Extruder" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="5" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰲥" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="3D Module" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="6" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰲩" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="5D Module" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="7" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰀚" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Probe sensor" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="8" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󱜻" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Feedback" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="9" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰚰" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Update" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="10" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰅣" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Cloud" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="11" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰁯" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Reset" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="12" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰂓" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Experimental" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="13" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰍛" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="System" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+			<lv_tabview-tab_button index="14" style_min_height="48">
+				<style name="checked_style" selector="checked" />
+				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">
+					<lv_label text="󰋽" style_text_font="mdi" event_bubble="true" />
+					<lv_label text="Info" style_text_font="noto_sans_18" event_bubble="true" />
+				</row>
+			</lv_tabview-tab_button>
+		</lv_tabview>
+	</view>
+</component>

@@ -1,0 +1,33 @@
+<component>
+	<styles>
+		<style name="pressed" text_opa="75%" border_opa="75%" />
+		<style name="checked" bg_color="#primary" />
+	</styles>
+	<api>
+		<prop name="color" type="color" default="#primary" />
+		<prop name="label" type="string" default="BUTTON" />
+		<prop name="buttons" type="string" default="'1' '2' '3'" />
+	</api>
+	<view
+		extends="lv_buttonmatrix"
+		style_border_color="$color"
+		style_border_width="1"
+		style_text_color="$color"
+		style_radius="3"
+		style_shadow_width="0"
+		style_text_font="noto_sans_24"
+		map="$buttons"
+		ctrl_map="checkable checkable checkable checkable checkable"
+		one_checked="true"
+		style_pad_all="0"
+		style_min_height="32"
+		height="content"
+		width="100%"
+	>
+		<remove_style selector="items" />
+		<remove_style selector="pressed" />
+
+		<style name="pressed" selector="items|pressed" />
+		<style name="checked" selector="items|checked" />
+	</view>
+</component>

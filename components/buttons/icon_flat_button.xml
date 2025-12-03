@@ -1,0 +1,27 @@
+<component>
+	<styles>
+		<style name="pressed" text_opa="75%" />
+	</styles>
+	<api>
+		<prop name="color" type="color" default="#primary" />
+		<prop name="label" type="string" default="BUTTON" />
+		<prop name="icon_color" type="color" default="#primary" />
+		<prop name="icon" type="string" default="&#xF0415;" />
+		<prop name="icon_font" type="font" default="mdi" />
+	</api>
+	<view
+		extends="lv_button"
+		style_text_color="$color"
+		style_radius="3"
+		style_shadow_width="0"
+		style_bg_opa="0"
+		style_text_font="noto_sans_24"
+		flex_flow="row"
+		style_flex_cross_place="center"
+	>
+		<remove_style selector="pressed" />
+		<style name="pressed" selector="pressed" />
+		<lv_label text="$icon" style_text_font="$icon_font" style_text_color="$icon_color" />
+		<lv_label text="$label" />
+	</view>
+</component>

@@ -1,0 +1,40 @@
+<component>
+	<api>
+		<prop name="color" type="color" default="#primary" />
+		<prop name="label" type="string" default="BUTTON" />
+		<prop name="icon_color" type="color" default="#primary" />
+		<prop name="icon" type="string" default="&#xF01DA;" />
+		<prop name="icon_font" type="font" default="mdi" />
+		<prop name="options" type="string" default="" />
+		<prop name="style_text_font" type="font" default="noto_sans_18" />
+	</api>
+	<styles>
+		<style name="dropdown_style" width="content" height="content" />
+		<style name="selected_item" bg_opa="0" text_color="#primary" />
+	</styles>
+	<view>
+		<remove_style_all />
+		<style name="dropdown_style" />
+		<lv_dropdown width="content" symbol="" text="" style_pad_all="0" options="$options">
+			<remove_style_all />
+			<style name="dropdown_style" />
+			<icon_border_button
+				label="$label"
+				style_border_color="$color"
+				style_border_width="1"
+				style_text_color="$color"
+				style_bg_opa="0"
+				style_radius="3"
+				style_shadow_width="0"
+				event_bubble="true"
+				icon_color="$icon_color"
+				icon="$icon"
+				icon_font="$icon_font"
+				style_text_font="$style_text_font"
+			/>
+			<lv_dropdown-list style_text_font="noto_sans_18" style_radius="3" style_border_width="1">
+				<style name="selected_item" selector="selected|checked" />
+			</lv_dropdown-list>
+		</lv_dropdown>
+	</view>
+</component>
