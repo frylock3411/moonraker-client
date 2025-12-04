@@ -31,7 +31,7 @@ extern "C" {
  * GLOBAL PROTOTYPES
  **********************/
 
-lv_obj_t * wizard_card_create(lv_obj_t * parent);
+lv_obj_t * wizard_card_create(lv_obj_t * parent, const char * label, const char * badge_label, lv_color_t badge_color);
 
 /**********************
  *      MACROS

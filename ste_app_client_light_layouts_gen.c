@@ -1,12 +1,12 @@
 /**
- * @file ste_app_client_light_gen.c
+ * @file ste_app_client_light_layouts_gen.c
  */
 
 /*********************
  *      INCLUDES
  *********************/
 
-#include "ste_app_client_light_gen.h"
+#include "ste_app_client_light_layouts_gen.h"
 
 #if LV_USE_XML
 #endif /* LV_USE_XML */
@@ -76,7 +76,7 @@ const void * wizard;
  *   GLOBAL FUNCTIONS
  **********************/
 
-void ste_app_client_light_init_gen(const char * asset_path)
+void ste_app_client_light_layouts_init_gen(const char * asset_path)
 {
     char buf[256];
 
@@ -147,7 +147,6 @@ void ste_app_client_light_init_gen(const char * asset_path)
     /* Register subjects */
 
     /* Register callbacks */
-    lv_xml_register_event_cb(NULL, "click", click);
 #endif
 
     /* Register all the global assets so that they won't be created again when globals.xml is parsed.
@@ -169,13 +168,6 @@ void ste_app_client_light_init_gen(const char * asset_path)
 }
 
 /* Callbacks */
-#if defined(LV_EDITOR_PREVIEW)
-void __attribute__((weak)) click(lv_event_t * e)
-{
-    LV_UNUSED(e);
-    LV_LOG("click was called\n");
-}
-#endif
 
 /**********************
  *   STATIC FUNCTIONS

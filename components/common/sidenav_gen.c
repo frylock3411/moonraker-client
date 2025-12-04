@@ -8,7 +8,7 @@
  *********************/
 
 #include "sidenav_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES
@@ -56,7 +56,8 @@ lv_obj_t * sidenav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_width(lv_tabview_0, lv_pct(100));
     lv_obj_set_height(lv_tabview_0, lv_pct(100));
     lv_tabview_set_tab_bar_position(lv_tabview_0, LV_DIR_LEFT);
-    lv_obj_set_style_bg_color(lv_tabview_0, lv_color_hex(0xffffff), 0);
+    lv_obj_set_style_bg_color(lv_tabview_0, BG_COLOR, 0);
+    lv_obj_set_flag(lv_tabview_0, LV_OBJ_FLAG_SCROLLABLE, false);
     lv_obj_t * lv_tabview_tab_0 = lv_tabview_add_tab(lv_tabview_0, "󰕮");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_1 = lv_tabview_add_tab(lv_tabview_0, "󱀲");

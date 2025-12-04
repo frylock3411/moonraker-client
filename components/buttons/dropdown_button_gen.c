@@ -8,7 +8,7 @@
  *********************/
 
 #include "dropdown_button_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES

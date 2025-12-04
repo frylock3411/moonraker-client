@@ -493,6 +493,30 @@ components/common/sidenav_gen.c.s:
 	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.s
 .PHONY : components/common/sidenav_gen.c.s
 
+components/common/slider_gen.o: components/common/slider_gen.c.o
+.PHONY : components/common/slider_gen.o
+
+# target to build an object file
+components/common/slider_gen.c.o:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o
+.PHONY : components/common/slider_gen.c.o
+
+components/common/slider_gen.i: components/common/slider_gen.c.i
+.PHONY : components/common/slider_gen.i
+
+# target to preprocess a source file
+components/common/slider_gen.c.i:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.i
+.PHONY : components/common/slider_gen.c.i
+
+components/common/slider_gen.s: components/common/slider_gen.c.s
+.PHONY : components/common/slider_gen.s
+
+# target to generate assembly for a file
+components/common/slider_gen.c.s:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.s
+.PHONY : components/common/slider_gen.c.s
+
 components/pages/control/control_index_gen.o: components/pages/control/control_index_gen.c.o
 .PHONY : components/pages/control/control_index_gen.o
 
@@ -757,53 +781,53 @@ screens/wizard_gen.c.s:
 	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.s
 .PHONY : screens/wizard_gen.c.s
 
-ste_app_client_light.o: ste_app_client_light.c.o
-.PHONY : ste_app_client_light.o
+ste_app_client_light_layouts.o: ste_app_client_light_layouts.c.o
+.PHONY : ste_app_client_light_layouts.o
 
 # target to build an object file
-ste_app_client_light.c.o:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o
-.PHONY : ste_app_client_light.c.o
+ste_app_client_light_layouts.c.o:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o
+.PHONY : ste_app_client_light_layouts.c.o
 
-ste_app_client_light.i: ste_app_client_light.c.i
-.PHONY : ste_app_client_light.i
+ste_app_client_light_layouts.i: ste_app_client_light_layouts.c.i
+.PHONY : ste_app_client_light_layouts.i
 
 # target to preprocess a source file
-ste_app_client_light.c.i:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.i
-.PHONY : ste_app_client_light.c.i
+ste_app_client_light_layouts.c.i:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.i
+.PHONY : ste_app_client_light_layouts.c.i
 
-ste_app_client_light.s: ste_app_client_light.c.s
-.PHONY : ste_app_client_light.s
+ste_app_client_light_layouts.s: ste_app_client_light_layouts.c.s
+.PHONY : ste_app_client_light_layouts.s
 
 # target to generate assembly for a file
-ste_app_client_light.c.s:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.s
-.PHONY : ste_app_client_light.c.s
+ste_app_client_light_layouts.c.s:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.s
+.PHONY : ste_app_client_light_layouts.c.s
 
-ste_app_client_light_gen.o: ste_app_client_light_gen.c.o
-.PHONY : ste_app_client_light_gen.o
+ste_app_client_light_layouts_gen.o: ste_app_client_light_layouts_gen.c.o
+.PHONY : ste_app_client_light_layouts_gen.o
 
 # target to build an object file
-ste_app_client_light_gen.c.o:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o
-.PHONY : ste_app_client_light_gen.c.o
+ste_app_client_light_layouts_gen.c.o:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o
+.PHONY : ste_app_client_light_layouts_gen.c.o
 
-ste_app_client_light_gen.i: ste_app_client_light_gen.c.i
-.PHONY : ste_app_client_light_gen.i
+ste_app_client_light_layouts_gen.i: ste_app_client_light_layouts_gen.c.i
+.PHONY : ste_app_client_light_layouts_gen.i
 
 # target to preprocess a source file
-ste_app_client_light_gen.c.i:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.i
-.PHONY : ste_app_client_light_gen.c.i
+ste_app_client_light_layouts_gen.c.i:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.i
+.PHONY : ste_app_client_light_layouts_gen.c.i
 
-ste_app_client_light_gen.s: ste_app_client_light_gen.c.s
-.PHONY : ste_app_client_light_gen.s
+ste_app_client_light_layouts_gen.s: ste_app_client_light_layouts_gen.c.s
+.PHONY : ste_app_client_light_layouts_gen.s
 
 # target to generate assembly for a file
-ste_app_client_light_gen.c.s:
-	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.s
-.PHONY : ste_app_client_light_gen.c.s
+ste_app_client_light_layouts_gen.c.s:
+	cd /lved/project/preview-build && $(MAKE) $(MAKESILENT) -f project/CMakeFiles/lib-ui.dir/build.make project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.s
+.PHONY : ste_app_client_light_layouts_gen.c.s
 
 # Help Target
 help:
@@ -859,6 +883,9 @@ help:
 	@echo "... components/common/sidenav_gen.o"
 	@echo "... components/common/sidenav_gen.i"
 	@echo "... components/common/sidenav_gen.s"
+	@echo "... components/common/slider_gen.o"
+	@echo "... components/common/slider_gen.i"
+	@echo "... components/common/slider_gen.s"
 	@echo "... components/pages/control/control_index_gen.o"
 	@echo "... components/pages/control/control_index_gen.i"
 	@echo "... components/pages/control/control_index_gen.s"
@@ -892,12 +919,12 @@ help:
 	@echo "... screens/wizard_gen.o"
 	@echo "... screens/wizard_gen.i"
 	@echo "... screens/wizard_gen.s"
-	@echo "... ste_app_client_light.o"
-	@echo "... ste_app_client_light.i"
-	@echo "... ste_app_client_light.s"
-	@echo "... ste_app_client_light_gen.o"
-	@echo "... ste_app_client_light_gen.i"
-	@echo "... ste_app_client_light_gen.s"
+	@echo "... ste_app_client_light_layouts.o"
+	@echo "... ste_app_client_light_layouts.i"
+	@echo "... ste_app_client_light_layouts.s"
+	@echo "... ste_app_client_light_layouts_gen.o"
+	@echo "... ste_app_client_light_layouts_gen.i"
+	@echo "... ste_app_client_light_layouts_gen.s"
 .PHONY : help
 
 

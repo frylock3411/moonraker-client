@@ -1,9 +1,9 @@
 /**
- * @file ste_app_client_light_gen.h
+ * @file ste_app_client_light_layouts_gen.h
  */
 
-#ifndef STE_APP_CLIENT_LIGHT_GEN_H
-#define STE_APP_CLIENT_LIGHT_GEN_H
+#ifndef STE_APP_CLIENT_LIGHT_LAYOUTS_GEN_H
+#define STE_APP_CLIENT_LIGHT_LAYOUTS_GEN_H
 
 #ifndef UI_SUBJECT_STRING_LENGTH
 #define UI_SUBJECT_STRING_LENGTH 256
@@ -40,6 +40,8 @@ extern "C" {
 #define POSITIVE lv_color_hex(0x4caf50)
 
 #define NEGATIVE lv_color_hex(0xff5252)
+
+#define BG_COLOR lv_color_hex(0xffffff)
 
 /**********************
  *      TYPEDEFS
@@ -97,13 +99,11 @@ extern const void * wizard;
  * Event Callbacks
  *----------------*/
 
-void click(lv_event_t * e);
-
 /**
  * Initialize the component library
  */
 
-void ste_app_client_light_init_gen(const char * asset_path);
+void ste_app_client_light_layouts_init_gen(const char * asset_path);
 
 /**********************
  *      MACROS
@@ -129,6 +129,7 @@ void ste_app_client_light_init_gen(const char * asset_path);
 #include "components/common/panel_gen.h"
 #include "components/common/row_gen.h"
 #include "components/common/sidenav_gen.h"
+#include "components/common/slider_gen.h"
 #include "components/pages/control/control_index_gen.h"
 #include "components/pages/control/jog_gen.h"
 #include "components/pages/control/wizards_gen.h"
@@ -145,4 +146,4 @@ void ste_app_client_light_init_gen(const char * asset_path);
 } /*extern "C"*/
 #endif
 
-#endif /*STE_APP_CLIENT_LIGHT_GEN_H*/
+#endif /*STE_APP_CLIENT_LIGHT_LAYOUTS_GEN_H*/

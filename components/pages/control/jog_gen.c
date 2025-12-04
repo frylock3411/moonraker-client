@@ -8,7 +8,7 @@
  *********************/
 
 #include "jog_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES
@@ -37,7 +37,7 @@ lv_obj_t * jog_create(lv_obj_t * parent)
     lv_obj_t * panel_0 = panel_create(parent);
     lv_obj_set_name_static(panel_0, "jog_#");
     lv_obj_set_width(panel_0, lv_pct(100));
-    lv_obj_set_height(panel_0, lv_pct(100));
+    lv_obj_set_height(panel_0, LV_SIZE_CONTENT);
     lv_obj_set_style_pad_all(panel_0, 2, 0);
 
     lv_obj_t * column_0 = column_create(panel_0);
@@ -194,13 +194,22 @@ lv_obj_t * jog_create(lv_obj_t * parent)
     lv_obj_t * round_border_button_13 = round_border_button_create(row_22, PRIMARY, "󰕌", mdi_48);
     
     lv_obj_t * lv_label_6 = lv_label_create(column_0);
-    lv_obj_set_style_pad_ver(lv_label_6, 2, 0);
+    lv_obj_set_style_pad_ver(lv_label_6, 8, 0);
     lv_obj_set_width(lv_label_6, lv_pct(100));
     lv_obj_set_style_text_align(lv_label_6, LV_TEXT_ALIGN_CENTER, 0);
     lv_label_set_text(lv_label_6, "Steps [mm]");
     lv_obj_set_style_text_font(lv_label_6, noto_sans_12, 0);
     
     lv_obj_t * border_button_matrix_0 = border_button_matrix_create(column_0, PRIMARY, "BUTTON", "'0.1' '1' '10' '25' '50'");
+    
+    lv_obj_t * lv_label_7 = lv_label_create(column_0);
+    lv_obj_set_style_pad_ver(lv_label_7, 8, 0);
+    lv_obj_set_width(lv_label_7, lv_pct(100));
+    lv_obj_set_style_text_align(lv_label_7, LV_TEXT_ALIGN_CENTER, 0);
+    lv_label_set_text(lv_label_7, "Steps [mm]");
+    lv_obj_set_style_text_font(lv_label_7, noto_sans_12, 0);
+    
+    lv_obj_t * slider_0 = slider_create(column_0);
 
     LV_TRACE_OBJ_CREATE("finished");
 

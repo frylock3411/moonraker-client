@@ -1,0 +1,34 @@
+<component>
+	<api>
+		<prop name="color" type="color" default="#accent" />
+		<prop name="label" type="string" default="Select extruder" />
+		<prop name="options" type="string" default="Extruder 1&#10;Extruder 2" />
+		<prop name="style_text_font" type="font" default="noto_sans_18" />
+	</api>
+	<styles>
+		<style name="base" width="100%" height="content" />
+		<style name="selected_item" bg_opa="0" text_color="#primary" />
+		<style name="symbol" text_font="mdi_18" text_color="#accent" />
+	</styles>
+	<view>
+		<remove_style_all />
+		<style name="base" />
+		<column width="100%">
+			<lv_label text="$label" style_text_font="noto_sans_12" />
+			<lv_dropdown
+				width="100%"
+				options="$options"
+				style_border_color="$color"
+				style_border_width="1"
+				style_text_font="$style_text_font"
+				style_radius="3"
+				symbol="󰅀"
+			>
+				<style name="symbol" selector="indicator" />
+				<lv_dropdown-list style_text_font="noto_sans_18" style_radius="3" style_border_width="1">
+					<style name="selected_item" selector="selected|checked" />
+				</lv_dropdown-list>
+			</lv_dropdown>
+		</column>
+	</view>
+</component>

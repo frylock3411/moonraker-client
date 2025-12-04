@@ -8,7 +8,7 @@
  *********************/
 
 #include "top_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES
@@ -44,7 +44,7 @@ lv_obj_t * top_create(void)
 
     lv_obj_t * lv_obj_0 = lv_obj_create(NULL);
     lv_obj_set_name_static(lv_obj_0, "top_#");
-    lv_obj_set_style_bg_color(lv_obj_0, lv_color_hex(0xffffff), 0);
+    lv_obj_set_style_bg_color(lv_obj_0, BG_COLOR, 0);
     lv_obj_set_width(lv_obj_0, lv_pct(100));
     lv_obj_set_height(lv_obj_0, lv_pct(100));
     lv_obj_set_style_pad_all(lv_obj_0, 2, 0);
@@ -52,6 +52,7 @@ lv_obj_t * top_create(void)
     lv_obj_t * column_0 = column_create(lv_obj_0);
     lv_obj_set_width(column_0, lv_pct(100));
     lv_obj_set_height(column_0, lv_pct(100));
+    lv_obj_set_flag(column_0, LV_OBJ_FLAG_SCROLL_ELASTIC, false);
     lv_obj_t * row_0 = row_create(column_0);
     lv_obj_set_width(row_0, lv_pct(100));
     lv_obj_set_style_flex_main_place(row_0, LV_FLEX_ALIGN_SPACE_BETWEEN, 0);

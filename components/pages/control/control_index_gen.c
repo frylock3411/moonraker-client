@@ -8,7 +8,7 @@
  *********************/
 
 #include "control_index_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES
@@ -61,9 +61,11 @@ lv_obj_t * control_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_width(lv_tabview_0, lv_pct(100));
     lv_obj_set_height(lv_tabview_0, lv_pct(100));
     lv_tabview_set_tab_bar_position(lv_tabview_0, LV_DIR_TOP);
-    lv_obj_set_style_bg_color(lv_tabview_0, lv_color_hex(0xffffff), 0);
+    lv_obj_set_style_bg_color(lv_tabview_0, BG_COLOR, 0);
     lv_obj_t * lv_tabview_tab_0 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * wizards_0 = wizards_create(lv_tabview_tab_0);
+    
     lv_obj_t * lv_tabview_tab_1 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * jog_0 = jog_create(lv_tabview_tab_1);

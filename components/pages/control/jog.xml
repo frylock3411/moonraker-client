@@ -122,14 +122,21 @@
 				text="Steps [mm]"
 				style_text_font="noto_sans_12"
 			/>
-			<border_button_matrix buttons="'0.1' '1' '10' '25' '50'" />
-			<lv_label
-				style_pad_ver="8"
-				width="100%"
-				style_text_align="center"
-				text="Steps [mm]"
-				style_text_font="noto_sans_12"
+			<border_button_matrix
+				style_margin_hor="32"
+				buttons="&apos;0.1&apos; &apos;1&apos; &apos;10&apos; &apos;25&apos; &apos;50&apos;"
 			/>
+
+			<row width="100%" style_flex_main_place="center">
+				<icon_flat_button
+					label="Speed [%]"
+					style_text_font="noto_sans_12"
+					color="#accent"
+					icon="󰑓"
+					icon_color="#accent"
+					icon_font="mdi_18"
+				/>
+			</row>
 			<slider />
 		</column>
 	</view>

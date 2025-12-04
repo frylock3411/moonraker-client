@@ -297,11 +297,26 @@ project/CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.s"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/components/common/sidenav_gen.c -o CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.s
 
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o: project/CMakeFiles/lib-ui.dir/flags.make
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o: ../components/common/slider_gen.c
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o -MF CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o -c /lved/project/components/common/slider_gen.c
+
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/lib-ui.dir/components/common/slider_gen.c.i"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /lved/project/components/common/slider_gen.c > CMakeFiles/lib-ui.dir/components/common/slider_gen.c.i
+
+project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/components/common/slider_gen.c.s"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/components/common/slider_gen.c -o CMakeFiles/lib-ui.dir/components/common/slider_gen.c.s
+
 project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o: project/CMakeFiles/lib-ui.dir/flags.make
 project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o: ../components/pages/control/control_index_gen.c
 project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o -MF CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o -c /lved/project/components/pages/control/control_index_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.i: cmake_force
@@ -316,7 +331,7 @@ project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o: project/CMak
 project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o: ../components/pages/control/jog_gen.c
 project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o -MF CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o -c /lved/project/components/pages/control/jog_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.i: cmake_force
@@ -331,7 +346,7 @@ project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o: project/
 project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o: ../components/pages/control/wizards_gen.c
 project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o -MF CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o -c /lved/project/components/pages/control/wizards_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.i: cmake_force
@@ -346,7 +361,7 @@ project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o: 
 project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o: ../components/pages/settings/settings_index_gen.c
 project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o -MF CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.o -c /lved/project/components/pages/settings/settings_index_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/pages/settings/settings_index_gen.c.i: cmake_force
@@ -361,7 +376,7 @@ project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o: project/CMakeFiles/
 project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o: ../components/top/topnav_gen.c
 project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o -MF CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.o -c /lved/project/components/top/topnav_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/top/topnav_gen.c.i: cmake_force
@@ -376,7 +391,7 @@ project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o: project/
 project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o: ../components/top/top_notifications_gen.c
 project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o -MF CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.o -c /lved/project/components/top/top_notifications_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/top/top_notifications_gen.c.i: cmake_force
@@ -391,7 +406,7 @@ project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o: project/CMake
 project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o: ../components/top/top_switches_gen.c
 project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o -MF CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.o -c /lved/project/components/top/top_switches_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/top/top_switches_gen.c.i: cmake_force
@@ -406,7 +421,7 @@ project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o: project/CM
 project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o: ../components/wizards/wizard_card_gen.c
 project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o -MF CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o.d -o CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.o -c /lved/project/components/wizards/wizard_card_gen.c
 
 project/CMakeFiles/lib-ui.dir/components/wizards/wizard_card_gen.c.i: cmake_force
@@ -421,7 +436,7 @@ project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o: project/CMakeFiles/lib-ui.d
 project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o: ../screens/index_gen.c
 project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o -MF CMakeFiles/lib-ui.dir/screens/index_gen.c.o.d -o CMakeFiles/lib-ui.dir/screens/index_gen.c.o -c /lved/project/screens/index_gen.c
 
 project/CMakeFiles/lib-ui.dir/screens/index_gen.c.i: cmake_force
@@ -436,7 +451,7 @@ project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: project/CMakeFiles/lib-ui.dir
 project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: ../screens/top_gen.c
 project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o -MF CMakeFiles/lib-ui.dir/screens/top_gen.c.o.d -o CMakeFiles/lib-ui.dir/screens/top_gen.c.o -c /lved/project/screens/top_gen.c
 
 project/CMakeFiles/lib-ui.dir/screens/top_gen.c.i: cmake_force
@@ -451,7 +466,7 @@ project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o: project/CMakeFiles/lib-ui.
 project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
 project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o: ../screens/wizard_gen.c
 project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o -MF CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o.d -o CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o -c /lved/project/screens/wizard_gen.c
 
 project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.i: cmake_force
@@ -462,35 +477,35 @@ project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/screens/wizard_gen.c.s"
 	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/screens/wizard_gen.c -o CMakeFiles/lib-ui.dir/screens/wizard_gen.c.s
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o: project/CMakeFiles/lib-ui.dir/flags.make
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o: ../ste_app_client_light_gen.c
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o -MF CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o.d -o CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o -c /lved/project/ste_app_client_light_gen.c
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o: project/CMakeFiles/lib-ui.dir/flags.make
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o: ../ste_app_client_light_layouts_gen.c
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o -MF CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o.d -o CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o -c /lved/project/ste_app_client_light_layouts_gen.c
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.i"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /lved/project/ste_app_client_light_gen.c > CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.i
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.i"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /lved/project/ste_app_client_light_layouts_gen.c > CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.i
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.s"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/ste_app_client_light_gen.c -o CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.s
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.s"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/ste_app_client_light_layouts_gen.c -o CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.s
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o: project/CMakeFiles/lib-ui.dir/flags.make
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o: ../ste_app_client_light.c
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o -MF CMakeFiles/lib-ui.dir/ste_app_client_light.c.o.d -o CMakeFiles/lib-ui.dir/ste_app_client_light.c.o -c /lved/project/ste_app_client_light.c
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o: project/CMakeFiles/lib-ui.dir/flags.make
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o: project/CMakeFiles/lib-ui.dir/includes_C.rsp
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o: ../ste_app_client_light_layouts.c
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o: project/CMakeFiles/lib-ui.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o -MF CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o.d -o CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o -c /lved/project/ste_app_client_light_layouts.c
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/lib-ui.dir/ste_app_client_light.c.i"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /lved/project/ste_app_client_light.c > CMakeFiles/lib-ui.dir/ste_app_client_light.c.i
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.i"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /lved/project/ste_app_client_light_layouts.c > CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.i
 
-project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/ste_app_client_light.c.s"
-	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/ste_app_client_light.c -o CMakeFiles/lib-ui.dir/ste_app_client_light.c.s
+project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.s"
+	cd /lved/project/preview-build/project && /emsdk/upstream/emscripten/emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /lved/project/ste_app_client_light_layouts.c -o CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.s
 
 # Object files for target lib-ui
 lib__ui_OBJECTS = \
@@ -509,6 +524,7 @@ lib__ui_OBJECTS = \
 "CMakeFiles/lib-ui.dir/components/common/panel_gen.c.o" \
 "CMakeFiles/lib-ui.dir/components/common/row_gen.c.o" \
 "CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.o" \
+"CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o" \
 "CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o" \
 "CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o" \
 "CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o" \
@@ -520,8 +536,8 @@ lib__ui_OBJECTS = \
 "CMakeFiles/lib-ui.dir/screens/index_gen.c.o" \
 "CMakeFiles/lib-ui.dir/screens/top_gen.c.o" \
 "CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o" \
-"CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o" \
-"CMakeFiles/lib-ui.dir/ste_app_client_light.c.o"
+"CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o" \
+"CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o"
 
 # External object files for target lib-ui
 lib__ui_EXTERNAL_OBJECTS =
@@ -541,6 +557,7 @@ project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/common/column_gen.
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/common/panel_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/common/row_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.o
+project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o
@@ -552,11 +569,11 @@ project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/components/wizards/wizard_car
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o
-project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o
-project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o
+project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o
+project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/build.make
 project/liblib-ui.a: project/CMakeFiles/lib-ui.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Linking C static library liblib-ui.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/lved/project/preview-build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Linking C static library liblib-ui.a"
 	cd /lved/project/preview-build/project && $(CMAKE_COMMAND) -P CMakeFiles/lib-ui.dir/cmake_clean_target.cmake
 	cd /lved/project/preview-build/project && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/lib-ui.dir/link.txt --verbose=$(VERBOSE)
 

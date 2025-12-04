@@ -1,9 +1,9 @@
 /**
- * @file ste_app_client_light.h
+ * @file slider_gen.h
  */
 
-#ifndef STE_APP_CLIENT_LIGHT_H
-#define STE_APP_CLIENT_LIGHT_H
+#ifndef SLIDER_H
+#define SLIDER_H
 
 #ifdef __cplusplus
 extern "C" {
@@ -13,7 +13,11 @@ extern "C" {
  *      INCLUDES
  *********************/
 
-#include "ste_app_client_light_gen.h"
+#ifdef LV_LVGL_H_INCLUDE_SIMPLE
+    #include "lvgl.h"
+#else
+    #include "lvgl/lvgl.h"
+#endif
 
 /*********************
  *      DEFINES
@@ -24,17 +28,10 @@ extern "C" {
  **********************/
 
 /**********************
- * GLOBAL VARIABLES
- **********************/
-
-/**********************
  * GLOBAL PROTOTYPES
  **********************/
 
-/**
- * Initialize the component library
- */
-void ste_app_client_light_init(const char * asset_path);
+lv_obj_t * slider_create(lv_obj_t * parent);
 
 /**********************
  *      MACROS
@@ -44,4 +41,4 @@ void ste_app_client_light_init(const char * asset_path);
 } /*extern "C"*/
 #endif
 
-#endif /*STE_APP_CLIENT_LIGHT_H*/
+#endif /*SLIDER_H*/

@@ -8,7 +8,7 @@
  *********************/
 
 #include "index_gen.h"
-#include "ste_app_client_light.h"
+#include "ste_app_client_light_layouts.h"
 
 /*********************
  *      DEFINES
@@ -40,7 +40,7 @@ lv_obj_t * index_create(void)
 
     if (!style_inited) {
         lv_style_init(&style_main);
-        lv_style_set_bg_color(&style_main, lv_color_hex(0xffffff));
+        lv_style_set_bg_color(&style_main, BG_COLOR);
 
         style_inited = true;
     }

@@ -532,8 +532,8 @@ project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: \
   /lved/resources/lvgl/src/lv_api_map_v9_1.h \
   /lved/resources/lvgl/src/lv_api_map_v9_2.h \
   /lved/resources/lvgl/src/lv_api_map_v9_3.h \
-  /lved/project/ste_app_client_light.h \
-  /lved/project/ste_app_client_light_gen.h \
+  /lved/project/ste_app_client_light_layouts.h \
+  /lved/project/ste_app_client_light_layouts_gen.h \
   /lved/project/components/buttons/border_button_gen.h \
   /lved/project/components/buttons/border_button_matrix_gen.h \
   /lved/project/components/buttons/button_gen.h \
@@ -549,6 +549,7 @@ project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o: \
   /lved/project/components/common/panel_gen.h \
   /lved/project/components/common/row_gen.h \
   /lved/project/components/common/sidenav_gen.h \
+  /lved/project/components/common/slider_gen.h \
   /lved/project/components/pages/control/control_index_gen.h \
   /lved/project/components/pages/control/jog_gen.h \
   /lved/project/components/pages/control/wizards_gen.h \

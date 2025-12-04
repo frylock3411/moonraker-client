@@ -23,6 +23,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/lved/project/components/common/panel_gen.c" "project/CMakeFiles/lib-ui.dir/components/common/panel_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/common/panel_gen.c.o.d"
   "/lved/project/components/common/row_gen.c" "project/CMakeFiles/lib-ui.dir/components/common/row_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/common/row_gen.c.o.d"
   "/lved/project/components/common/sidenav_gen.c" "project/CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/common/sidenav_gen.c.o.d"
+  "/lved/project/components/common/slider_gen.c" "project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/common/slider_gen.c.o.d"
   "/lved/project/components/pages/control/control_index_gen.c" "project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/pages/control/control_index_gen.c.o.d"
   "/lved/project/components/pages/control/jog_gen.c" "project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/pages/control/jog_gen.c.o.d"
   "/lved/project/components/pages/control/wizards_gen.c" "project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/components/pages/control/wizards_gen.c.o.d"
@@ -34,8 +35,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/lved/project/screens/index_gen.c" "project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/screens/index_gen.c.o.d"
   "/lved/project/screens/top_gen.c" "project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/screens/top_gen.c.o.d"
   "/lved/project/screens/wizard_gen.c" "project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/screens/wizard_gen.c.o.d"
-  "/lved/project/ste_app_client_light.c" "project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/ste_app_client_light.c.o.d"
-  "/lved/project/ste_app_client_light_gen.c" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_gen.c.o.d"
+  "/lved/project/ste_app_client_light_layouts.c" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts.c.o.d"
+  "/lved/project/ste_app_client_light_layouts_gen.c" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o" "gcc" "project/CMakeFiles/lib-ui.dir/ste_app_client_light_layouts_gen.c.o.d"
   )
 
 # Targets to which this target links.

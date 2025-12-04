@@ -16,6 +16,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/panel_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/common/slider_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/jog_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
@@ -27,5 +28,5 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/screens/index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/top_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/wizard_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/ste_app_client_light_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/ste_app_client_light.c)
+  ${CMAKE_CURRENT_LIST_DIR}/ste_app_client_light_layouts_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/ste_app_client_light_layouts.c)

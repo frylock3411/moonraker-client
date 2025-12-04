@@ -32,9 +32,9 @@
 
 	<fonts>
 		<!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
-		<bin as_file="true" name="noto_sans_12" size="12" src_path="fonts/noto_sans.ttf" bpp="4" />
-		<bin as_file="true" name="noto_sans_18" size="18" src_path="fonts/noto_sans.ttf" bpp="4" />
-		<bin as_file="true" name="noto_sans_24" size="24" src_path="fonts/noto_sans.ttf" bpp="4" />
+		<tiny_ttf as_file="true" name="noto_sans_12" size="12" src_path="fonts/noto_sans.ttf" />
+		<tiny_ttf as_file="true" name="noto_sans_18" size="18" src_path="fonts/noto_sans.ttf" />
+		<tiny_ttf as_file="true" name="noto_sans_24" size="24" src_path="fonts/noto_sans.ttf" />
 		<tiny_ttf as_file="true" name="mdi" size="24" src_path="fonts/mdi.ttf" />
 		<tiny_ttf as_file="true" name="mdi_18" size="18" src_path="fonts/mdi.ttf" />
 		<tiny_ttf as_file="true" name="mdi_12" size="12" src_path="fonts/mdi.ttf" />

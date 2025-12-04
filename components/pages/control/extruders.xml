@@ -1,0 +1,53 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4">
+			<dropdown />
+			<row width="100%">
+				<row width="33%" style_flex_main_place="center">
+					<round_border_button icon="󰄿" icon_font="mdi_48" />
+				</row>
+				<row width="34%" style_flex_main_place="center">
+					<round_border_button icon="󰆐" icon_font="mdi_48" color="#accent" />
+				</row>
+				<row width="33%" style_flex_main_place="center">
+					<round_border_button icon="󰄼" icon_font="mdi_48" />
+				</row>
+			</row>
+			<lv_label
+				style_pad_ver="8"
+				width="100%"
+				style_text_align="center"
+				text="Feed amount [mm]"
+				style_text_font="noto_sans_12"
+			/>
+			<border_button_matrix
+				style_margin_hor="32"
+				buttons="&apos;1&apos; &apos;5&apos; &apos;10&apos; &apos;25&apos; &apos;50&apos;"
+			/>
+			<lv_label
+				style_pad_ver="8"
+				width="100%"
+				style_text_align="center"
+				text="Feedrate [mm/s]"
+				style_text_font="noto_sans_12"
+			/>
+			<border_button_matrix
+				style_margin_hor="32"
+				buttons="&apos;1&apos; &apos;2&apos; &apos;5&apos; &apos;10&apos;"
+			/>
+
+			<row width="100%" style_flex_main_place="center">
+				<icon_flat_button
+					label="Flow [%]"
+					style_text_font="noto_sans_12"
+					color="#accent"
+					icon="󰑓"
+					icon_color="#accent"
+					icon_font="mdi_18"
+				/>
+			</row>
+
+			<slider />
+		</column>
+	</view>
+</component>

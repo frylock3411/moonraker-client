@@ -1,0 +1,66 @@
+<component>
+	<styles>
+		<style name="lines" line_width="2" line_dash_gap="2" line_dash_width="2" />
+	</styles>
+	<view extends="panel" width="100%" height="content">
+		<column width="100%" style_pad_row="4">
+			<row width="100%" style_flex_main_place="space_between">
+				<lv_label text="Temperature" style_text_font="noto_sans_12" />
+				<lv_label text="PWM [%]" style_text_font="noto_sans_12" />
+			</row>
+			<row width="100%" style_pad_top="8">
+				<lv_scale
+					mode="vertical_left"
+					style_text_font="noto_sans_12"
+					width="30"
+					max_value="500"
+					total_tick_count="21"
+					major_tick_every="5"
+					style_line_color="#accent"
+					height="200"
+				/>
+				<lv_chart
+					width="80%"
+					style_border_width="0"
+					style_pad_all="0"
+					type="line"
+					point_count="100"
+					height="200"
+				>
+					<remove_style selector="indicator" />
+					<style name="lines" selector="items" />
+					<lv_chart-axis axis="primary_y" min_value="0" max_value="500" />
+					<lv_chart-axis axis="secondary_y" min_value="0" max_value="100" />
+					<lv_chart-series
+						color="0x3bff00"
+						axis="primary_y"
+						values="27, 28, 27, 28, 28, 27, 28, 28, 27, 280, 280, 27, 28, 28, 27, 28, 28, 27, 28"
+					/>
+					<lv_chart-series
+						color="0xbd00ff"
+						axis="primary_y"
+						values="32, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35"
+					/>
+				</lv_chart>
+				<lv_scale
+					height="200"
+					mode="vertical_right"
+					style_text_font="noto_sans_12"
+					width="30"
+					total_tick_count="21"
+					major_tick_every="5"
+				/>
+			</row>
+			<lv_scale
+				style_pad_hor="30"
+				height="30"
+				mode="horizontal_bottom"
+				style_text_font="noto_sans_12"
+				width="100%"
+				text_src="'11:00' '11:10' '11:20' '11:30' '11:40'"
+				total_tick_count="21"
+				major_tick_every="5"
+			/>
+		</column>
+	</view>
+</component>
