@@ -12,6 +12,7 @@
 		<color name="warning" value="0xffc107" />
 		<color name="positive" value="0x4caf50" />
 		<color name="negative" value="0xff5252" />
+		<color name="bg_color" value="0xffffff" />
 	</consts>
 
 	<styles>

@@ -7,7 +7,7 @@
 	</api>
 	<view>
 		<remove_style_all />
-		<lv_tabview width="100%" height="100%" tab_bar_position="left" style_bg_color="0xffffff">
+		<lv_tabview width="100%" height="100%" tab_bar_position="left" style_bg_color="#bg_color">
 			<lv_tabview-tab text="" style_pad_all="2" />
 			<lv_tabview-tab text="" style_pad_all="2" />
 			<lv_tabview-tab text="" style_pad_all="2" />
@@ -23,14 +23,7 @@
 			<lv_tabview-tab text="" style_pad_all="2" />
 			<lv_tabview-tab text="" style_pad_all="2" />
 			<lv_tabview-tab text="" style_pad_all="2" />
-			<lv_tabview-tab_bar
-				style_text_font="mdi"
-				width="35%"
-				style_border_side="right"
-				style_border_width="1"
-				style_border_color="#grey"
-				scrollbar_mode="auto"
-			/>
+			<lv_tabview-tab_bar style_text_font="mdi" width="35%" style_border_side="right" style_border_width="1" style_border_color="#grey" scrollbar_mode="auto" />
 			<lv_tabview-tab_button index="0" style_min_height="48">
 				<style name="checked_style" selector="checked" />
 				<row align="left_mid" style_flex_cross_place="center" event_bubble="true" style_pad_column="4">

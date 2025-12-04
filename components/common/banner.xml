@@ -4,23 +4,10 @@
 		<prop name="text" type="string" default="Notification" />
 		<prop name="style_text_font" type="font" default="noto_sans_12" />
 	</api>
-	<view
-		style_border_width="0"
-		style_radius="3"
-		style_bg_color="$color"
-		height="content"
-		width="100%"
-		style_pad_all="4"
-	>
-		<lv_label align="left_mid" text="󰀦" style_text_color="0xffffff" style_text_font="mdi" />
+	<view style_border_width="0" style_radius="3" style_bg_color="$color" height="content" width="100%" style_pad_all="4">
+		<lv_label align="left_mid" text="󰀦" style_text_color="#bg_color" style_text_font="mdi" />
 
-		<lv_label
-			align="left_mid"
-			style_pad_left="32"
-			text="$text"
-			style_text_color="0xffffff"
-			style_text_font="$style_text_font"
-		/>
-		<flat_button align="right_mid" color="0xffffff" label="󰅖" style_text_font="mdi" />
+		<lv_label align="left_mid" style_pad_left="32" text="$text" style_text_color="#bg_color" style_text_font="$style_text_font" />
+		<flat_button align="right_mid" color="#bg_color" label="󰅖" style_text_font="mdi" />
 	</view>
 </component>

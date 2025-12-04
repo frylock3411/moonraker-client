@@ -1,6 +1,6 @@
 <screen>
 	<styles>
-		<style name="style_main" bg_color="0xffffff" />
+		<style name="style_main" bg_color="#bg_color" />
 	</styles>
 	<view>
 		<style name="style_main" />
