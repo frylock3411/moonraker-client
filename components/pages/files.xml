@@ -1,0 +1,26 @@
+<component>
+	<previews>
+		<preview width="800" height="480" />
+	</previews>
+	<styles>
+		<style name="grid" width="100%" />
+	</styles>
+	<view>
+		<remove_style_all />
+		<style name="grid" />
+		<column width="100%">
+			<row width="100%">
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+			</row>
+			<row width="100%">
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+				<lv_obj width="25%" style_bg_color="#primary" />
+			</row>
+		</column>
+	</view>
+</component>

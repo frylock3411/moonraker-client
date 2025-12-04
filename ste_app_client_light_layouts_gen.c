@@ -88,15 +88,15 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
      * Fonts
      *----------------*/
 
-    /* create bin font 'noto_sans_12' from file */
-    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans_12");
-    noto_sans_12 = lv_binfont_create(buf);
-    /* create bin font 'noto_sans_18' from file */
-    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans_18");
-    noto_sans_18 = lv_binfont_create(buf);
-    /* create bin font 'noto_sans_24' from file */
-    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans_24");
-    noto_sans_24 = lv_binfont_create(buf);
+    /* create tiny ttf font "noto_sans_12" from file */
+    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans.ttf");
+    noto_sans_12 = lv_tiny_ttf_create_file(buf, 12);
+    /* create tiny ttf font "noto_sans_18" from file */
+    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans.ttf");
+    noto_sans_18 = lv_tiny_ttf_create_file(buf, 18);
+    /* create tiny ttf font "noto_sans_24" from file */
+    lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/noto_sans.ttf");
+    noto_sans_24 = lv_tiny_ttf_create_file(buf, 24);
     /* create tiny ttf font "mdi" from file */
     lv_snprintf(buf, 256, "%s%s", asset_path, "fonts/mdi.ttf");
     mdi = lv_tiny_ttf_create_file(buf, 24);

@@ -6,7 +6,7 @@
 		<prop name="color" type="color" default="#primary" />
 		<prop name="label" type="string" default="BUTTON" />
 		<prop name="icon_color" type="color" default="#primary" />
-		<prop name="icon" type="string" default="&#xF0140;" />
+		<prop name="icon" type="string" default="&#xF081D;" />
 		<prop name="icon_font" type="font" default="mdi" />
 	</api>
 	<view

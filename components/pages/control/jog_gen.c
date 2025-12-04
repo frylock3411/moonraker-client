@@ -201,13 +201,13 @@ lv_obj_t * jog_create(lv_obj_t * parent)
     lv_obj_set_style_text_font(lv_label_6, noto_sans_12, 0);
     
     lv_obj_t * border_button_matrix_0 = border_button_matrix_create(column_0, PRIMARY, "BUTTON", "'0.1' '1' '10' '25' '50'");
+    lv_obj_set_style_margin_hor(border_button_matrix_0, 32, 0);
     
-    lv_obj_t * lv_label_7 = lv_label_create(column_0);
-    lv_obj_set_style_pad_ver(lv_label_7, 8, 0);
-    lv_obj_set_width(lv_label_7, lv_pct(100));
-    lv_obj_set_style_text_align(lv_label_7, LV_TEXT_ALIGN_CENTER, 0);
-    lv_label_set_text(lv_label_7, "Steps [mm]");
-    lv_obj_set_style_text_font(lv_label_7, noto_sans_12, 0);
+    lv_obj_t * row_23 = row_create(column_0);
+    lv_obj_set_width(row_23, lv_pct(100));
+    lv_obj_set_style_flex_main_place(row_23, LV_FLEX_ALIGN_CENTER, 0);
+    lv_obj_t * icon_flat_button_0 = icon_flat_button_create(row_23, ACCENT, "Speed [%]", ACCENT, "󰑓", mdi_18);
+    lv_obj_set_style_text_font(icon_flat_button_0, noto_sans_12, 0);
     
     lv_obj_t * slider_0 = slider_create(column_0);
 

@@ -9,17 +9,23 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_flat_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/round_border_button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/charts/temp_chart_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/banner_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/bar_header_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/bottomnav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/column_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/common/dropdown_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/panel_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/slider_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/extruders_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/fans_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/jog_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/temperatures_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/files_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/settings_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/topnav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/top_notifications_gen.c

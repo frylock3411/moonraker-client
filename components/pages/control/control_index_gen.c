@@ -72,10 +72,16 @@ lv_obj_t * control_index_create(lv_obj_t * parent, int32_t active)
     
     lv_obj_t * lv_tabview_tab_2 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * temperatures_0 = temperatures_create(lv_tabview_tab_2);
+    
     lv_obj_t * lv_tabview_tab_3 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * extruders_0 = extruders_create(lv_tabview_tab_3);
+    
     lv_obj_t * lv_tabview_tab_4 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * fans_0 = fans_create(lv_tabview_tab_4);
+    
     lv_obj_t * lv_tabview_tab_bar_0 = lv_tabview_get_tab_bar(lv_tabview_0);
     lv_obj_set_style_text_font(lv_tabview_0, mdi, 0);
     lv_obj_set_style_border_side(lv_tabview_0, LV_BORDER_SIDE_BOTTOM, 0);
