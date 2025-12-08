@@ -19,6 +19,8 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/slider_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/files/file_item_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/files/file_page_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/extruders_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/fans_gen.c

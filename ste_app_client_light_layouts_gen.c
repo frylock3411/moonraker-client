@@ -63,6 +63,8 @@ lv_font_t * mdi_48;
 const void * icon_32;
 const void * icon_16;
 const void * wizard;
+const void * preview;
+const void * file;
 
 /*----------------
  * Subjects
@@ -123,6 +125,10 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     icon_16 = lv_strdup(buf);
     lv_snprintf(buf, 256, "%s%s", asset_path, "images/wizard.png");
     wizard = lv_strdup(buf);
+    lv_snprintf(buf, 256, "%s%s", asset_path, "images/preview.png");
+    preview = lv_strdup(buf);
+    lv_snprintf(buf, 256, "%s%s", asset_path, "images/file.png");
+    file = lv_strdup(buf);
 
     /*----------------
      * Subjects
@@ -156,6 +162,8 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     lv_xml_register_image(NULL, "icon_32", icon_32);
     lv_xml_register_image(NULL, "icon_16", icon_16);
     lv_xml_register_image(NULL, "wizard", wizard);
+    lv_xml_register_image(NULL, "preview", preview);
+    lv_xml_register_image(NULL, "file", file);
 #endif
 
 #if LV_USE_XML == 0

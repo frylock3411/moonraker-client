@@ -31,16 +31,6 @@
 					<style name="lines" selector="items" />
 					<lv_chart-axis axis="primary_y" min_value="0" max_value="500" />
 					<lv_chart-axis axis="secondary_y" min_value="0" max_value="100" />
-					<lv_chart-series
-						color="0x3bff00"
-						axis="primary_y"
-						values="27, 28, 27, 28, 28, 27, 28, 28, 27, 280, 280, 27, 28, 28, 27, 28, 28, 27, 28"
-					/>
-					<lv_chart-series
-						color="0xbd00ff"
-						axis="primary_y"
-						values="32, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35, 35, 32, 35"
-					/>
 				</lv_chart>
 				<lv_scale
 					height="200"

@@ -91,12 +91,6 @@ lv_obj_t * temp_chart_create(lv_obj_t * parent)
     lv_chart_set_axis_max_value(lv_chart_0, LV_CHART_AXIS_PRIMARY_Y, 500);
     lv_chart_set_axis_min_value(lv_chart_0, LV_CHART_AXIS_SECONDARY_Y, 0);
     lv_chart_set_axis_max_value(lv_chart_0, LV_CHART_AXIS_SECONDARY_Y, 100);
-    lv_chart_series_t * lv_chart_series_0 = lv_chart_add_series(lv_chart_0, lv_color_hex(0x3bff00), LV_CHART_AXIS_PRIMARY_Y);
-    static const int32_t lv_chart_0_values_0[] = {27,, 28,, 27,, 28,, 28,, 27,, 28,, 28,, 27,, 280,, 280,, 27,, 28,, 28,, 27,, 28,, 28,, 27,, 28};
-    lv_chart_set_series_values(lv_chart_0, lv_chart_series_0, lv_chart_0_values_0, 19);
-    lv_chart_series_t * lv_chart_series_1 = lv_chart_add_series(lv_chart_0, lv_color_hex(0xbd00ff), LV_CHART_AXIS_PRIMARY_Y);
-    static const int32_t lv_chart_0_values_1[] = {32,, 35,, 32,, 35,, 35,, 32,, 35,, 35,, 32,, 35,, 35,, 32,, 35,, 35,, 32,, 35,, 35,, 32,, 35};
-    lv_chart_set_series_values(lv_chart_0, lv_chart_series_1, lv_chart_0_values_1, 19);
     
     lv_obj_t * lv_scale_1 = lv_scale_create(row_1);
     lv_obj_set_height(lv_scale_1, 200);
@@ -112,8 +106,8 @@ lv_obj_t * temp_chart_create(lv_obj_t * parent)
     lv_scale_set_mode(lv_scale_2, LV_SCALE_MODE_HORIZONTAL_BOTTOM);
     lv_obj_set_style_text_font(lv_scale_2, noto_sans_12, 0);
     lv_obj_set_width(lv_scale_2, lv_pct(100));
-    static const char *lv_scale_2_text_src_2[] = {"11:00", "11:10", "11:20", "11:30", "11:40", NULL};
-    lv_scale_set_text_src(lv_scale_2, lv_scale_2_text_src_2);
+    static const char *lv_scale_2_text_src_0[] = {"11:00", "11:10", "11:20", "11:30", "11:40", NULL};
+    lv_scale_set_text_src(lv_scale_2, lv_scale_2_text_src_0);
     lv_scale_set_total_tick_count(lv_scale_2, 21);
     lv_scale_set_major_tick_every(lv_scale_2, 5);
 

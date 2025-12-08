@@ -86,6 +86,8 @@ extern lv_font_t * mdi_48;
 extern const void * icon_32;
 extern const void * icon_16;
 extern const void * wizard;
+extern const void * preview;
+extern const void * file;
 
 /*----------------
  * Subjects
@@ -132,6 +134,8 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/common/row_gen.h"
 #include "components/common/sidenav_gen.h"
 #include "components/common/slider_gen.h"
+#include "components/files/file_item_gen.h"
+#include "components/files/file_page_gen.h"
 #include "components/pages/control/control_index_gen.h"
 #include "components/pages/control/extruders_gen.h"
 #include "components/pages/control/fans_gen.h"

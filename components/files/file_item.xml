@@ -1,0 +1,39 @@
+<component>
+	<styles>
+		<style name="grid_item" border_width="1" radius="3" />
+	</styles>
+	<api>
+		<prop name="image" type="image" default="file" />
+		<prop name="name" type="string" default="---" />
+		<prop name="time" type="string" default="-h--m" />
+		<prop name="filament" type="string" default="---m" />
+		<prop name="print_mode" type="string" default="---" />
+	</api>
+	<view width="120" height="content" style_pad_all="0">
+		<style name="grid_item" />
+		<column width="100%" scrollable="false">
+			<lv_image width="120" height="120" src="$image" inner_align="stretch" />
+			<lv_label
+				text="$name"
+				long_mode="scroll_circular"
+				width="100%"
+				style_pad_hor="2"
+				style_text_font="noto_sans_18"
+			/>
+			<row width="100%" style_flex_main_place="space_between">
+				<row style_flex_cross_place="center">
+					<lv_label text="󰅐" style_text_font="mdi_12" />
+					<lv_label text="$time" style_text_font="noto_sans_12" />
+				</row>
+				<row style_flex_cross_place="center">
+					<lv_label text="󰹛" style_text_font="mdi_12" />
+					<lv_label text="$filament" style_text_font="noto_sans_12" />
+				</row>
+			</row>
+			<row width="100%" style_flex_cross_place="center">
+				<lv_label text="󰐫" style_text_font="mdi_12" />
+				<lv_label text="$print_mode" style_text_font="noto_sans_12" />
+			</row>
+		</column>
+	</view>
+</component>

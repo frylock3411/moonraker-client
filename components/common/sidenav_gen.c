@@ -62,6 +62,10 @@ lv_obj_t * sidenav_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_1 = lv_tabview_add_tab(lv_tabview_0, "󱀲");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * files_0 = files_create(lv_tabview_tab_1);
+    lv_obj_set_width(files_0, lv_pct(100));
+    lv_obj_set_height(files_0, lv_pct(100));
+    
     lv_obj_t * lv_tabview_tab_2 = lv_tabview_add_tab(lv_tabview_0, "󰭩");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * control_index_0 = control_index_create(lv_tabview_tab_2, 0);

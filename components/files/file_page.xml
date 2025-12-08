@@ -1,0 +1,44 @@
+<component>
+	<view extends="column" width="100%" height="100%" scrollable="false">
+		<panel width="100%" height="content">
+			<row width="100%" style_flex_main_place="space_between" style_flex_cross_place="center" style_pad_hor="4">
+				<lv_label text="/" style_text_color="#accent" style_text_font="noto_sans_24" style_pad_hor="2" />
+				<row width="160" style_flex_cross_place="center">
+					<flat_button label="󰜉" style_text_font="mdi_30" />
+					<dropdown
+						width="90"
+						color="#primary"
+						label="Sort by"
+						options="Update&#10;Name"
+						style_text_font="noto_sans_12"
+					/>
+				</row>
+			</row>
+		</panel>
+
+		<row
+			width="100%"
+			height="100%"
+			style_pad_all="4"
+			style_pad_row="4"
+			style_pad_column="4"
+			flex_flow="row_wrap"
+			style_flex_main_place="space_evenly"
+		>
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+			<file_item />
+		</row>
+	</view>
+</component>

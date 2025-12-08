@@ -28,6 +28,8 @@
 		<file name="icon_32" src_path="images/icon_32.png" />
 		<file name="icon_16" src_path="images/icon_16.png" />
 		<file name="wizard" src_path="images/wizard.png" />
+		<file name="preview" src_path="images/preview.png" />
+		<file name="file" src_path="images/file.png" />
 	</images>
 
 	<fonts>
