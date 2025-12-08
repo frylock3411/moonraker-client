@@ -101,6 +101,8 @@ extern const void * file;
  * Event Callbacks
  *----------------*/
 
+void show_menu(lv_event_t * e);
+
 /**
  * Initialize the component library
  */

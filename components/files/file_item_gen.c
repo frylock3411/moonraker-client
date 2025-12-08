@@ -52,6 +52,7 @@ lv_obj_t * file_item_create(lv_obj_t * parent, const void * image, const char * 
     lv_obj_set_height(lv_obj_0, LV_SIZE_CONTENT);
     lv_obj_set_style_pad_all(lv_obj_0, 0, 0);
 
+    lv_obj_add_event_cb(lv_obj_0, show_menu, LV_EVENT_LONG_PRESSED, NULL);
     lv_obj_add_style(lv_obj_0, &grid_item, 0);
     lv_obj_t * column_0 = column_create(lv_obj_0);
     lv_obj_set_width(column_0, lv_pct(100));

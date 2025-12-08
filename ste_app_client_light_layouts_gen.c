@@ -153,6 +153,7 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     /* Register subjects */
 
     /* Register callbacks */
+    lv_xml_register_event_cb(NULL, "show_menu", show_menu);
 #endif
 
     /* Register all the global assets so that they won't be created again when globals.xml is parsed.
@@ -176,6 +177,13 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
 }
 
 /* Callbacks */
+#if defined(LV_EDITOR_PREVIEW)
+void __attribute__((weak)) show_menu(lv_event_t * e)
+{
+    LV_UNUSED(e);
+    LV_LOG("show_menu was called\n");
+}
+#endif
 
 /**********************
  *   STATIC FUNCTIONS

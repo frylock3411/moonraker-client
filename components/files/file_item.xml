@@ -10,6 +10,7 @@
 		<prop name="print_mode" type="string" default="---" />
 	</api>
 	<view width="120" height="content" style_pad_all="0">
+		<event_cb trigger="long_pressed" callback="show_menu" />
 		<style name="grid_item" />
 		<column width="100%" scrollable="false">
 			<lv_image width="120" height="120" src="$image" inner_align="stretch" />
