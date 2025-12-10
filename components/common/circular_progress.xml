@@ -1,0 +1,22 @@
+<component>
+	<api>
+		<prop name="color" default="#primary" type="color" />
+		<prop name="value" default="50" type="int" />
+	</api>
+	<styles>
+		<style name="progress" arc_rounded="false" arc_color="#primary" arc_width="4" />
+	</styles>
+	<view
+		extends="lv_arc"
+		bg_start_angle="0"
+		bg_end_angle="360"
+		clickable="false"
+		rotation="270"
+		value="$value"
+		style_arc_width="4"
+	>
+		<remove_style selector="knob" />
+		<style name="progress" selector="indicator" />
+		<lv_label text="$value" style_text_font="noto_sans_18" style_text_color="$color" align="center" />
+	</view>
+</component>

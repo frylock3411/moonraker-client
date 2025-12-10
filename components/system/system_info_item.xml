@@ -1,0 +1,24 @@
+<component>
+	<styles>
+		<style name="main_style" height="content" />
+	</styles>
+	<api>
+		<prop name="name" type="string" default="Host (aarch64)" />
+		<prop name="version" type="string" default="Armbian 25.5.1 bookworm" />
+		<prop name="load" type="string" default="Load: 0.33, Memory: 554.8 MB / 1.9 GB, Temp: 0°C" />
+	</api>
+	<view>
+		<remove_style_all />
+		<style name="main_style" />
+		<row width="100%" style_flex_cross_place="center" style_flex_main_place="space_between" style_pad_hor="4">
+			<row width="80%" style_pad_column="2" style_flex_cross_place="center">
+				<column>
+					<lv_label text="$name" long_mode="scroll_circular" style_text_font="noto_sans_18" />
+					<lv_label text="$version" long_mode="scroll_circular" style_text_font="noto_sans_12" />
+					<lv_label text="$load" long_mode="scroll_circular" style_text_font="noto_sans_12" />
+				</column>
+			</row>
+			<circular_progress width="40" height="40" />
+		</row>
+	</view>
+</component>

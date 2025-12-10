@@ -1,0 +1,24 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4">
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Queue Mode" />
+					<dropdown label="Select mode" options="Simple (without queue)&#10;Print queue" />
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Appearance" />
+					<switch_button label="Enable dark mode" />
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Timezone" />
+					<dropdown label="UTC timezones" options="(UTC+03:00) Moscow" />
+				</column>
+			</panel>
+		</column>
+	</view>
+</component>

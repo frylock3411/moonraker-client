@@ -59,10 +59,16 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_bg_color(lv_tabview_0, BG_COLOR, 0);
     lv_obj_t * lv_tabview_tab_0 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * wifi_0 = wifi_create(lv_tabview_tab_0);
+    
     lv_obj_t * lv_tabview_tab_1 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * language_0 = language_create(lv_tabview_tab_1);
+    
     lv_obj_t * lv_tabview_tab_2 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * appearance_0 = appearance_create(lv_tabview_tab_2);
+    
     lv_obj_t * lv_tabview_tab_3 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_4 = lv_tabview_add_tab(lv_tabview_0, "");
@@ -79,13 +85,13 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_10 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * reset_0 = reset_create(lv_tabview_tab_10);
+    
     lv_obj_t * lv_tabview_tab_11 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_12 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_13 = lv_tabview_add_tab(lv_tabview_0, "");
-    lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
-    lv_obj_t * lv_tabview_tab_14 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_bar_0 = lv_tabview_get_tab_bar(lv_tabview_0);
     lv_obj_set_style_text_font(lv_tabview_0, mdi, 0);
@@ -157,12 +163,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_3, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_3, 4, 0);
     lv_obj_t * lv_label_6 = lv_label_create(row_3);
-    lv_label_set_text(lv_label_6, "󰌶");
+    lv_label_set_text(lv_label_6, "󰹛");
     lv_obj_set_style_text_font(lv_label_6, mdi, 0);
     lv_obj_set_flag(lv_label_6, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_7 = lv_label_create(row_3);
-    lv_label_set_text(lv_label_7, "Lightning");
+    lv_label_set_text(lv_label_7, "Extruder");
     lv_obj_set_style_text_font(lv_label_7, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_7, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -175,12 +181,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_4, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_4, 4, 0);
     lv_obj_t * lv_label_8 = lv_label_create(row_4);
-    lv_label_set_text(lv_label_8, "󰹛");
+    lv_label_set_text(lv_label_8, "󰲥");
     lv_obj_set_style_text_font(lv_label_8, mdi, 0);
     lv_obj_set_flag(lv_label_8, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_9 = lv_label_create(row_4);
-    lv_label_set_text(lv_label_9, "Extruder");
+    lv_label_set_text(lv_label_9, "3D Module");
     lv_obj_set_style_text_font(lv_label_9, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_9, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -193,12 +199,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_5, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_5, 4, 0);
     lv_obj_t * lv_label_10 = lv_label_create(row_5);
-    lv_label_set_text(lv_label_10, "󰲥");
+    lv_label_set_text(lv_label_10, "󰲩");
     lv_obj_set_style_text_font(lv_label_10, mdi, 0);
     lv_obj_set_flag(lv_label_10, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_11 = lv_label_create(row_5);
-    lv_label_set_text(lv_label_11, "3D Module");
+    lv_label_set_text(lv_label_11, "5D Module");
     lv_obj_set_style_text_font(lv_label_11, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_11, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -211,12 +217,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_6, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_6, 4, 0);
     lv_obj_t * lv_label_12 = lv_label_create(row_6);
-    lv_label_set_text(lv_label_12, "󰲩");
+    lv_label_set_text(lv_label_12, "󰀚");
     lv_obj_set_style_text_font(lv_label_12, mdi, 0);
     lv_obj_set_flag(lv_label_12, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_13 = lv_label_create(row_6);
-    lv_label_set_text(lv_label_13, "5D Module");
+    lv_label_set_text(lv_label_13, "Probe sensor");
     lv_obj_set_style_text_font(lv_label_13, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_13, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -229,12 +235,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_7, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_7, 4, 0);
     lv_obj_t * lv_label_14 = lv_label_create(row_7);
-    lv_label_set_text(lv_label_14, "󰀚");
+    lv_label_set_text(lv_label_14, "󱜻");
     lv_obj_set_style_text_font(lv_label_14, mdi, 0);
     lv_obj_set_flag(lv_label_14, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_15 = lv_label_create(row_7);
-    lv_label_set_text(lv_label_15, "Probe sensor");
+    lv_label_set_text(lv_label_15, "Feedback");
     lv_obj_set_style_text_font(lv_label_15, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_15, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -247,12 +253,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_8, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_8, 4, 0);
     lv_obj_t * lv_label_16 = lv_label_create(row_8);
-    lv_label_set_text(lv_label_16, "󱜻");
+    lv_label_set_text(lv_label_16, "󰚰");
     lv_obj_set_style_text_font(lv_label_16, mdi, 0);
     lv_obj_set_flag(lv_label_16, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_17 = lv_label_create(row_8);
-    lv_label_set_text(lv_label_17, "Feedback");
+    lv_label_set_text(lv_label_17, "Update");
     lv_obj_set_style_text_font(lv_label_17, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_17, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -265,12 +271,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_9, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_9, 4, 0);
     lv_obj_t * lv_label_18 = lv_label_create(row_9);
-    lv_label_set_text(lv_label_18, "󰚰");
+    lv_label_set_text(lv_label_18, "󰅣");
     lv_obj_set_style_text_font(lv_label_18, mdi, 0);
     lv_obj_set_flag(lv_label_18, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_19 = lv_label_create(row_9);
-    lv_label_set_text(lv_label_19, "Update");
+    lv_label_set_text(lv_label_19, "Cloud");
     lv_obj_set_style_text_font(lv_label_19, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_19, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -283,12 +289,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_10, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_10, 4, 0);
     lv_obj_t * lv_label_20 = lv_label_create(row_10);
-    lv_label_set_text(lv_label_20, "󰅣");
+    lv_label_set_text(lv_label_20, "󰁯");
     lv_obj_set_style_text_font(lv_label_20, mdi, 0);
     lv_obj_set_flag(lv_label_20, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_21 = lv_label_create(row_10);
-    lv_label_set_text(lv_label_21, "Cloud");
+    lv_label_set_text(lv_label_21, "Reset");
     lv_obj_set_style_text_font(lv_label_21, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_21, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -301,12 +307,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_11, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_11, 4, 0);
     lv_obj_t * lv_label_22 = lv_label_create(row_11);
-    lv_label_set_text(lv_label_22, "󰁯");
+    lv_label_set_text(lv_label_22, "󰂓");
     lv_obj_set_style_text_font(lv_label_22, mdi, 0);
     lv_obj_set_flag(lv_label_22, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_23 = lv_label_create(row_11);
-    lv_label_set_text(lv_label_23, "Reset");
+    lv_label_set_text(lv_label_23, "Experimental");
     lv_obj_set_style_text_font(lv_label_23, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_23, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -319,12 +325,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_12, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_12, 4, 0);
     lv_obj_t * lv_label_24 = lv_label_create(row_12);
-    lv_label_set_text(lv_label_24, "󰂓");
+    lv_label_set_text(lv_label_24, "󰍛");
     lv_obj_set_style_text_font(lv_label_24, mdi, 0);
     lv_obj_set_flag(lv_label_24, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_25 = lv_label_create(row_12);
-    lv_label_set_text(lv_label_25, "Experimental");
+    lv_label_set_text(lv_label_25, "System");
     lv_obj_set_style_text_font(lv_label_25, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_25, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
@@ -337,32 +343,14 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_flag(row_13, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     lv_obj_set_style_pad_column(row_13, 4, 0);
     lv_obj_t * lv_label_26 = lv_label_create(row_13);
-    lv_label_set_text(lv_label_26, "󰍛");
+    lv_label_set_text(lv_label_26, "󰋽");
     lv_obj_set_style_text_font(lv_label_26, mdi, 0);
     lv_obj_set_flag(lv_label_26, LV_OBJ_FLAG_EVENT_BUBBLE, true);
     
     lv_obj_t * lv_label_27 = lv_label_create(row_13);
-    lv_label_set_text(lv_label_27, "System");
+    lv_label_set_text(lv_label_27, "Info");
     lv_obj_set_style_text_font(lv_label_27, noto_sans_18, 0);
     lv_obj_set_flag(lv_label_27, LV_OBJ_FLAG_EVENT_BUBBLE, true);
-    
-    lv_obj_t * lv_tabview_tab_button_14 = lv_tabview_get_tab_button(lv_tabview_0, 14);
-    lv_obj_set_style_min_height(lv_tabview_0, 48, 0);
-    lv_obj_add_style(lv_tabview_tab_button_14, &checked_style, LV_STATE_CHECKED);
-    lv_obj_t * row_14 = row_create(lv_tabview_tab_button_14);
-    lv_obj_set_align(row_14, LV_ALIGN_LEFT_MID);
-    lv_obj_set_style_flex_cross_place(row_14, LV_FLEX_ALIGN_CENTER, 0);
-    lv_obj_set_flag(row_14, LV_OBJ_FLAG_EVENT_BUBBLE, true);
-    lv_obj_set_style_pad_column(row_14, 4, 0);
-    lv_obj_t * lv_label_28 = lv_label_create(row_14);
-    lv_label_set_text(lv_label_28, "󰋽");
-    lv_obj_set_style_text_font(lv_label_28, mdi, 0);
-    lv_obj_set_flag(lv_label_28, LV_OBJ_FLAG_EVENT_BUBBLE, true);
-    
-    lv_obj_t * lv_label_29 = lv_label_create(row_14);
-    lv_label_set_text(lv_label_29, "Info");
-    lv_obj_set_style_text_font(lv_label_29, noto_sans_18, 0);
-    lv_obj_set_flag(lv_label_29, LV_OBJ_FLAG_EVENT_BUBBLE, true);
 
     LV_TRACE_OBJ_CREATE("finished");
 

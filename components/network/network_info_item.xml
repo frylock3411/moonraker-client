@@ -1,0 +1,26 @@
+<component>
+	<styles>
+		<style name="main_style" height="content" />
+	</styles>
+	<api>
+		<prop name="address" type="string" default="0.0.0.0" />
+		<prop name="title" type="string" default="Wi-Fi" />
+		<prop name="mac" type="string" default="54:78:c9:94:11:ba" />
+	</api>
+	<view>
+		<remove_style_all />
+		<style name="main_style" />
+		<row width="100%" style_flex_cross_place="center" style_flex_main_place="space_between" style_pad_hor="4">
+			<row style_pad_column="2" style_flex_cross_place="center">
+				<lv_label text="󰀂" style_text_font="mdi_30" />
+				<column>
+					<lv_label text="$address" style_text_font="noto_sans_18" />
+					<lv_label text="$title" style_text_font="noto_sans_12" />
+					<lv_label text="MAC: 54:78:c9:94:11:ba" style_text_font="noto_sans_12" />
+				</column>
+			</row>
+
+			<lv_label text="󰐳" style_text_font="mdi_30" />
+		</row>
+	</view>
+</component>

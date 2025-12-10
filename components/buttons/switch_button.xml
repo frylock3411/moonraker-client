@@ -1,0 +1,14 @@
+<component>
+	<styles>
+		<style name="checked" bg_color="#primary" />
+	</styles>
+	<api>
+		<prop name="label" type="string" default="Switch" />
+	</api>
+	<view extends="row" style_flex_cross_place="center" style_pad_column="4">
+		<lv_switch>
+			<style name="checked" selector="checked|indicator" />
+		</lv_switch>
+		<lv_label style_text_font="noto_sans_18" text="$label" />
+	</view>
+</component>
