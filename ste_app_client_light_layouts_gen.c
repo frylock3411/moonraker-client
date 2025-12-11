@@ -162,6 +162,7 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     /* Register subjects */
 
     /* Register callbacks */
+    lv_xml_register_event_cb(NULL, "keyboard_draw_event", keyboard_draw_event);
     lv_xml_register_event_cb(NULL, "show_menu", show_menu);
 #endif
 
@@ -190,6 +191,11 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
 
 /* Callbacks */
 #if defined(LV_EDITOR_PREVIEW)
+void __attribute__((weak)) keyboard_draw_event(lv_event_t * e)
+{
+    LV_UNUSED(e);
+    LV_LOG("keyboard_draw_event was called\n");
+}
 void __attribute__((weak)) show_menu(lv_event_t * e)
 {
     LV_UNUSED(e);

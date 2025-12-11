@@ -1,0 +1,15 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4" style_flex_cross_place="center">
+			<border_button style_text_font="noto_sans_18" label="Save logs to USB" />
+			<lv_label width="100%" style_text_font="noto_sans_12" text="Send report" />
+			<!-- input-->
+			<button label="SEND" style_text_font="noto_sans_18" />
+			<lv_label width="100%" style_text_font="noto_sans_12" text="Current requests" />
+			<column width="100%">
+				<lv_label text="TECHSUP-4095" style_text_font="noto_sans_18" />
+				<lv_label text="Open" style_text_font="noto_sans_12" />
+			</column>
+		</column>
+	</view>
+</component>

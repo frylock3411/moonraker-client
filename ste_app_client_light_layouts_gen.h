@@ -104,6 +104,7 @@ extern const void * weee;
  * Event Callbacks
  *----------------*/
 
+void keyboard_draw_event(lv_event_t * e);
 void show_menu(lv_event_t * e);
 
 /**
@@ -124,6 +125,7 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/buttons/border_button_gen.h"
 #include "components/buttons/border_button_matrix_gen.h"
 #include "components/buttons/button_gen.h"
+#include "components/buttons/checkbox_gen.h"
 #include "components/buttons/dropdown_button_gen.h"
 #include "components/buttons/flat_button_gen.h"
 #include "components/buttons/icon_border_button_gen.h"
@@ -137,6 +139,7 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/common/circular_progress_gen.h"
 #include "components/common/column_gen.h"
 #include "components/common/dropdown_gen.h"
+#include "components/common/keyboard_gen.h"
 #include "components/common/panel_gen.h"
 #include "components/common/row_gen.h"
 #include "components/common/sidenav_gen.h"
@@ -151,14 +154,19 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/pages/control/wizards_gen.h"
 #include "components/pages/files_gen.h"
 #include "components/pages/settings/appearance_gen.h"
+#include "components/pages/settings/cloud_gen.h"
+#include "components/pages/settings/extruder_gen.h"
+#include "components/pages/settings/feedback_gen.h"
 #include "components/pages/settings/info_gen.h"
 #include "components/pages/settings/language_gen.h"
 #include "components/pages/settings/reset_gen.h"
 #include "components/pages/settings/settings_index_gen.h"
 #include "components/pages/settings/system_gen.h"
+#include "components/pages/settings/update_gen.h"
 #include "components/pages/settings/wifi_gen.h"
 #include "components/settings/license_gen.h"
 #include "components/settings/network_info_item_gen.h"
+#include "components/settings/wifi_dialog_gen.h"
 #include "components/settings/wifi_list_item_gen.h"
 #include "components/system/system_info_item_gen.h"
 #include "components/top/topnav_gen.h"

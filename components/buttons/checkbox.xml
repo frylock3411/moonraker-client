@@ -1,0 +1,13 @@
+<component>
+	<styles>
+		<style name="checked" bg_color="#primary" border_color="#primary" />
+		<style name="unchecked" border_color="#primary" />
+	</styles>
+	<api>
+		<prop name="label" type="string" default="Checkbox" />
+	</api>
+	<view extends="lv_checkbox" style_text_font="noto_sans_18" text="$label">
+		<style name="checked" selector="indicator|checked" />
+		<style name="unchecked" selector="indicator" />
+	</view>
+</component>

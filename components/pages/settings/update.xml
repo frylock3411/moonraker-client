@@ -1,0 +1,18 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4" style_flex_cross_place="center">
+			<lv_label
+				width="100%"
+				text="2.2.79-DEV"
+				style_text_align="center"
+				style_text_font="noto_sans_24"
+				style_text_color="#primary"
+			/>
+			<border_button label="CHECK FOR UPDATE" style_text_font="noto_sans_18" />
+			<lv_label width="100%" text="Latest" style_text_align="center" style_text_font="noto_sans_12" />
+			<checkbox label="Receive Early Updates (unstable)" style_text_font="noto_sans_12" />
+			<flat_button label="Download current update" style_text_font="noto_sans_12" />
+			<flat_button label="Check for updates on the USB" style_text_font="noto_sans_12" />
+		</column>
+	</view>
+</component>

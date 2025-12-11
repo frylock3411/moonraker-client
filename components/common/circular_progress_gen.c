@@ -59,7 +59,7 @@ lv_obj_t * circular_progress_create(lv_obj_t * parent, lv_color_t color, int32_t
     lv_obj_remove_style(lv_arc_0, NULL, LV_PART_KNOB);
     lv_obj_add_style(lv_arc_0, &progress, LV_PART_INDICATOR);
     lv_obj_t * lv_label_0 = lv_label_create(lv_arc_0);
-    lv_label_set_text(lv_label_0, value);
+    lv_label_set_text(lv_label_0, "50");
     lv_obj_set_style_text_font(lv_label_0, noto_sans_18, 0);
     lv_obj_set_style_text_color(lv_label_0, color, 0);
     lv_obj_set_align(lv_label_0, LV_ALIGN_CENTER);

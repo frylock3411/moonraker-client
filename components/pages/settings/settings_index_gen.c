@@ -71,6 +71,8 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     
     lv_obj_t * lv_tabview_tab_3 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * extruder_0 = extruder_create(lv_tabview_tab_3);
+    
     lv_obj_t * lv_tabview_tab_4 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_5 = lv_tabview_add_tab(lv_tabview_0, "");
@@ -81,8 +83,12 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_8 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * update_0 = update_create(lv_tabview_tab_8);
+    
     lv_obj_t * lv_tabview_tab_9 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * cloud_0 = cloud_create(lv_tabview_tab_9);
+    
     lv_obj_t * lv_tabview_tab_10 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * reset_0 = reset_create(lv_tabview_tab_10);
@@ -95,6 +101,8 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     
     lv_obj_t * lv_tabview_tab_13 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * info_0 = info_create(lv_tabview_tab_13);
+    
     lv_obj_t * lv_tabview_tab_bar_0 = lv_tabview_get_tab_bar(lv_tabview_0);
     lv_obj_set_style_text_font(lv_tabview_0, mdi, 0);
     lv_obj_set_width(lv_tabview_0, lv_pct(35));

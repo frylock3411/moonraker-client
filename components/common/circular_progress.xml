@@ -17,6 +17,6 @@
 	>
 		<remove_style selector="knob" />
 		<style name="progress" selector="indicator" />
-		<lv_label text="$value" style_text_font="noto_sans_18" style_text_color="$color" align="center" />
+		<lv_label text="50" style_text_font="noto_sans_18" style_text_color="$color" align="center" />
 	</view>
 </component>

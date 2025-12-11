@@ -4,6 +4,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/border_button_matrix_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/buttons/checkbox_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/dropdown_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/flat_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_border_button_gen.c
@@ -17,6 +18,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/circular_progress_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/column_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/dropdown_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/common/keyboard_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/panel_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
@@ -31,14 +33,19 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/files_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/appearance_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/cloud_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/extruder_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/feedback_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/info_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/language_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/reset_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/settings_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/system_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/update_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/wifi_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/license_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/network_info_item_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/settings/wifi_dialog_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/wifi_list_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/system/system_info_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/topnav_gen.c

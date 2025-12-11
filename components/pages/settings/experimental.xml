@@ -1,0 +1,11 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4">
+			<lv_label style_text_font="noto_sans_12" text="Resonance compensation" />
+			<lv_label style_text_font="noto_sans_12" text="X Axis" />
+			<slider />
+			<lv_label style_text_font="noto_sans_12" text="Y Axis" />
+			<slider />
+		</column>
+	</view>
+</component>

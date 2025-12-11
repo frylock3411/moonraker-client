@@ -20,6 +20,10 @@
 				password_mode="$password"
 				one_line="$one_line"
 			/>
+			<row width="100%" style_flex_main_place="space_between">
+				<flat_button label="CANCEL" style_text_font="noto_sans_18" />
+				<flat_button label="CONNECT" style_text_font="noto_sans_18" />
+			</row>
 		</column>
 	</view>
 </component>

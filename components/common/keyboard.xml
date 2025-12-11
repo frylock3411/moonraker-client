@@ -2,7 +2,8 @@
 	<styles>
 		<style name="buttons" radius="0" text_font="noto_sans_18" />
 	</styles>
-	<view extends="lv_keyboard" style_min_height="200" popover="true">
+	<view extends="lv_keyboard" style_min_height="200" popover="true" send_draw_task_events="true">
 		<style name="buttons" selector="items" />
+		<event_cb callback="keyboard_draw_event" trigger="draw_task_added" />
 	</view>
 </component>
