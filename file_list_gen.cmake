@@ -23,8 +23,6 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/slider_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/files/file_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/files/file_page_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/components/network/network_info_item_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/components/network/wifi_list_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/extruders_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/fans_gen.c
@@ -33,11 +31,15 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/files_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/appearance_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/info_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/language_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/reset_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/settings_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/system_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/wifi_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/settings/license_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/settings/network_info_item_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/settings/wifi_list_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/system/system_info_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/topnav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/top/top_notifications_gen.c

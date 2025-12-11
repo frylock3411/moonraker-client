@@ -31,7 +31,7 @@ extern "C" {
  * GLOBAL PROTOTYPES
  **********************/
 
-lv_obj_t * circular_progress_create(lv_obj_t * parent, lv_color_t color);
+lv_obj_t * circular_progress_create(lv_obj_t * parent, lv_color_t color, int32_t value);
 
 /**********************
  *      MACROS

@@ -91,6 +91,8 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_12 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * system_0 = system_create(lv_tabview_tab_12);
+    
     lv_obj_t * lv_tabview_tab_13 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * lv_tabview_tab_bar_0 = lv_tabview_get_tab_bar(lv_tabview_0);

@@ -88,6 +88,9 @@ extern const void * icon_16;
 extern const void * wizard;
 extern const void * preview;
 extern const void * file;
+extern const void * ce;
+extern const void * eac;
+extern const void * weee;
 
 /*----------------
  * Subjects
@@ -140,8 +143,6 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/common/slider_gen.h"
 #include "components/files/file_item_gen.h"
 #include "components/files/file_page_gen.h"
-#include "components/network/network_info_item_gen.h"
-#include "components/network/wifi_list_item_gen.h"
 #include "components/pages/control/control_index_gen.h"
 #include "components/pages/control/extruders_gen.h"
 #include "components/pages/control/fans_gen.h"
@@ -150,11 +151,15 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path);
 #include "components/pages/control/wizards_gen.h"
 #include "components/pages/files_gen.h"
 #include "components/pages/settings/appearance_gen.h"
+#include "components/pages/settings/info_gen.h"
 #include "components/pages/settings/language_gen.h"
 #include "components/pages/settings/reset_gen.h"
 #include "components/pages/settings/settings_index_gen.h"
 #include "components/pages/settings/system_gen.h"
 #include "components/pages/settings/wifi_gen.h"
+#include "components/settings/license_gen.h"
+#include "components/settings/network_info_item_gen.h"
+#include "components/settings/wifi_list_item_gen.h"
 #include "components/system/system_info_item_gen.h"
 #include "components/top/topnav_gen.h"
 #include "components/top/top_notifications_gen.h"

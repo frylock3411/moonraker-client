@@ -1,0 +1,8 @@
+<component>
+	<api>
+		<prop name="text" type="string" default="License agreement" />
+	</api>
+	<view extends="panel">
+		<lv_label width="100%" long_mode="wrap" text="$text" style_text_font="noto_sans_12" />
+	</view>
+</component>

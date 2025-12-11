@@ -30,6 +30,9 @@
 		<file name="wizard" src_path="images/wizard.png" />
 		<file name="preview" src_path="images/preview.png" />
 		<file name="file" src_path="images/file.png" />
+		<file name="ce" src_path="images/certs/ce.png" />
+		<file name="eac" src_path="images/certs/eac.png" />
+		<file name="weee" src_path="images/certs/weee.png" />
 	</images>
 
 	<fonts>

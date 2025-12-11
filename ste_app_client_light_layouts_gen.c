@@ -65,6 +65,9 @@ const void * icon_16;
 const void * wizard;
 const void * preview;
 const void * file;
+const void * ce;
+const void * eac;
+const void * weee;
 
 /*----------------
  * Subjects
@@ -129,6 +132,12 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     preview = lv_strdup(buf);
     lv_snprintf(buf, 256, "%s%s", asset_path, "images/file.png");
     file = lv_strdup(buf);
+    lv_snprintf(buf, 256, "%s%s", asset_path, "images/certs/ce.png");
+    ce = lv_strdup(buf);
+    lv_snprintf(buf, 256, "%s%s", asset_path, "images/certs/eac.png");
+    eac = lv_strdup(buf);
+    lv_snprintf(buf, 256, "%s%s", asset_path, "images/certs/weee.png");
+    weee = lv_strdup(buf);
 
     /*----------------
      * Subjects
@@ -165,6 +174,9 @@ void ste_app_client_light_layouts_init_gen(const char * asset_path)
     lv_xml_register_image(NULL, "wizard", wizard);
     lv_xml_register_image(NULL, "preview", preview);
     lv_xml_register_image(NULL, "file", file);
+    lv_xml_register_image(NULL, "ce", ce);
+    lv_xml_register_image(NULL, "eac", eac);
+    lv_xml_register_image(NULL, "weee", weee);
 #endif
 
 #if LV_USE_XML == 0

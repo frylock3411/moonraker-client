@@ -1,0 +1,8 @@
+<component>
+	<styles>
+		<style name="buttons" radius="0" text_font="noto_sans_18" />
+	</styles>
+	<view extends="lv_keyboard" style_min_height="200" popover="true">
+		<style name="buttons" selector="items" />
+	</view>
+</component>

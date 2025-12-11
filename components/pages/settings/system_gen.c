@@ -43,6 +43,14 @@ lv_obj_t * system_create(lv_obj_t * parent)
     lv_obj_t * column_0 = column_create(panel_0);
     lv_obj_set_width(column_0, lv_pct(100));
     lv_obj_set_style_pad_row(column_0, 4, 0);
+    lv_obj_t * system_info_item_0 = system_info_item_create(column_0, "Host (aarch64)", "Armbian 25.5.1 bookworm", "Load: 0.33, Memory: 554.8 MB / 1.9 GB, Temp: 0°C");
+    lv_obj_set_width(system_info_item_0, lv_pct(100));
+    
+    lv_obj_t * system_info_item_1 = system_info_item_create(column_0, "Host (aarch64)", "Armbian 25.5.1 bookworm", "Load: 0.33, Memory: 554.8 MB / 1.9 GB, Temp: 0°C");
+    lv_obj_set_width(system_info_item_1, lv_pct(100));
+    
+    lv_obj_t * system_info_item_2 = system_info_item_create(column_0, "Host (aarch64)", "Armbian 25.5.1 bookworm", "Load: 0.33, Memory: 554.8 MB / 1.9 GB, Temp: 0°C");
+    lv_obj_set_width(system_info_item_2, lv_pct(100));
 
     LV_TRACE_OBJ_CREATE("finished");
 
