@@ -1,0 +1,41 @@
+<component>
+	<view>
+		<remove_style_all />
+		<column width="100%" style_pad_row="4">
+			<panel width="100%">
+				<row width="100%">
+					<!-- image -->
+					<column width="70%">
+						<!-- status -->
+						<!-- actions -->
+					</column>
+				</row>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<row width="100%">
+						<lv_label width="34%" text="Name" style_text_font="noto_sans_12" />
+						<lv_label style_text_align="center" width="33%" text="Target" style_text_font="noto_sans_12" />
+						<lv_label style_text_align="center" width="33%" text="Current" style_text_font="noto_sans_12" />
+					</row>
+					<row width="100%" style_flex_cross_place="center">
+						<row width="34%" style_flex_cross_place="center">
+							<lv_label width="18" text="󰹛" style_text_font="mdi_18" style_text_color="#primary" />
+							<lv_label text="Extruder" style_text_font="noto_sans_12" />
+						</row>
+						<lv_label style_text_align="center" width="33%" text="off" style_text_font="noto_sans_12" />
+						<lv_label style_text_align="center" width="33%" text="27 °C" style_text_font="noto_sans_12" />
+					</row>
+					<row width="100%" style_flex_cross_place="center">
+						<row width="34%" style_flex_cross_place="center">
+							<lv_label width="18" text="󰹛" style_text_font="mdi_18" style_text_color="#primary" />
+							<lv_label text="Extruder" style_text_font="noto_sans_12" />
+						</row>
+						<lv_label style_text_align="center" width="33%" text="off" style_text_font="noto_sans_12" />
+						<lv_label style_text_align="center" width="33%" text="27 °C" style_text_font="noto_sans_12" />
+					</row>
+				</column>
+			</panel>
+		</column>
+	</view>
+</component>

@@ -23,11 +23,13 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/input_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/keyboard_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/panel_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/common/pre_launch_actions_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/components/common/sidenav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/slider_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/files/file_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/files/file_page_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/files/print_file_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/bottomnav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/control_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/extruders_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/fans_gen.c
@@ -35,6 +37,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/temperatures_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/control/wizards_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/files_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/print_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/appearance_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/cloud_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/experimental_gen.c
@@ -50,6 +53,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/system_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/update_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/wifi_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/sidenav_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/license_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/network_info_item_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/settings/wifi_dialog_gen.c
