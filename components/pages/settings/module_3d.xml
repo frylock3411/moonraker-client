@@ -1,0 +1,15 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4">
+			<panel width="100%" height="content">
+				<input_buttons label="Z axis offset" />
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%">
+					<lv_label style_text_font="noto_sans_12" text="Heightmap" />
+					<heatmap />
+				</column>
+			</panel>
+		</column>
+	</view>
+</component>

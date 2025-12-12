@@ -9,8 +9,10 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/flat_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/icon_flat_button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/buttons/input_buttons_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/round_border_button_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/buttons/switch_button_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/charts/heatmap_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/charts/temp_chart_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/banner_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/bar_header_gen.c
@@ -18,6 +20,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/common/circular_progress_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/column_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/dropdown_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/common/input_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/keyboard_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/panel_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/common/row_gen.c
@@ -34,10 +37,14 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/files_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/appearance_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/cloud_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/experimental_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/extruder_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/feedback_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/info_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/language_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/module_3d_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/module_5d_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/probe_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/reset_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/settings_index_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/pages/settings/system_gen.c

@@ -1,24 +1,36 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
 		<column width="100%" style_pad_row="4">
-			<lv_label style_text_font="noto_sans_12" text="Current Address" />
-			<network_info_item width="100%" />
-			<network_info_item width="100%" />
-			<icon_flat_button
-				icon="󰃨"
-				label="Refresh"
-				color="#accent"
-				icon_color="#accent"
-				style_text_font="noto_sans_18"
-			/>
-			<switch_button label="Wi-Fi" />
-			<lv_label style_text_font="noto_sans_12" text="Current Network" />
-			<wifi_list_item width="100%" />
-			<lv_label style_text_font="noto_sans_12" text="Available Networks" />
-			<wifi_list_item width="100%" />
-			<wifi_list_item width="100%" />
-			<wifi_list_item width="100%" />
-			<wifi_list_item width="100%" />
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Current Address" />
+					<network_info_item width="100%" />
+					<network_info_item width="100%" />
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<switch_button label="Wi-Fi" />
+					<lv_label style_text_font="noto_sans_12" text="Current Network" />
+					<wifi_list_item width="100%" />
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<icon_flat_button
+						icon="󰃨"
+						label="Refresh"
+						color="#accent"
+						icon_color="#accent"
+						style_text_font="noto_sans_18"
+					/>
+					<lv_label style_text_font="noto_sans_12" text="Available Networks" />
+					<wifi_list_item width="100%" />
+					<wifi_list_item width="100%" />
+					<wifi_list_item width="100%" />
+					<wifi_list_item width="100%" />
+				</column>
+			</panel>
 		</column>
 	</view>
 </component>

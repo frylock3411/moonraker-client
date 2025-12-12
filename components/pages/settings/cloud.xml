@@ -1,16 +1,18 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
-		<column width="100%" style_pad_row="4">
-			<switch_button label="Use Stereotech Cloud" />
-			<row width="100%" style_flex_cross_place="center">
-				<lv_qrcode data="https://stereotech.cloud/#/home?serial=CRE3V3S625MZT" />
-				<lv_label
-					width="50%"
-					text="Scan the code to register your device in Centaurus 5D Cloud for remote print launch and monitoring, as well as model preparation."
-					style_text_font="noto_sans_12"
-				/>
-			</row>
-			<!-- input-->
-		</column>
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4">
+				<switch_button label="Use Stereotech Cloud" />
+				<row width="100%" style_flex_cross_place="center">
+					<lv_qrcode data="https://stereotech.cloud/#/home?serial=CRE3V3S625MZT" />
+					<lv_label
+						width="50%"
+						text="Scan the code to register your device in Centaurus 5D Cloud for remote print launch and monitoring, as well as model preparation."
+						style_text_font="noto_sans_12"
+					/>
+				</row>
+				<!-- input-->
+			</column>
+		</panel>
 	</view>
 </component>

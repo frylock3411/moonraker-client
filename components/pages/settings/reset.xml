@@ -1,11 +1,13 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
-		<column width="100%" style_pad_row="4">
-			<flat_button color="#warning" label="Clear storage" style_text_font="noto_sans_18" />
-			<flat_button color="#negative" label="Clear userdata" style_text_font="noto_sans_18" />
-			<flat_button color="#negative" label="Factory reset" style_text_font="noto_sans_18" />
-			<flat_button color="#negative" label="Reset" style_text_font="noto_sans_18" />
-			<flat_button color="#negative" label="Reset wcs" style_text_font="noto_sans_18" />
-		</column>
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4">
+				<flat_button color="#warning" label="Clear storage" style_text_font="noto_sans_18" />
+				<flat_button color="#negative" label="Clear userdata" style_text_font="noto_sans_18" />
+				<flat_button color="#negative" label="Factory reset" style_text_font="noto_sans_18" />
+				<flat_button color="#negative" label="Reset" style_text_font="noto_sans_18" />
+				<flat_button color="#negative" label="Reset wcs" style_text_font="noto_sans_18" />
+			</column>
+		</panel>
 	</view>
 </component>

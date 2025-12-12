@@ -1,14 +1,22 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
 		<column width="100%" style_pad_row="4">
-			<lv_label style_text_font="noto_sans_12" text="Pressure advance" />
-			<lv_label style_text_font="noto_sans_12" text="Extruder" />
-			<slider />
-			<lv_label style_text_font="noto_sans_12" text="Extruder 2" />
-			<slider />
-			<lv_label style_text_font="noto_sans_12" text="Filament sensors" />
-			<switch_button label="Extruder sensor" />
-			<switch_button label="Extruder 2 sensor" />
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Pressure advance" />
+					<lv_label style_text_font="noto_sans_12" text="Extruder" />
+					<slider />
+					<lv_label style_text_font="noto_sans_12" text="Extruder 2" />
+					<slider />
+				</column>
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%" style_pad_row="4">
+					<lv_label style_text_font="noto_sans_12" text="Filament control" />
+					<switch_button label="Extruder filament sensor" />
+					<switch_button label="Extruder 2 filament sensor" />
+				</column>
+			</panel>
 		</column>
 	</view>
 </component>

@@ -1,9 +1,11 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
-		<column width="100%" style_pad_row="4">
-			<system_info_item width="100%" />
-			<system_info_item width="100%" />
-			<system_info_item width="100%" />
-		</column>
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4">
+				<system_info_item width="100%" />
+				<system_info_item width="100%" />
+				<system_info_item width="100%" />
+			</column>
+		</panel>
 	</view>
 </component>

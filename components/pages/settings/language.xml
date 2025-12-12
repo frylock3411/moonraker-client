@@ -1,7 +1,9 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
-		<column width="100%" style_pad_row="4">
-			<dropdown label="Select language" options="English&#10;Русский&#10;中文" />
-		</column>
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4">
+				<dropdown label="Select language" options="English&#10;Русский&#10;中文" />
+			</column>
+		</panel>
 	</view>
 </component>

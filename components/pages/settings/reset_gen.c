@@ -40,7 +40,10 @@ lv_obj_t * reset_create(lv_obj_t * parent)
     lv_obj_set_height(panel_0, LV_SIZE_CONTENT);
     lv_obj_set_style_pad_all(panel_0, 2, 0);
 
-    lv_obj_t * column_0 = column_create(panel_0);
+    lv_obj_t * panel_1 = panel_create(panel_0);
+    lv_obj_set_width(panel_1, lv_pct(100));
+    lv_obj_set_height(panel_1, LV_SIZE_CONTENT);
+    lv_obj_t * column_0 = column_create(panel_1);
     lv_obj_set_width(column_0, lv_pct(100));
     lv_obj_set_style_pad_row(column_0, 4, 0);
     lv_obj_t * flat_button_0 = flat_button_create(column_0, WARNING, "Clear storage");

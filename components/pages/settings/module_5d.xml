@@ -1,0 +1,22 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<column width="100%" style_pad_row="4">
+			<panel width="100%" height="content">
+				<input_buttons label="A axis offset" />
+			</panel>
+			<panel width="100%" height="content">
+				<column width="100%">
+					<lv_label style_text_font="noto_sans_12" text="WCS Offsets" />
+					<lv_label style_text_font="noto_sans_12" text="WCS 1" />
+					<input_buttons label="Axis X" />
+					<input_buttons label="Axis Y" />
+					<input_buttons label="Axis Z" />
+					<lv_label style_text_font="noto_sans_12" text="WCS 2" />
+					<input_buttons label="Axis X" />
+					<input_buttons label="Axis Y" />
+					<input_buttons label="Axis Z" />
+				</column>
+			</panel>
+		</column>
+	</view>
+</component>

@@ -21,9 +21,15 @@
 			<lv_tabview-tab text="" style_pad_all="2">
 				<extruder />
 			</lv_tabview-tab>
-			<lv_tabview-tab text="" style_pad_all="2" />
-			<lv_tabview-tab text="" style_pad_all="2" />
-			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2">
+				<module_3d />
+			</lv_tabview-tab>
+			<lv_tabview-tab text="" style_pad_all="2">
+				<module_5d />
+			</lv_tabview-tab>
+			<lv_tabview-tab text="" style_pad_all="2">
+				<probe />
+			</lv_tabview-tab>
 			<lv_tabview-tab text="" style_pad_all="2">
 				<feedback />
 			</lv_tabview-tab>
@@ -36,7 +42,9 @@
 			<lv_tabview-tab text="" style_pad_all="2">
 				<reset />
 			</lv_tabview-tab>
-			<lv_tabview-tab text="" style_pad_all="2" />
+			<lv_tabview-tab text="" style_pad_all="2">
+				<experimental />
+			</lv_tabview-tab>
 			<lv_tabview-tab text="" style_pad_all="2">
 				<system />
 			</lv_tabview-tab>

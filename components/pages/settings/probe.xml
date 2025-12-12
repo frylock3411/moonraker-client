@@ -1,0 +1,13 @@
+<component>
+	<view extends="panel" width="100%" height="content" style_pad_all="2">
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4">
+				<lv_label style_text_font="noto_sans_12" text="Probe offsets" />
+				<lv_label style_text_font="noto_sans_12" text="Offsets setup" />
+				<input_buttons label="Axis X" />
+				<input_buttons label="Axis Y" />
+				<input_buttons label="Axis Z" />
+			</column>
+		</panel>
+	</view>
+</component>

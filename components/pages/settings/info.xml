@@ -1,30 +1,32 @@
 <component>
 	<view extends="panel" width="100%" height="content" style_pad_all="2">
-		<column width="100%" style_pad_row="4" style_flex_cross_place="center">
-			<icon_flat_button label="License Agreement" style_text_font="noto_sans_18" icon="󱧃" />
-			<column width="100%">
-				<lv_label text="Serial Number" style_text_font="noto_sans_18" />
-				<lv_label text="CRE3V3S625MZT" style_text_font="noto_sans_12" />
+		<panel width="100%" height="content">
+			<column width="100%" style_pad_row="4" style_flex_cross_place="center">
+				<icon_flat_button label="License Agreement" style_text_font="noto_sans_18" icon="󱧃" />
+				<column width="100%">
+					<lv_label text="Serial Number" style_text_font="noto_sans_18" />
+					<lv_label text="CRE3V3S625MZT" style_text_font="noto_sans_12" />
+				</column>
+				<column width="100%">
+					<lv_label text="Machine Id" style_text_font="noto_sans_18" />
+					<lv_label text="ST-MZT" style_text_font="noto_sans_12" />
+				</column>
+				<column width="100%">
+					<lv_label text="Model" style_text_font="noto_sans_18" />
+					<lv_label text="CR-E-3V3" style_text_font="noto_sans_12" />
+				</column>
+				<column width="100%">
+					<lv_label text="Hardware Version" style_text_font="noto_sans_18" />
+					<lv_label text="S" style_text_font="noto_sans_12" />
+				</column>
+				<column width="100%">
+					<lv_label text="Manufacturer Date" style_text_font="noto_sans_18" />
+					<lv_label text="6/25" style_text_font="noto_sans_12" />
+				</column>
+				<lv_image width="50%" src="ce" inner_align="contain" />
+				<lv_image width="50%" src="eac" inner_align="contain" />
+				<lv_image width="50%" src="weee" inner_align="contain" />
 			</column>
-			<column width="100%">
-				<lv_label text="Machine Id" style_text_font="noto_sans_18" />
-				<lv_label text="ST-MZT" style_text_font="noto_sans_12" />
-			</column>
-			<column width="100%">
-				<lv_label text="Model" style_text_font="noto_sans_18" />
-				<lv_label text="CR-E-3V3" style_text_font="noto_sans_12" />
-			</column>
-			<column width="100%">
-				<lv_label text="Hardware Version" style_text_font="noto_sans_18" />
-				<lv_label text="S" style_text_font="noto_sans_12" />
-			</column>
-			<column width="100%">
-				<lv_label text="Manufacturer Date" style_text_font="noto_sans_18" />
-				<lv_label text="6/25" style_text_font="noto_sans_12" />
-			</column>
-			<lv_image width="50%" src="ce" inner_align="contain" />
-			<lv_image width="50%" src="eac" inner_align="contain" />
-			<lv_image width="50%" src="weee" inner_align="contain" />
-		</column>
+		</panel>
 	</view>
 </component>

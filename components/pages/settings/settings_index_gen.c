@@ -75,12 +75,20 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     
     lv_obj_t * lv_tabview_tab_4 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * module_3d_0 = module_3d_create(lv_tabview_tab_4);
+    
     lv_obj_t * lv_tabview_tab_5 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * module_5d_0 = module_5d_create(lv_tabview_tab_5);
+    
     lv_obj_t * lv_tabview_tab_6 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * probe_0 = probe_create(lv_tabview_tab_6);
+    
     lv_obj_t * lv_tabview_tab_7 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * feedback_0 = feedback_create(lv_tabview_tab_7);
+    
     lv_obj_t * lv_tabview_tab_8 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * update_0 = update_create(lv_tabview_tab_8);
@@ -95,6 +103,8 @@ lv_obj_t * settings_index_create(lv_obj_t * parent, int32_t active)
     
     lv_obj_t * lv_tabview_tab_11 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
+    lv_obj_t * experimental_0 = experimental_create(lv_tabview_tab_11);
+    
     lv_obj_t * lv_tabview_tab_12 = lv_tabview_add_tab(lv_tabview_0, "");
     lv_obj_set_style_pad_all(lv_tabview_0, 2, 0);
     lv_obj_t * system_0 = system_create(lv_tabview_tab_12);

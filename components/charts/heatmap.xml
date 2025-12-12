@@ -1,0 +1,93 @@
+<component>
+	<styles>
+		<style name="heatblock" radius="0" border_width="0" />
+	</styles>
+	<view extends="panel" width="100%" height="content">
+		<column width="100%" style_pad_row="4">
+			<row width="100%" style_pad_top="8">
+				<lv_scale
+					mode="vertical_left"
+					style_text_font="noto_sans_12"
+					width="30"
+					max_value="200"
+					total_tick_count="21"
+					major_tick_every="5"
+					style_line_color="#accent"
+					height="200"
+				/>
+				<row width="80%" flex_flow="row_wrap">
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x1b4eec" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0xa4b5ec" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0xb8c3e8" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0xe5e9f6" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0xadb9e1" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x94a9f1" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x587bee" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x8ba3f3" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+					<lv_obj width="20%" height="20%" style_bg_color="0x0f44eb" scrollable="false">
+						<style name="heatblock" />
+					</lv_obj>
+				</row>
+			</row>
+			<lv_scale
+				style_pad_hor="30"
+				height="30"
+				mode="horizontal_bottom"
+				style_text_font="noto_sans_12"
+				width="100%"
+				max_value="200"
+				total_tick_count="21"
+				major_tick_every="5"
+			/>
+		</column>
+	</view>
+</component>

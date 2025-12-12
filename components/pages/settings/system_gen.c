@@ -40,7 +40,10 @@ lv_obj_t * system_create(lv_obj_t * parent)
     lv_obj_set_height(panel_0, LV_SIZE_CONTENT);
     lv_obj_set_style_pad_all(panel_0, 2, 0);
 
-    lv_obj_t * column_0 = column_create(panel_0);
+    lv_obj_t * panel_1 = panel_create(panel_0);
+    lv_obj_set_width(panel_1, lv_pct(100));
+    lv_obj_set_height(panel_1, LV_SIZE_CONTENT);
+    lv_obj_t * column_0 = column_create(panel_1);
     lv_obj_set_width(column_0, lv_pct(100));
     lv_obj_set_style_pad_row(column_0, 4, 0);
     lv_obj_t * system_info_item_0 = system_info_item_create(column_0, "Host (aarch64)", "Armbian 25.5.1 bookworm", "Load: 0.33, Memory: 554.8 MB / 1.9 GB, Temp: 0°C");
