@@ -1,0 +1,27 @@
+<component>
+	<api>
+		<prop name="image" type="image" default="file" />
+		<prop name="name" type="string" default="---" />
+		<prop name="time" type="string" default="-h--m" />
+		<prop name="filament" type="string" default="---m" />
+		<prop name="print_mode" type="string" default="---" />
+	</api>
+	<view extends="panel" width="100%" height="content">
+		<column width="100%" style_flex_cross_place="center" style_pad_row="4">
+			<lv_image width="120" height="120" src="$image" inner_align="stretch" />
+			<lv_label
+				text="$name"
+				long_mode="scroll_circular"
+				width="100%"
+				style_pad_hor="2"
+				style_text_font="noto_sans_18"
+			/>
+			<banner color="#warning" text="This file prepared for different module" />
+			<pre_launch_actions />
+			<row width="100%" style_flex_main_place="space_between">
+				<border_button color="#negative" label="CANCEL" style_text_font="noto_sans_18" />
+				<border_button color="#positive" label="PRINT" style_text_font="noto_sans_18" />
+			</row>
+		</column>
+	</view>
+</component>

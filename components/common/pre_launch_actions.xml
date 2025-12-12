@@ -1,0 +1,10 @@
+<component>
+	<view extends="panel" width="100%" height="content">
+		<column width="100%" style_pad_row="4">
+			<lv_label style_text_font="noto_sans_12" text="Preaunch actions" />
+			<checkbox label="Autocalibrate" />
+			<checkbox label="Resonance compensation" />
+			<dropdown color="#primary" label="Idex mode" options="Normal&#10;Copy&#10;Mirror" />
+		</column>
+	</view>
+</component>
